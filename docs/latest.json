@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-02T06:49:23+00:00",
+ "generated": "2026-12-02T18:10:17+00:00",
  "sections": [
   {
    "name": "Financial Sector",
    "stories": [
     {
-     "title": "Sebi expands tech governance, cybersecurity rules to MII subsidiaries",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQX21wTEVqVnFoalBXYW43M0J6aEZ3dFpnLTRHbG0wT0c2MTY1ZU1iZkJhTlhrX2tTS0NUVnBwYnUyR0RBc0dNUXB1LUhSdnZibFNtMUV2aDZvRmJlLWtHWndRaTVOTUhyb1ZLR0JOTnVHU1k5eWJUd1B3OFZqMjhUNm04VmZNb1EzVFMwUWdBRVREc0w4blIzclI1Zw?oc=5",
-     "source": "FlipItMoney",
-     "published": "2026-12-02T06:01:37+00:00",
+     "title": "SEBI Expands Cybersecurity Framework to MII Subsidiaries",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaGlBZUFXTXg4UWY4bVpqd28zTHlHZld2S0I3blRDR3hXVEtlVzFOZzUyUTBfQ3c2TVpZU3lPdjhPRlQxNFhKcTg0endjOGdqSnRlNVNMcUJ4Mm52U193bDM2OXBRekhoeFVIeHgyWjJoV2tocWpnVmh6SXV2SkJLNVB2ZnFNSVVUMXF0MDFzYXNnOXdSVXhkcEs0NWw0a3JIYXFJOGJB?oc=5",
+     "source": "MediaNama",
+     "published": "2026-12-02T11:37:11+00:00",
      "summary": "",
      "tags": [
       "Finance"
@@ -17,30 +17,32 @@
       "India"
      ],
      "also": [
-      "Lokmat Times",
+      "FlipItMoney",
       "The Tribune",
       "BusinessLine",
+      "Moneycontrol.com",
       "The Economic Times",
       "Rediff Money",
+      "India Business Trade",
       "ET Now"
      ],
      "closes": null
     },
     {
-     "title": "SEBI expands cybersecurity framework for market institutions",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQ3RRZWgzdHhabW5zODRhQ0k0YWNRcWlmcUR0Sm1xeVM0b3NGM3E2U3J2VFJmUU9xV0JTZHJPUzlkV18tdEZYcUhMUVFHZGc1bEc2ZnhBMUNEMTAyZFd1TE1XTVFqdmtmSzBadV9idV9jN3BuSHBrMEwtLWZkRVhzYm1MOXdVWkdTVi1EcDc0MXhra0JhQVJnMnZn?oc=5",
-     "source": "India Business Trade",
-     "published": "2026-12-01T16:39:40+00:00",
+     "title": "HKMA and Regulators Warn Public of Scams Following Data Breaches",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zWmNESGJFNU1ydUVUQ3o3SWtsTkc3WDBrX3BGYlpqRWVxNHlzUlB1VFBjZVI3cENPX0JEZk9OdTJhUHF1ZjhSM2VMcEUwTzFDUDBfMGxfNHJRUVRIS29nMzJFaVFnYXBZVEZnRHZBdnpvR3lE?oc=5",
+     "source": "Blockchain News",
+     "published": "2026-12-02T07:35:25+00:00",
      "summary": "",
      "tags": [
-      "Finance"
+      "Finance",
+      "Data protection",
+      "Scams & fraud"
      ],
      "countries": [
-      "India"
+      "Hong Kong"
      ],
-     "also": [
-      "Moneycontrol.com"
-     ],
+     "also": [],
      "closes": null
     },
     {
@@ -87,8 +89,7 @@
      ],
      "countries": [],
      "also": [
-      "DT Next",
-      "Free Press Journal",
+      "The 420.in",
       "Moneycontrol.com",
       "Bar and Bench"
      ],
@@ -121,9 +122,7 @@
      "countries": [
       "India"
      ],
-     "also": [
-      "Livemint"
-     ],
+     "also": [],
      "closes": null
     },
     {
@@ -175,22 +174,6 @@
      "closes": null
     },
     {
-     "title": "RBI Cuts Customer Response Time To Seven Days Under New Cyber Fraud Rules",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeDFuM0pXcl9KbDJpUXV5STV1b1k3LV9UY09rV2tTTzloM1JvUUppazdnNlM4TnZKTUk2M0RDcDZ0eEI0SnBJN00xZWxsWjJTQzlDUXFnckl0cl92aUxLLVhLYmtPM1dYU3BaMzlYSlB1RlVxOW9QUmFCYXY0ZHZIMm1Ud2JnLWhRaTI4YzdJSUlzTV9pVURV?oc=5",
-     "source": "The420",
-     "published": "2026-11-27T17:58:37+00:00",
-     "summary": "",
-     "tags": [
-      "Finance",
-      "Scams & fraud"
-     ],
-     "countries": [
-      "India"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
      "title": "Le Lavoir Shares Hit 5% Lower Circuit Following SEBI Interim Order Over Fraud Allegations",
      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQjBPRHMxSGNKd2pxZEFmZktTMnU5dnZGRmxxLVg5RFRQNnBnVFREeEQ0dEZVN0tiY090cllWUW9DaFZ3OVFUb2o1d2UyS0lCS1BhbEdleFotNlVMMDBNU3JxUTZnSzNubkc4WHpsa3BkcDV6MjFZUm85eGllcFlnLUxmeE5fWEUtemVQZUY2V1pUM29NSG11NWZIVU5KMHRKc2NlYzhvNmdqR01zaDdMbHQ5aWVKTThQZ2JZa3dR?oc=5",
      "source": "Alice Blue",
@@ -212,10 +195,10 @@
    "name": "Malaysia",
    "stories": [
     {
-     "title": "MCMC has no power to order ‘shadow bans’, says Fahmi",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZkpqSzBkVDBIcEtNbV9ITDJtSnBMeEZyZmlheVpjMHF1cEdIRDFRUTFFXy1YREVRMEswRmx5eTdsSTBrMnliZ1MtUXJVanpQVnBxdHpDSVk4OXJFdkEzdXBCVkwxZldEa0FyU1J5WU9VTTBkak9GSGF6ZjJveGRhN05PdmVOVVdPZkkzWXVoMFhfRVY3anJHYkdBY0tpc0cyUms4ZjllemgxTjlzazQw?oc=5",
+     "title": "We don’t shadow-ban social media users, parties, says MCMC",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMThzbWhrWlVpeUZDYlpYY250TWIwOC1oZUNOVUhMRkpLV1dYdnduYXpvU1o1SXhNZG11cTJKWTJGNXhINTlIVFhHSDdTZmxfWmtKSkNXUVFtdGlnbWpvbkkzbFo3bV9sdHNNaTc0Uy1rWDZya2hGWVhFVzBManBGdFlDcGZoMkZJOE1TekpxcEtYcUpjd0ZmVk81S21xNmNJUTJMeTFrdXkzemcyUFlxa1pQRkc?oc=5",
      "source": "Free Malaysia Today",
-     "published": "2026-12-02T05:57:00+00:00",
+     "published": "2026-12-02T12:07:00+00:00",
      "summary": "",
      "tags": [],
      "countries": [
@@ -225,14 +208,12 @@
      "closes": null
     },
     {
-     "title": "Fly FM video: MCMC summons four to assist in probe",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSWZ3YW9qSWVNUzFPMlkyeS1rOUo0U0NodFlGbGZsNlc5eGlQZm1oeV9rVWZYWWIySEZneUVHbFdVbWRaZk83dElZaDlOUkRhV0xUbm1NdUtFaGFMbDJKcnFZUjk0M3J1TGozaGozZllxYTIyc3lETmZZelJqelFyUTFIQ01uRnM5ZFM1bFlrSnE1QzhsMEZLUkY5U3Z4Zw?oc=5",
-     "source": "The Malaysian Reserve",
-     "published": "2026-12-01T04:03:42+00:00",
+     "title": "MCMC has no power to order ‘shadow bans’, says Fahmi",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZkpqSzBkVDBIcEtNbV9ITDJtSnBMeEZyZmlheVpjMHF1cEdIRDFRUTFFXy1YREVRMEswRmx5eTdsSTBrMnliZ1MtUXJVanpQVnBxdHpDSVk4OXJFdkEzdXBCVkwxZldEa0FyU1J5WU9VTTBkak9GSGF6ZjJveGRhN05PdmVOVVdPZkkzWXVoMFhfRVY3anJHYkdBY0tpc0cyUms4ZjllemgxTjlzazQw?oc=5",
+     "source": "Free Malaysia Today",
+     "published": "2026-12-02T05:57:00+00:00",
      "summary": "",
-     "tags": [
-      "Enforcement"
-     ],
+     "tags": [],
      "countries": [
       "Malaysia"
      ],
@@ -283,25 +264,25 @@
       "Vietnam.vn"
      ],
      "closes": null
-    },
-    {
-     "title": "Malaysian regulator sues Google for US$146m over ‘harmful’ online content",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQnBnNkp2cmRteW1pVlpvTTNkbUF5QVVOSUxjTWh6UUh0M1k1b2pQY3RIZk4zVWRIWVBEM0lBLXVsTVRuaFFoUVhzYU84LWFINEVwaXdSQ0kydVppcVRHSHBNUjM1YVhlRGk2N0c4eExseFN5UnJKYkt2MmNwZldNcjNuYV9kZG4xTTBQMWp0b3oxMFpaT3lQT3A3NHZBNThXQXhBdDFhSFRJOUo1MmlKZHJZWGlOTi1rc0tPQzRqd9IBvwFBVV95cUxOS0U2ampvVzdRR2FrbkU3d29HbFpaZk1CODdwbk5hQmRzMUdEZWlmOG92eGNWM3B3eE5lX1B0YU10LWl1dDZITERTaWl3Zkk4Mk9FRlBESUU1UXRFV1Q1Z0lXYWRrYTBUZzFxZmJSdXA5RWozcEhBak5ZT0EwZWhBdFQwMU1uR01ncVFHazdnTzZMeE44QnRuVmRJUDZiT1JJaTROdmdOeDltMDFubjNkeWs0RXlhYnhhRzhQN0dQWQ?oc=5",
-     "source": "South China Morning Post",
-     "published": "2026-11-25T08:32:58+00:00",
-     "summary": "",
-     "tags": [],
-     "countries": [
-      "Malaysia"
-     ],
-     "also": [],
-     "closes": null
     }
    ]
   },
   {
    "name": "Singapore",
    "stories": [
+    {
+     "title": "Upgrade or retire? Singapore's ageing data centres face reckoning under new efficiency rules",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVWFsZW1uVmFDd2xhVzVFMUxpWndrbnJXQ3lfcnN6b0k1X2hYZWpMdEsxSnlCZlNzVHI3WmxSaXJSSUk3RG9fRndHd3lvN0ZWbTloWU0xbnVYVWlEdWVCNHpiZUpONW1mamtGS0hJelo0WE1BV3ZjYm1NSm5BMkVlWjE2Z3Y4MnJZbFY2UFRCSVhCeEZlNXp0UW1oUS1CT3RBbjdvQWt5VFJrSmZzM1JnNEM2Q1lPYTNJRnBtTHpjemlPNjA1c19ZdWdIdGVtNjRETGJDUDhRMXQ?oc=5",
+     "source": "The Business Times",
+     "published": "2026-12-02T09:00:00+00:00",
+     "summary": "",
+     "tags": [],
+     "countries": [
+      "Singapore"
+     ],
+     "also": [],
+     "closes": null
+    },
     {
      "title": "Singapore’s Rajah & Tann fined $191,000 over 2023 data breach",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM2tQLUltWkR1NU5yVC1fRFBlN3pJZnJnVC1TNVdWYlE2U2RFcXN2MWRfeEk3TURvaVo3TXhOeXBUOWNUWWpmT2piOGpMQVA0ZDNaM1pSd1pZaWY1cVpwWDI0WFllelJQbWZxRkowUWRhVVF1T0VBRkRuYUhSQjQtSGpSd0dIZ3NCVXBLd1pHdFk0ZjBQT1RuSHlmeVJBN20yaHloeEI5QUpDb3M1TUNiT2VR?oc=5",
@@ -333,83 +314,12 @@
      ],
      "also": [],
      "closes": null
-    },
-    {
-     "title": "Cybersecurity Act Singapore: Operations Playbook",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcmpvVnp5UjVzMlFTLWhqYU9IZTEzeGdWY2F6RVBUZVNtX2MycENwcEVnbmF5by1tUVpyQ1FvVkZMSGFyUnNZQkVrMUZjMWctVF9jT3QweDFKNUNGdnBham1PNFhUVUNaMmZaWmxqTXJYVkV6NmRRaEtkUDRnR1Z5ejNtX2JUV0ZOa0p1TzliRQ?oc=5",
-     "source": "Global Advisory Experts",
-     "published": "2026-11-29T10:39:26+00:00",
-     "summary": "",
-     "tags": [],
-     "countries": [
-      "Singapore"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "Cloud Contracts Singapore: A 2026 Drafting Checklist for Fintechs and Payment Firms",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQmNscktSV0JsbDlMS3o2T0VlSVJ0aXVHVExpclNPbzRVeDBmQVJGMDhSM2lUZjczR2FSSXZvemN0akRybjRYQThPVEwxa1RwQ2VfUVl1TFBteWx0OTlkcjl1ZDlpNWxqRDVLSF9YNXNZX0dPTFJzTHUybXc3aE50ZEpqd19ieTJGdEpZNElwdHM?oc=5",
-     "source": "Global Advisory Experts",
-     "published": "2026-11-25T09:14:47+00:00",
-     "summary": "",
-     "tags": [
-      "Consultation",
-      "Finance"
-     ],
-     "countries": [
-      "Singapore"
-     ],
-     "also": [],
-     "closes": null
     }
    ]
   },
   {
    "name": "Indonesia",
-   "stories": [
-    {
-     "title": "Indonesia Says 5G Reaches 41% of Its Population as Spectrum Rules Target 51%",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcU5fZWc5OG45dlAxZTNuUFRsQkJ5QUxWWGdac2hva3pRaTkxVlQ3VFJpWHFRQTVRRVctR2FiZk1Ia3F0N2tLSTBtSFFTTGE2Y0hWY2hfZElXUW9jNVZhT1hiSEo2LUNDMHZsczZ3MGdKYUwwckJ6YzBPWnBOT1Z6RkxR?oc=5",
-     "source": "TelecomTalk",
-     "published": "2026-11-29T06:00:47+00:00",
-     "summary": "",
-     "tags": [
-      "Telecom"
-     ],
-     "countries": [
-      "Indonesia"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "How Indonesia Plans to Regulate Data Center Development",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQLWJtQ1NrZXluUk1TZ3BDUWw2dXoxUUhJOVFtT1o3cnE3UUxvSnA1bTVveVYzblA1TW9fZ0RaUUtRcWhxNDFkUEhiVXBkNHN3bkxHaHNnZ0t6VWFRbzY5MVNtb210cmtNVE0xZ0pweFdJczRlR3pnbnZtWXc4cWlIRFFGMGdQa0RYMG1xX0hkM3Bpdw?oc=5",
-     "source": "Tempo.co English",
-     "published": "2026-11-27T15:58:00+00:00",
-     "summary": "",
-     "tags": [],
-     "countries": [
-      "Indonesia"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "EU and Indonesia “learn from each other” through practical cooperation to strengthen cyber crisis communication and coordination",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRMkg3TlZJRE54RWVpanpDel9kb1BNX05MNDNLSm5WU0k3a3ZTY3ljOUh0aWVndDFkdHNoTzduZDUwSlJCNWtMUE4zSlVzRUhuZzV1eUY0SzJSS0ppQTY0?oc=5",
-     "source": "EEAS",
-     "published": "2026-11-25T15:47:54+00:00",
-     "summary": "",
-     "tags": [],
-     "countries": [
-      "Indonesia"
-     ],
-     "also": [],
-     "closes": null
-    }
-   ]
+   "stories": []
   },
   {
    "name": "Thailand",
@@ -435,15 +345,14 @@
    "name": "Philippines",
    "stories": [
     {
-     "title": "Philippine News Agency. . WATCH: Cybercrime Investigation and Coordinating Center Undersecretary Aboy Paraiso says Wednesday (Dec. 2, 2026) scammers have been using AI and deepfake technology to scam people using video calls or \"vishing,\" with th",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeEpTdWFtWE5jcFV5U1h6S1I5d2Y5T05wcDJGWmxTcW1aRHZfRjgzaEdnQU1qcW9BakstdF9hT21pbURfREhweU5NOWlXekxndDBSTlgweUVvZEVCM2dNSnlQM3NEbVYyUFFrMjU5XzczM0VsOVNYcFZ6V1F6SGVjZ0htX1BnV1JkaGhGZHEwVFlGdXJ4S3NSU0hadzNBT01DSF9QT0tKZ3Y0WkJxMjduOUJWcV9teUlhSTdfY1Bza2ZNdncxQ1RxcWJHd1NFRGlJWnJwS09B?oc=5",
-     "source": "Facebook",
-     "published": "2026-12-02T04:18:59+00:00",
+     "title": "Philippines Hosts Global Privacy Meeting, Pushes For Trustworthy AI Rules",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNzl4cmVNcU1TSGRTdF9uNVRPNnJ4ODUwWXBTYjVROEJ1WDZVdlQzS1VOUFFfRGZmVlFBUzV6NnRDNnZtNVg2MnRTaTFDQzlGbVlUUDF3OS1CVVNYdTNKUDlBTmxldU9reEhYcmp1dmxCR3BxYzRaMEk5cXJsbWNjR0hHUW41a0d3U3pzbVZaNzl0SjNVNHow?oc=5",
+     "source": "pageone.ph",
+     "published": "2026-12-02T07:38:12+00:00",
      "summary": "",
      "tags": [
       "AI",
-      "Scams & fraud",
-      "Enforcement"
+      "Data protection"
      ],
      "countries": [
       "Philippines"
@@ -452,12 +361,13 @@
      "closes": null
     },
     {
-     "title": "Philippine News Agency. . Scam Watch Pilipinas lead convenor Jocel De Guzman highlights the evolving tactics of scammers in the Philippines during the Whoscall PH Scam Report presentation at the Cybercrime Investigation and Coordinating Center office",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMHVVSFdJUW42WnZyOS1udjhGS3otdkZKMlRHeXpzZ20yWXFkalcxOVhjYVp1NUg5T2JZM1lXQVU2cXhCU3o1S0UycmdMVFU4cGhPeDMzX0ZPRXF1aHB0amhqR2dVQkk0UFd1c0d2bVh3eDVKZ1RYZjJjUU5qZWJ3eUxaMDFoRWRiVjQwUkVmbUFuVmZlMWlKbU4way1uZDBlVWZ1MFJpclpjNDg2TmtOY3NpQmRWVDc3RTZRQ0doZmg2RDdlUmRBUTJtXzJBZzZzOGRiRmJ3?oc=5",
+     "title": "Scam calls surge to 3.4 million in PH; AI-powered vishing rises By Raymond Carl Dela Cruz MANILA – Scam-related calls in the Philippines surged to approximately 3.4 million from Jan. 1 to Nov. 27, 2026, a 483 percent increase from the previous year, as scammers shift to artificial intelligence (AI)-powered voice phishing. The data was presented during the Whoscall PH Scam Report at the Cybercrime Investigation and Coordinating Center (CICC) office in Quezon City on Wednesday. \"The data shows a significant shift in the country's scam landscape. Scammers are increasingly shifting from SMS scams involving phishing links to scam calls, where they can directly communicate with their intended victims and pressure them into making immediate decisions,\" Gogolook Philippines country head and general manager Mel Migriño said. The Whoscall app recorded 3,393,300 scam-related calls, 172,789 SMS scams, and 902 risky URLs through Nov. 27. Recorded SMS scams fell 83 percent from the same period",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMDN2WTRCMDVDWm9jbXRGVTgwR01tRjBUME53eEdEV0pyanp6RW40MDBPcHBRSlZNMjBoSWNrbjBOekhPQTFDSVc1bElKRTNENS1Hd2ZmVWhNSHZ4T1J0YzM4TEs2c0RKd2x5QnZRT3FrT08ySEY1ZDQ2aXJqMHdxUVpZR0h5RXVOeFV4ODc4cjloQzlQaTFybTRhQnZaQ2gtOWtIOTRoX2tQR1JTZXFxSWZXWmNiNjJnTjBVRlkxODBPdF9lWFpwUnNEeXpJRk9TUmhWTQ?oc=5",
      "source": "Facebook",
-     "published": "2026-12-02T03:50:09+00:00",
+     "published": "2026-12-02T07:20:03+00:00",
      "summary": "",
      "tags": [
+      "AI",
       "Scams & fraud",
       "Enforcement"
      ],
@@ -484,7 +394,7 @@
      "closes": null
     },
     {
-     "title": "WATCH: DICT Sec. Robert Joseph De Claro said he has no information so far indicating monetary losses from data breaches at government agencies. The DICT is still investigating the incidents, including the reported breach at the BIR. | via JP Soriano/GMA N",
+     "title": "WATCH: DICT Sec. Robert Joseph De Claro said he has no information so far indicating monetary losses from data breaches at government agencies. The DICT is still investigating the incidents, including the reported breach at the BIR. | via JP Soriano/GMA News Visit www.gmanetwork.com/news for updates.",
      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQU1RENFBKUWNnTVI2ckJLdWhqbWRhdExrNW13WXlHNXpFaFVQdXdtX28xY3F5UjExOFI2NW1YX0VoSG1yanlOWjJJN0U0Tk1KQTNCR1NyTjl0SWtRS0RLZWlGU2FSQWs0SzNRQnNGdk9Ya2VYQkJGQ0djakxyOWVNaVdtaDBGbUNZOEFjZ0htUnJfM1M0Z0FxRTB1NTV3WTNzblFfNHZPWkVSazBkcEZQeDZYdVJQc004TWt6UTlvZ3RUd0xxYlBaVGdKa3VuenJ6RkVZ?oc=5",
      "source": "Facebook",
      "published": "2026-11-27T05:41:32+00:00",
@@ -492,6 +402,22 @@
      "tags": [
       "Data protection",
       "Enforcement"
+     ],
+     "countries": [
+      "Philippines"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
+     "title": "Meta Commits to Tackling Online Scams and Deepfakes in DICT Agreement",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcmllOV9JejRzNmllQzVmVDcxVHpWX3ItQVN1RkRWdFRfYzBsX29yX1EzenJBY1c2T0Q3emlqOEN0aFN6T3ZodnljNTk1R0dXRmNVSjBMZ2ctbS1qRmR6YkpaemdwcW5UeFlwaWJweDVLcXhMdk45MlN6UDNqTnRIY1BIYw?oc=5",
+     "source": "Fintech News Philippines",
+     "published": "2026-11-27T02:55:50+00:00",
+     "summary": "",
+     "tags": [
+      "AI",
+      "Scams & fraud"
      ],
      "countries": [
       "Philippines"
@@ -551,22 +477,6 @@
    "name": "Australia",
    "stories": [
     {
-     "title": "Solomon Islands and Australia sign security treaty requiring consultation on critical infrastructure",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1CSDRMN2FOTThaQ1VpM2Rqaml0cWZYWDh3T2hNd1pVSC1fN09aZmNPVl9UX0RjTm5fd3RObWdoNkRYb0FJSDdHVWVaX3ktN2xXOFFPUnVmbDVWR3hyTGRpSmRuQlBjcXI5OU9QMjVDNGVObkRWTEJHUVVSNWs?oc=5",
-     "source": "Digital Watch Observatory",
-     "published": "2026-11-26T08:32:06+00:00",
-     "summary": "",
-     "tags": [
-      "Consultation",
-      "Critical infrastructure"
-     ],
-     "countries": [
-      "Australia"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
      "title": "Australia Lacks National Standards for Critical Infrastructure Resilience, Report Finds",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTVJVbkJRcFhhMFhCMDlzY3ZldWlVYUpHc1RPQUVjaU5ZbUhPakwxWW5aQU9nZjJTQkxjeWo5NmktWGdzSTl1YzhfN1pyZ0NMYmtnVXAtQnFUVmFFNVZkSTFRbjl6bG9MVXZWSndSa25XZ1JmUGZRUmJZZG9yTWkyNFNUTG5ROFVsMUVMTGh5WVoyV2lZYTVlSnJtVWJoSXJGbFNHNUs4VUxlc2ZvTHoxd0dn?oc=5",
      "source": "Ratopati",
@@ -586,6 +496,19 @@
   {
    "name": "India",
    "stories": [
+    {
+     "title": "India’s space sector gets cybersecurity boost as CERT-In, SIA-India release joint guidelines",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcWFZaHRZTlM5TFphV1JsQ0pPdHFIQUJkamRfWGo3Y25qa1N0cFZXbkxLVHpIVDk2clNacGc3cjA4Qy12dlR0dWQzOVJyZjlQZUpPMy1JaVY1ZUFIUkpPVmd4T3UtMjBlanNHRldfZHU5SFZLbUFyNVVqcVpxSzVZWjBCMEpTQ1UtYXNsOFctT25ka0Q5V1ZIdmpWU2hEQWtidzRKWjRYTU54bjU1T0x6SGZWMERlc3c?oc=5",
+     "source": "DD News",
+     "published": "2026-12-02T12:13:43+00:00",
+     "summary": "",
+     "tags": [],
+     "countries": [
+      "India"
+     ],
+     "also": [],
+     "closes": null
+    },
     {
      "title": "India Inc cybersecurity budgets set to go up: PwC | Business Standard - newspaper",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNnJDdzdiOHZfb1BfNzJXQ0tCbjZjQ293V3ZXOUU4YURzMnNqRUs2VlRXOWtKN0Nic0xoaVN2QjkyUFNLdWw4NHozVUFET254eFptdzgyWGJaR0dNV24wYUFZV2w3anlVQ0wxNHJOXzF6Z3hZeDNLTV9IMkdDU19zOGpYTFhNNEVXbUtMMFVObl8xQWtNQ2dnaW9VbXVOZlhyWEhOVDJkaUdLVXlm?oc=5",
@@ -614,19 +537,6 @@
      "also": [
       "Rediff Money"
      ],
-     "closes": null
-    },
-    {
-     "title": "India’s space sector gets cybersecurity boost as CERT-In, SIA-India release joint guidelines",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcWFZaHRZTlM5TFphV1JsQ0pPdHFIQUJkamRfWGo3Y25qa1N0cFZXbkxLVHpIVDk2clNacGc3cjA4Qy12dlR0dWQzOVJyZjlQZUpPMy1JaVY1ZUFIUkpPVmd4T3UtMjBlanNHRldfZHU5SFZLbUFyNVVqcVpxSzVZWjBCMEpTQ1UtYXNsOFctT25ka0Q5V1ZIdmpWU2hEQWtidzRKWjRYTU54bjU1T0x6SGZWMERlc3c?oc=5",
-     "source": "DD News",
-     "published": "2026-12-01T14:17:43+00:00",
-     "summary": "",
-     "tags": [],
-     "countries": [
-      "India"
-     ],
-     "also": [],
      "closes": null
     },
     {
@@ -740,6 +650,38 @@
   {
    "name": "Regional & Global Bodies",
    "stories": [
+    {
+     "title": "ASEAN banks strengthen cooperation on AI governance",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMUdrcXBPdmsxbFBVNU5VZU5SSTNVT09Hd1d4RlBPNlRGb0p4ZEZ1dWhHZk9NSDZEcXp2UXR2YllRRElOQ29xdkVXVzU3dFdaV3U2LWlPR21UNy1HQzRmVTJFMWQtM0hhVlhQNnlucDUzNHNFNDd6UGM1S1VHd0lSeXNfdlpzMjJyY19zckVxMU02UmhmdjZ1ZEQ3cWc5T2I4SkZWVnQ4RzFRWV9pSU5DU2NXT2xUZGQ2T3fSAcABQVVfeXFMT0tfUk9xemoxd1FZT0RITmhKbXlMN19idUxiUkFQMHRSYXRoSi1GanlpWVZaLUszNEctRWtXd1lIWEtKRFF4UEIzcFR0ZlA5b2xWYkhibkdrdEFEWlp5RFZpaHBHUkMyQjJtRTRLUUF5OUh2eDlXVlpoY3BlUUlFeXJZSi1CMDJCMmpqN3pFVENZY3hYcHZuYk9vcnBNc1dNMl92Rk9KQ2c1VWNmRmxwWHVucnFabFRPendTbHEteTFh?oc=5",
+     "source": "Philstar.com",
+     "published": "2026-12-02T16:00:00+00:00",
+     "summary": "",
+     "tags": [
+      "Finance",
+      "AI"
+     ],
+     "countries": [
+      "ASEAN"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
+     "title": "Asean banks push common AI rules",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE52UHc4R0VPZk1WSEFwMDJwTnBiWjZIVVl3cUI2WFBWdW9qSU9wY24yZmtrc0p4ZUZtWXN2RGRic09NY1l0bkVkN3lJR2dWOG1UWmV4RWc1TjRvNC1DQ1U1dHpQQk1udENSdG1GT3pJbm9sZ9IBf0FVX3lxTE9DR1ZvdzR4bHIwWTdnQTNFMXZQMHc2U25hRnNEd19CSUhyeWIxaTRJUGRfQ2hpRmQzVHhyS1pJc0xkNVRRRHk4Tm9WdHZWaEoxRnh4Tm9MNkl2c1d1U0ZHS3RLMUFtQS1qNUc4NUI1ako5bXlXQnEtamhmWGZ4d2s?oc=5",
+     "source": "SunStar Publishing Inc.",
+     "published": "2026-12-02T10:52:27+00:00",
+     "summary": "",
+     "tags": [
+      "Finance",
+      "AI"
+     ],
+     "countries": [
+      "ASEAN"
+     ],
+     "also": [],
+     "closes": null
+    },
     {
      "title": "The China-ASEAN 3.0 FTA expands the scope for cooperation in the digital economy and green economy.",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTkEwcU5CR2hMdnZueER5blVfLUhocl8wOGl2TGpuMnk0SURQNkIzZjJVZzZYTDVjVHpqVnhEZjFrQXJhUmpQeGlqV3hqM3B5MWo4ZjFLWkhrb3RqVUk0Y1F2MUk2Y2pPZ0VsdWtIYVRCSFdvSnA4RFFlUkZzUEJHUXFfVkJDQVRZbmZrVWtyU09oNW5yYU52MVVVdHpPd2JQMHRhQm12NA?oc=5",
