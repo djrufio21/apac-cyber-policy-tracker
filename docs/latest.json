@@ -1,26 +1,9 @@
 {
- "generated": "2026-12-05T17:54:52+00:00",
+ "generated": "2026-12-06T03:53:41+00:00",
  "sections": [
   {
    "name": "Financial Sector",
    "stories": [
-    {
-     "title": "RBI announces its ‘Payments Vision 2028’, outlining roadmap to strengthen & expand India’s rapidly growing digital payments ecosystem | Akashvani News",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZjlGQzlpVTVlcnp4cGJDdm9HV3pjTnBNRERaY0NPekNCTGRXazZmU1FWQ2tUOExyX2ZxRzA4VTR1VzM0N2tHUXExNFpMU2ZVUnFYdHBrMnZ5ZzRGRkRtU2xjck0tXzZ2cmtiY0Q1VWppWGh1Wnc5S19GUE5QMU1ra0xEU3J3ODZxaERvdjFVYmt4N0lieUxXcU1SbXVHaXQ3YWVsbmlYMHB4WDhobktJa29pc0RsSEU5M25Sb19sLUN2N1NCTDE2VHd3R1VsZ1JPMUszMGdMby1Ca1hFdWxpcjE1UXR4bWdH?oc=5",
-     "source": "News On AIR",
-     "published": "2026-12-05T01:12:45+00:00",
-     "summary": "",
-     "tags": [
-      "Finance"
-     ],
-     "countries": [
-      "India"
-     ],
-     "also": [
-      "Facebook"
-     ],
-     "closes": null
-    },
     {
      "title": "SEBI's Tuhin Kanta Pandey flags AI, cyber risks; outlines 10-year roadmap to future-proof India's capital ma..",
      "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNdGJuZWotNUU3ZW1ZOHZJNTBsWWhEckVWeHkwVU9zUEJEWjhhdmx6U3FjaVpOMlhTeGhXbWtUVHVYd2xzWjVVRGVMUnRtYVk2VUI4UFNzMnJYdThzR0RDTUZzREtrWG9YcWNZeW9DaV9pbU02ampfaFFzVVJ5LUtLQ3owQ2RjYVdnN0hQY1BvT0otYndzWlJ4b2ZPOHRmcnNkbjdRZXZxX2EycUlIVFY3M1M4aFR3TjU5cldPSUpZZVdRbUFYbXhUZmpJSlA0WC15YzdTR3E4NWZMQXZxREJaNkhiTmY5aTc4LVgxVW5sS0RYX0JXQmtWR0EwLXNUb3pwWEt3WURxMkktQ2ZtQnc3NFJ4NTh0cWt2aHJFd29mMDV5TXRTTDlpb1p4WFowQjYwNEdYcnlRMGpaN3Z1MXpVQmN4UUrSAY8CQVVfeXFMTUw1dXNQa2xpaHBISUEtVHpxMVBXM0YwSUFrelZBcnhKNDhZNVB1UW1vNkZ2RW1SdGxCYU10cVVRc3ZsNUdDam84X1JRVlBiTFpMNnh6eWFNSlN2UFNvbVg4UGJxR19JWHlwVHBzUlowUHRsSDVPMlcteDFLM3ljNmpSaVVrd2w0UW5PMlpyOHF0VVVYQmtDMUstNklZWVdsY3hYMktBLVNwSGlWZ1h4aC1VRUZpM2dqY3NKUEl0dnpjd0N3Q1RHa2JZcTMwNFY2VkF3RVp4ZDlCNU9EVlNGYnlmcG1admVzaGNrZUhITUpPdXdJamxGZVhSLUlvdEtTN3k3QmR3dDRkNHVMV0ludw?oc=5",
@@ -41,9 +24,9 @@
     },
     {
      "title": "RBI Flags Cybersecurity Risks to Banks, NBFCs; Strengthens AI Guidelines",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMklHM0YzREVVSV9jYVhoVlA2NHJ2a1phLTN4b3lTUER0OUM2YjJoWW5ZTGs5WmcwYjhhRHJCSGlUd3Rpc05KdDJmcU9HSjFRamZCdXFjS1JGMGNsNHpIUDduRWVudjc0U0JSOFlua0lkVXhaWl9sTlpkN0dnLVVIZ29rTG5OWXJHanRJVXpRTEdQMERLdWVWeG1aVTAxNnNPcUx4OUJxakVsU3lRS3Jtc2wxVUZwX3lwcUhQWHdDZ9IBxAFBVV95cUxQWW5mc2QwZHpCOEZSMXFQd2lZZE0tMnh0VHhWcmtHamsxMjVtMER1emVaVDM2Mkk4ejV4RkUtWXpPdkYyRmhaWlhiT0hRSWxtcndLS2dKSndNRVFSSm9ydmZiQlhGeWdBMFZNOEptQWVaMm1mbEU1NUktY2FTc3pGTlE1cHlHdTk5aW5iQ3lwblo3azhvV3NoalZmM2Y4WHlzbWEtdUVVaGN0emYtdVloNVRyU1pmWk1vWlVpX3VpWmUxdF9r?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWW5mc2QwZHpCOEZSMXFQd2lZZE0tMnh0VHhWcmtHamsxMjVtMER1emVaVDM2Mkk4ejV4RkUtWXpPdkYyRmhaWlhiT0hRSWxtcndLS2dKSndNRVFSSm9ydmZiQlhGeWdBMFZNOEptQWVaMm1mbEU1NUktY2FTc3pGTlE1cHlHdTk5aW5iQ3lwblo3azhvV3NoalZmM2Y4WHlzbWEtdUVVaGN0emYtdVloNVRyU1pmWk1vWlVpX3VpWmUxdF9r0gHEAUFVX3lxTFBZbmZzZDBkekI4RlIxcVB3aVlkTS0yeHRUeFZya0dqazEyNW0wRHV6ZVpUMzYySTh6NXhGRS1Zek92RjJGaFpaWGJPSFFJbG1yd0tLZ0pKd01FUVJKb3J2ZmJCWEZ5Z0EwVk04Sm1BZVoybWZsRTU1SS1jYVNzekZOUTVweUd1OTlpbmJDeXBuWjdrOG9Xc2hqVmYzZjhYeXNtYS11RVVoY3R6Zi11WWg1VHJTWmZaTW9aVWlfdWlaZTF0X2s?oc=5",
      "source": "Rediff MoneyWiz",
-     "published": "2026-12-04T12:26:46+00:00",
+     "published": "2026-12-04T12:26:48+00:00",
      "summary": "",
      "tags": [
       "Finance",
@@ -111,7 +94,7 @@
     },
     {
      "title": "SEBI Extends IT And Cybersecurity Frameworks To Subsidiaries Of Market Infrastructure Institutions",
-     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQY2FEYlBNbE9qbG1DazVRYXozVC0yR2g2TWpZZFR3MHpUOGlZejIyTWU5V3VISTk1Rk13a2VMYmxMWDVfeUVTb0FLNzNkdll4OW5BVkZXM1h0bmd6R0VFLTlUWDA1c1YwU012cXA0YXhIM0lSdklwTFJOSURGUy05OVp6dWRDUTg5anFldEhQZVFHQ1dKcnJjZzBxTUo2Uk1FWDZHdWdYRGxfb0dad2dDVHNsSEpQZmRaMXlYYXNoajVyRUV4Tk9CQ2R2V1FBYjVHSmlITkxOc3RaT25wZnBsZzlUMUdzTmpBVXktdEZXWDhDX1RydjFDRkM3blbSAfwBQVVfeXFMUGNhRGJQTWxPamxtQ2s1UWF6M1QtMkdoNk1qWWRUdzB6VDhpWXoyMk1lOVd1SEk5NUZNd2tlTGJsTFg1X3lFU29BSzczZHZZeDluQVZGVzNYdG5nekdFRS05VFgwNXNWMFNNdnFwNGF4SDNJUnZJcExSTklERlMtOTlaenVkQ1E4OWpxZXRIUGVRR0NXSnJyY2cwcU1KNlJNRVg2R3VnWERsX29HWndnQ1RzbEhKUGZkWjF5WGFzaGo1ckVFeE5PQkNkdldRQWI1R0ppSE5MTnN0Wk9ucGZwbGc5VDFHc05qQVV5LXRGV1g4Q19UcnYxQ0ZDN25W?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPWVJYTFRzRkZFYTJERzlvc0dtWGtIU3UzeVJod0JoSU9MWmFzZzRWTG05eFVOQWdjQjBPS21WYlZFQno0cFhMcFhHaXpfbWVacHhMcTN1b0JtQjZ0aG1jNWxXRnk2YUFITzg5aUhWcXUtZ3YteWJla1NfNDJGRWJGVDZRSkg4dWpPS2VWdGtlWE96d2lsbXhkUGZVRHZNb3RNeGlVYVo2ZXBudlBBdjZfYWczYVR0c1F5eGk3VHUxclR6bjNDcmVidzRibnNwelZGS2Y5cFJPME9MbXkwVldNWnBtMDlSQUw5azNOZG10a2N3RjU0MHFJ0gH8AUFVX3lxTFBjYURiUE1sT2psbUNrNVFhejNULTJHaDZNallkVHcwelQ4aVl6MjJNZTlXdUhJOTVGTXdrZUxibExYNV95RVNvQUs3M2R2WXg5bkFWRlczWHRuZ3pHRUUtOVRYMDVzVjBTTXZxcDRheEgzSVJ2SXBMUk5JREZTLTk5Wnp1ZENRODlqcWV0SFBlUUdDV0pycmNnMHFNSjZSTUVYNkd1Z1hEbF9vR1p3Z0NUc2xISlBmZFoxeVhhc2hqNXJFRXhOT0JDZHZXUUFiNUdKaUhOTE5zdFpPbnBmcGxnOVQxR3NOakFVeS10RldYOENfVHJ2MUNGQzduVg?oc=5",
      "source": "LiveLawBiz",
      "published": "2026-12-02T09:03:29+00:00",
      "summary": "",
@@ -142,24 +125,10 @@
      "closes": null
     },
     {
-     "title": "Calcutta HC Sets Aside Bank Fraud Declarations for Procedural Shortcomings",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMVRIa3FDWDRNQnd4TFlEQWN6ZDFXc2U2Y21CVFBaSnVzRmRCQXA2SVk4Wk1NTDZEaGtIRTFTZWNxOHZOdUlPZzZQRGRwaVJ1MTFkSGo1blFjLTAzdWlCdzJoWGZCVzZfeFZ1UmVNbHZKcWNKQnpaUEVqWUEwbjRfUUZ0cWUtZXZRcjRSV3BTMWNFSzVRX2Z3?oc=5",
-     "source": "TaxGuru",
-     "published": "2026-11-30T23:58:50+00:00",
-     "summary": "",
-     "tags": [
-      "Finance",
-      "Scams & fraud"
-     ],
-     "countries": [],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "Supreme Court Orders Banks to Release Frozen Cyber Fraud Funds Within 48 Hours",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wWTRZVWtyNHE1blpZRHFyUHI1WkhXLXBRc3ZOVWVTOHlfWkNGdFgzdEYtYmpDS1h2VktDTDRDUEdFZHU0UWlNY2pMY0FYdnk5RVBVYzduVGpJeDVpWkxxYUs1bHJtY1ZtMFJzU3RXUQ?oc=5",
+     "title": "Supreme Court Orders Banks to Release Cyber Fraud Funds Within 48-Hours",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1tZmpDeldDOUdZZWxpRWgxT3R3ejY1WExoRVRSUmtreW9yVmdobnN4WHhFX1RRWEtUSnVTRUZSclRETXFGU2lfbkdVSW5kb0NaaWduNDdaMmhUdlkwN1hsbXAzQjJDUkFM?oc=5",
      "source": "The 420.in",
-     "published": "2026-11-30T13:10:36+00:00",
+     "published": "2026-12-01T06:35:59+00:00",
      "summary": "",
      "tags": [
       "Finance",
@@ -167,8 +136,25 @@
      ],
      "countries": [],
      "also": [
+      "The Hindu",
       "Free Press Journal"
      ],
+     "closes": null
+    },
+    {
+     "title": "RBI finalises bank-initiated mule-account hold rules, removes Rs 1,000 threshold",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5LM1RRNGZIbG9EdUlBVUJhVmt4b29ZMkNxNkdkMDU4TUtJemRMcHhIZmluWFhzeWhObUNEeHJZRmxySTlWaXNSMTlsVTZIWk5pdk84MlZEQW90U3hBTVNQdDBMY1Uzd1kySy1PM0ZLZ0FrR19r?oc=5",
+     "source": "MediaNama",
+     "published": "2026-11-30T09:10:27+00:00",
+     "summary": "",
+     "tags": [
+      "Finance",
+      "Scams & fraud"
+     ],
+     "countries": [
+      "India"
+     ],
+     "also": [],
      "closes": null
     },
     {
@@ -193,10 +179,23 @@
    "name": "Malaysia",
    "stories": [
     {
-     "title": "Teo: MCMC ready to give technical aid in SPM leak probe",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPV2lrdjI0NE1MSXZsZm1kY0xSTkNOT1NtWmdFZ2FhNTQ1WXJzZGJMWmVHU0JMNU01ZUFrekltZkJjaGtsQ0syeGRHRURVRFluV0ZHOVVVeGV6M2padXdmM3htS3lNMC1CTFlockcwMEZaLUFuWkdVR2wzaW9jdkNGMA?oc=5",
-     "source": "The Sun Malaysia",
-     "published": "2026-12-05T14:37:59+00:00",
+     "title": "Deputy minister: MCMC could help trace digital trail behind SPM exam leaks if police seek assistance",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQYmhqVzcwY0NFTWxQdk1Na1VzZFR3OE5jTnBnQWszdzJIQ2ZlOWlheng0Qll4MmtYYzU2V0VtVjBxa3czRHg3UDNSSmdBWEdZbGxIQlFxaEhwSUpiaG9TRlFGT0lyaUxNZGl4RUJFOUVnZXlkRm1xUjV3eGtOWWcwdE5ySWZiRXR4S1JrNjUyZlJoUmhDWkVLRDVldE1uYmRVLWR6U2xaNEI5TTlfb2tEcGtYV0EwWWM5eWRBeWJwaG9pYXVCVmNuekh5TXotcmRtYktpdU1VT3VpMVE3UHBYTC02cGptc0Nob2k5dnR3?oc=5",
+     "source": "Malay Mail",
+     "published": "2026-12-06T00:43:25+00:00",
+     "summary": "",
+     "tags": [],
+     "countries": [
+      "Malaysia"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
+     "title": "SPM paper leak: MCMC ready to assist police in probe",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdE5reDJreEVBa0pVYWc5TEgwUmxwT3pfMHdhUW9qTm1DOTFkb3h3M0NURXk3Z3ZfRGVRYXFTaUl1b3NZelYtb0FOR0lxUnVWQjMxZklyaS1WdF9xbmVZV3VuNHVfemtJa1A3a1RIaWlUX1UybjZWTTJhR0t0NS1hcVpHVWxvYkNYa3B6TUdTeFZkRHRnRExXcC1KeFdSMWVPR3M4NUFpN1NUVm8?oc=5",
+     "source": "The Vibes",
+     "published": "2026-12-06T00:24:00+00:00",
      "summary": "",
      "tags": [
       "Enforcement"
@@ -278,21 +277,20 @@
      "closes": null
     },
     {
-     "title": "Zero1 says customer NRIC and personal data affected in security incident; PDPC opens investigation",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYjg0eENjMHZhOHF4bGg3aWtHbkNCaEdjOVR2RzNkRjRtUzM4aUZnWkM1VHUxZFJDd0thYVdrdGVHbGxLdEpmRXpJZ19JM0QyQm5QYzNteXV3ZEhHcTJKaHlpVWxYV0U1eXhaRDRSWldjUllYaDduUEVnQkhzVk51NWN6TmYxbUhvc1ZYaGdKYWFHSXlWV1FRdGZfc1JaMmNNTkJqYi1LT2dsalZaR2hJbDRlQ0d0NUV0S0czdHBpUjJ6aElSUXgyLThodkVROG5neVpkMWthVE82QQ?oc=5",
-     "source": "The Online Citizen",
-     "published": "2026-12-04T08:12:01+00:00",
+     "title": "Telco Zero1 reports data breach involving customers’ personal details; PDPC investigating",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSWNXb3YySWNGaWRWb2tkVlo5dGV0WmtpdWxaWjVvTnJ0WVNuVzZQLXdoS0dnbG4tY2p5eHFEQU1nQjVCS2dIY0cxOHNBcEwybVVKZjE0MUplam1UX0RFWjZrOFhrd29MbllTenRuM3h2TVJGRUZ3dUoyWGo1aXB6bE9NY0ZFM2w5V0d1VTg1akpsSDRHVDlJc0NrZDR1SVFGNC03bWFQeEtxM0p2NTZpWldBRGg3QU10c0E?oc=5",
+     "source": "The Straits Times",
+     "published": "2026-12-03T15:40:00+00:00",
      "summary": "",
      "tags": [
+      "Telecom",
       "Data protection",
       "Enforcement"
      ],
      "countries": [
       "Singapore"
      ],
-     "also": [
-      "The Straits Times"
-     ],
+     "also": [],
      "closes": null
     },
     {
@@ -374,19 +372,6 @@
    "name": "Thailand",
    "stories": [
     {
-     "title": "Thailand Overhauls Its Data Center Regulatory Framework",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQnhzSHJXbExIRlotWGl2bnF3SDB1ZTNTTlVlYkJGQzJvSUpCQ2c4U0pIQk9CM2RFYVE0bDZBUDVWc1dCUkxPdTJrQ3Fubzl6blZ6WkdvZmpyWEZia1llRUNVUjRXSVV4VzBkelFaMHNMdFJlM0pDMFFFZTh0QVJ5Tko4SXFBU3R5SmJ4X1Nnd1A1STR4VFIySVBycF9xSU5PbDdpeGtHN1hZR0hZdGJ4YTM4LTJxdUs3TXdKcnFyRlhydGNnZlc1Q3hreXp6OTQ?oc=5",
-     "source": "Legal 500",
-     "published": "2026-12-05T05:56:06+00:00",
-     "summary": "",
-     "tags": [],
-     "countries": [
-      "Thailand"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
      "title": "Thailand Confirms Cyberattack Targeting Prime Minister’s Office and Consular Data",
      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVnhILUl0Y2lUQ201Vi0tNjUwMS1lM3RGRmY1Snl2eFRZVmR3Y0JwaG03eXhsZDFCWFBQQUpteHBzbmhONTZ3SkNxNWptS0haQTczaVNEVk43QjdGLV9DdGtNYlpRRnFlYVI0bEJEU1A2V0RDOHZRcXlTZE15clZ3Q2N5QlFnRS1LRThseVVPNFBHUmw5d1RWOHNfaTFoaEhIT0dHWnNNc3YyUFNsX1hwZGxJOFlvVV9vN1l1TnhiMzVTOW50eXhmTUFuaw?oc=5",
      "source": "Thailand Business News",
@@ -423,10 +408,23 @@
      "closes": null
     },
     {
+     "title": "The Philippines: Regional Cooperation to Counter Digital Disinformation",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUnFYQXBGMTF0eFR2bUVYUlJ6Z0ZEa1FnWTY5MVV3eVdBN3Zpc2dzck0yS3VpTUdmZF9jZWlIWldJWXZIY2ZiazlVR2g1VHl6ZUs3ZWJSQUl2TVZ1eDFWY0plMDV4b1pVcmxJZUtKNHF5ZFFtcTU4WjVsV1lSZUNEaGJsS05sQW1qSHl1b2VfSjNOZ3NMTXdGZHRKSQ?oc=5",
+     "source": "OpenGov Asia",
+     "published": "2026-12-04T00:00:00+00:00",
+     "summary": "",
+     "tags": [],
+     "countries": [
+      "Philippines"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
      "title": "Philippine Regulator Flags 11 Agencies Over Late Breach Reports",
      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVWlpamV3Z2pkTmEzYXNoelpWaThYTmVNNnZwQ09tYzhUN0ItbGhGVmwxVk11Yk1RYk85TTdHNTg2UUJQSENsbnY1blJPdVNqWDVkS0hOeDJHekFfREVLeUtEZlFERXNKdVJWdVEyUjN2UkdLcW03Q3BVS195c29GUWFoY1J5TmhJY2xuQVpVUU1aZw?oc=5",
      "source": "eSecurity Planet",
-     "published": "2026-12-03T23:03:45+00:00",
+     "published": "2026-12-03T23:05:56+00:00",
      "summary": "",
      "tags": [],
      "countries": [
@@ -648,8 +646,8 @@
     {
      "title": "Indian Firms Lag on Data Minimisation for DPDP Act: PwC",
      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZE40TEc2UUZmeWZWbWsxeFBORXMxb1h1b2hqdWQtQWlwSUtlcE9wcVladk83cmFNdFY3d3VSMm1uQmpudXRVVHZEd0tUREhsQnZjcGpoQm1zQWp3VkplLUJoSzBueURWR3hhM1FNVk8yS3lEUnF0a1J2djUwbjRKZG9PaG5aa0lDM1J0SzBwbW1leEVkZEwtTTVZMmZUWkV4T1g1ZC13LXNjQdIBrwFBVV95cUxNS0MzQXpSSjRkNHZwSXV2UndmQ05Wa29jenRyT0txRnZ1OWp6Rk45Y2h5V1hBVGRjSU1ZT1phcF9icW1xaGZ2UWNhX0N5TXR4aTVnbHY5bjBhVU1TU3VjX2xrTUFuRUxFaFZpVzQ0MVotbmh1M2xRb2w1VW8tM19iaGRSRXNEc2dWNTkyVmFDRU80Y3g4TnZnZHlMR01tZlJ4SzJVRGIxaERWZHYyWXJZ?oc=5",
-     "source": "Rediff Money",
-     "published": "2026-12-01T12:29:29+00:00",
+     "source": "Rediff MoneyWiz",
+     "published": "2026-12-01T15:00:00+00:00",
      "summary": "",
      "tags": [
       "Data protection"
@@ -711,7 +709,7 @@
     },
     {
      "title": "Thailand’s Digital Minister Invites Nordic Startups to Use the Kingdom as a Gateway to the ASEAN Market -",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWHVHaUVMNkhfcFJocldnMm5hcm16ekxUX1lJeW5rRVNnUzBzVEVxTk9GS0t6S0gzeW14T0ItNmExQk9mSmFkejFGRkNMMFQzcDcyclNyRFBPcEV6Smo5WFpTeVNmeG5ENWpqbjg1azN1VmdLRGZxclFTYzNfSkRtQ3J5bm5PUUZsWW40U2JPTUZpOVRDU2t3MjVqUlExdk1IMXJuYkg4dktLbG1tcGZ6cTdJU2NTOWxPenlIS1FXYm1maEc3Y0NDUdIByAFBVV95cUxNWHVHaUVMNkhfcFJocldnMm5hcm16ekxUX1lJeW5rRVNnUzBzVEVxTk9GS0t6S0gzeW14T0ItNmExQk9mSmFkejFGRkNMMFQzcDcyclNyRFBPcEV6Smo5WFpTeVNmeG5ENWpqbjg1azN1VmdLRGZxclFTYzNfSkRtQ3J5bm5PUUZsWW40U2JPTUZpOVRDU2t3MjVqUlExdk1IMXJuYkg4dktLbG1tcGZ6cTdJU2NTOWxPenlIS1FXYm1maEc3Y0NDUQ?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZVhWWEl4Rk13dkttUTRQZlEwV2VlVjZNQXdGeG5ZS3kxV0F6M3pZVXB2R1A5OW9PR0ZMczFVLW5tdU5OdlNwYl9SbFBMMnlJcHp4dWNZMDViYWZkQWJWcGdUbTdpbFRJcnI2QmYzVXg0aTlOMGFnT2FrbWVfR3VxbUJjeXByeWJlTlZpQ1B4RXA5LXNfV19qRTExd1VpeHdrck00MDlnYm91TkRQdzJqdkFncUhIZzU2X0R4dDF2UDl4bTNQZElwZk13YWkwdEtU0gHQAUFVX3lxTE9lWFZYSXhGTXd2S21RNFBmUTBXZWVWNk1Bd0Z4bllLeTFXQXozellVcHZHUDk5b09HRkxzMVUtbm11Tk52U3BiX1JsUEwyeUlwenh1Y1kwNWJhZmRBYlZwZ1RtN2lsVElycjZCZjNVeDRpOU4wYWdPYWttZV9HdXFtQmN5cHJ5YmVOVmlDUHhFcDktc19XX2pFMTF3VWl4d2tyTTQwOWdib3VORFB3Mmp2QWdxSEhnNTZfRHh0MXZQOXhtM1BkSXBmTXdhaTB0S1Q?oc=5",
      "source": "ArcticStartup",
      "published": "2026-12-03T07:57:35+00:00",
      "summary": "",
@@ -756,23 +754,8 @@
      "closes": null
     },
     {
-     "title": "The China-ASEAN 3.0 FTA expands the scope for cooperation in the digital economy and green economy.",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTkEwcU5CR2hMdnZueER5blVfLUhocl8wOGl2TGpuMnk0SURQNkIzZjJVZzZYTDVjVHpqVnhEZjFrQXJhUmpQeGlqV3hqM3B5MWo4ZjFLWkhrb3RqVUk0Y1F2MUk2Y2pPZ0VsdWtIYVRCSFdvSnA4RFFlUkZzUEJHUXFfVkJDQVRZbmZrVWtyU09oNW5yYU52MVVVdHpPd2JQMHRhQm12NA?oc=5",
-     "source": "Vietnam.vn",
-     "published": "2026-12-02T03:02:22+00:00",
-     "summary": "",
-     "tags": [],
-     "countries": [
-      "ASEAN"
-     ],
-     "also": [
-      "Belt and Road Portal"
-     ],
-     "closes": null
-    },
-    {
      "title": "Singapore calls for deeper ASEAN integration to avoid ‘bending and begging’ to superpowers ISLAMABAD – Singapore Foreign Minister Vivian Balakrishnan said Tuesday that deeper economic integration could help the Association of Southeast Asian Nations (ASEAN) act as a group of middle powers and avoid “bending and begging” to global superpowers. Speaking at a conference marking the Singapore International Foundation’s 35th anniversary, Balakrishnan called for closer regional integration in infrastructure, trade and energy, The Business Times reported. With a combined gross domestic product of about USD4.5 trillion and a population of 600 million to 700 million, ASEAN has the potential to rank among the world’s largest economies, he said. He cautioned against overestimating the bloc’s bargaining power before it achieves meaningful economic integration. Balakrishnan said ASEAN must also adapt to advances in artificial intelligence and biotechnology and to shifts in the energy sector.",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVVIxUUVWZ1lpaVNMYXY3R1ZybmJYMzFreE1PdWVPbjNrbDRaU2FEWmxkMV9yWGNkOHVlODNueUo5ZFY4V1Q2cDZrWVhTMFJkQmN3Q0xqZlp1QldnVTlPMWxhNHQwZGFjTXo5SUwwSlkzQ0ZsUWRVSDF1Vlo3RHNodXBtU1NMalpBSmp0dXFhdkhPTVhrZ1gwN2E1ajF2eHNLM2VxRk44VnJQY0wzM3Bjckpqd3pFVHY4UFhLSFVxZUNhWURIUGJCUGdRU2FqVGpOdXMyVTl3?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOEF3TVlKWS1vNGdta0dDQ2lrN3dRVnhVNkxwWjJuVWpUaEY3bUkxUTBIUHlfMVdUVlIyYkk2MXVBRHZjb0R5LWotdzVLYWJkM3RKbnA4aUxHeXQxdjBWY3F1eEQyeGNHZ3BCQXptb3dmV2dFQ2tXeEdwbUZjblhoelZUdGdYbTBONzdPODdfWjJObHBOZ3F0Z2s3S1Qyb2NhVDQ5dTRiRFpRY01NQmZLc19kOXdKbWZvUkJZelJfcE5Pc3VTZHB4MFBLWXI5TUVneGp1Vg?oc=5",
      "source": "Facebook",
      "published": "2026-12-01T15:20:08+00:00",
      "summary": "",
@@ -781,6 +764,19 @@
      ],
      "countries": [
       "Singapore",
+      "ASEAN"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
+     "title": "Column: ASEAN digital pact opens new space for China-ASEAN cooperation",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1vX0U4NVZ4M0E3bUNITXNSQ1lSWjl6VjJ6N0xuRXJPQ08xTEhwMWVsLVhpTGNZNk85a2xnblZGQVdIS05zdldNT0NxZ3FHYXdZVEVfN0pSQQ?oc=5",
+     "source": "Belt and Road Portal",
+     "published": "2026-12-01T06:41:27+00:00",
+     "summary": "",
+     "tags": [],
+     "countries": [
       "ASEAN"
      ],
      "also": [],
