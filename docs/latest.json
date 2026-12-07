@@ -1,195 +1,13 @@
 {
- "generated": "2026-12-07T07:22:30+00:00",
+ "generated": "2026-12-07T22:46:28+00:00",
  "sections": [
   {
    "name": "Financial Sector",
-   "stories": [
-    {
-     "title": "Razorpay’s IPO Papers Reveal ₹58 Crore Cyber Losses, RBI Scrutiny Puts Compliance Under Spotlight",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQWN6ZFdfVUZZWmVFRGN5aGRsOUhRQl90V19QdXJ2aUx1TFpXd1J3MDQ3UThhRjlrQmFNRFdhUmlXQjVSODM4Y3Q4Z0RIVHVxcUp3SEgzcVdlTnl6djRqSUw2azVlOUVPZTJ6WHYxT2hMQnlTeTVrOWRQekhKUUZEUWhNbVNpU2tMVGVfblBJOEVzSGJRRWgtWEJ3dDllbDhwX3Awb1ZGRDVUcWZ3QkJQQnQwQWhhU1hfUXFwaDZyemllNUZGdVhnbENGdjNKU2gy0gHWAUFVX3lxTFBTaUZqVEJQQnR4VnhreU1qSGkycnJBYWN6TEtVYlFLc0tGZW9pc2RGS1pxUmhmQ3lpTjNLSzJQdmNEZVVPbzE4UkY4VTRPSmVoVXAxMFdMS1ZtdTBnelBXR2oweU0xR05fZnJKQUxPbUxwSnpSem9nR0VUN1pLeEhad0VfZ0tCNzRyR0lBcXhzMUJ2OU9raE5ESFhzaGJhWEpHWjktNU4ybHR0N3lhOUp0emk5WDdEUmhHQW5ZMEItR05QV2FETnc0eG5qdHZFM2xJUE83MVE?oc=5",
-     "source": "Free Press Journal",
-     "published": "2026-12-07T04:52:48+00:00",
-     "summary": "",
-     "tags": [
-      "Finance"
-     ],
-     "countries": [
-      "India"
-     ],
-     "also": [
-      "Rediff MoneyWiz"
-     ],
-     "closes": null
-    },
-    {
-     "title": "Razorpay draft IPO papers list financial losses from cyber incidents, RBI flags on rule violations",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSVA3MkV2a0E1SzRUckszUk1Tb1BFeDlYVm5wMkVxNVBhMWNzRnJJVFMtTmxmSVZpdXVqT2ZUeUxTWEM1am5Kcms0ZFRYSzZLUmg0X2J6TEF6TVVlYmxWc3hEUEtfWkphNFIxSVZ5LWpVdmQxM21hVXJNZGFSWEh5eDlDdGRwM1JFYjFIVWRDc283eGVvVmJncEJfMzRoOGRYbU5XS1JRUXJrM0dyLUQwanVSN3Qxa3RmTWsyU1hoLWdHaXNkaXBPTy0tdUJEWDRUcTYzM2w1MTZJZkXSAeABQVVfeXFMTnZOaGtfMnJlVkE5dFV1NTBKV0RMZ2xGalBfRlF5d1lTQ3JrNE5Ddm53Q3ktY1pqOHFMTUxyd3BpQ2pJTUVwRkJzSllCODFvVjJFb2F5MmFld3pLZ09rODFlRW1UNVJYN2x5aDlNXzl3bTBGdkJTNzZfQ3FadGFheFhDM291X25JY1VlT2prT3NfSTFWZl85YjlST1FWdXFsbk93VVdBckpCNUpnMGN2ZWUtX2lYdlUtdFlPbmRTRTRQX3h3ZDRjVUJ2SUQ0ejQybWhYOXQ3RDNYd25jT1B3aHI?oc=5",
-     "source": "MillenniumPost",
-     "published": "2026-12-06T19:01:20+00:00",
-     "summary": "",
-     "tags": [
-      "Consultation",
-      "Finance"
-     ],
-     "countries": [
-      "India"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "Digital Arrest Scam: New RBI Refund Rule From Jan 1, 2027",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9IQTk3RHVlVVQwR241OE5iVTZ4MEUxUmp5bkhPckswOE1ubHB5TkxReWdEUGlkUDdSbDF2eWozLWtGTHlnd3Q4TXVXUGk5ejBOU1Qzb1VTMGFQemVkeWJFbkFtWnNIcWxfc0NN?oc=5",
-     "source": "Geekman",
-     "published": "2026-12-06T08:24:36+00:00",
-     "summary": "",
-     "tags": [
-      "Finance",
-      "Scams & fraud"
-     ],
-     "countries": [
-      "India"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "SEBI's Tuhin Kanta Pandey flags AI, cyber risks; outlines 10-year roadmap to future-proof India's capital ma..",
-     "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPNGptVlVsU2wwazJydF9Zb3FEdGdLb1ktTjZZc1Bib1JqZVNFUzV1YjBzaWc4eG1iR1k3SUxYNkMwTmRIeF9jVFA3YlktbFNMZXNGY1lka1R6ckJHcER2dUwtSDc2SVJSLXlwNDI4LXAtZUZ3NmVnWjlYV2E5Vy1TNFhGdDJISG8yRm42SHZFZUxpYkw5YmFsVUJQSFpWa1NsZFRxQmNaczAzci1FdEJ6QnFGaVdpaW16VEdJalhUU05zREptbmxSSzJwUDBMR1JrZ2Jlc2N1X0pnR3BOZHlNaTVxNU45b1c0ZmZxZVoybmc5YU51MXhHZGhoZkxVR3QwTUtPNFk1UzFMQdIBjwJBVV95cUxNTDV1c1BrbGlocEhJQS1UenExUFczRjBJQWt6VkFyeEo0OFk1UHVRbW82RnZFbVJ0bEJhTXRxVVFzdmw1R0NqbzhfUlFWUGJMWkw2eHp5YU1KU3ZQU29tWDhQYnFHX0lYeXBUcHNSWjBQdGxINU8yVy14MUszeWM2alJpVWt3bDRRbk8yWnI4cXRVVVhCa0MxSy02SVlZV2xjeFgyS0EtU3BIaVZnWHhoLVVFRmkzZ2pjc0pQSXR2emN3Q3dDVEdrYllxMzA0VjZWQXdFWnhkOUI1T0RWU0ZieWZwbVp2ZXNoY2tlSEhNSk91d0lqbEZlWFItSW90S1M3eTdCZHd0NGQ0dUxXSW53?oc=5",
-     "source": "ETLegalWorld",
-     "published": "2026-12-04T15:24:19+00:00",
-     "summary": "",
-     "tags": [
-      "Finance",
-      "AI"
-     ],
-     "countries": [
-      "India"
-     ],
-     "also": [
-      "The Tribune"
-     ],
-     "closes": null
-    },
-    {
-     "title": "RBI Flags Cybersecurity Risks to Banks, NBFCs; Strengthens AI Guidelines",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMklHM0YzREVVSV9jYVhoVlA2NHJ2a1phLTN4b3lTUER0OUM2YjJoWW5ZTGs5WmcwYjhhRHJCSGlUd3Rpc05KdDJmcU9HSjFRamZCdXFjS1JGMGNsNHpIUDduRWVudjc0U0JSOFlua0lkVXhaWl9sTlpkN0dnLVVIZ29rTG5OWXJHanRJVXpRTEdQMERLdWVWeG1aVTAxNnNPcUx4OUJxakVsU3lRS3Jtc2wxVUZwX3lwcUhQWHdDZ9IBxAFBVV95cUxQWW5mc2QwZHpCOEZSMXFQd2lZZE0tMnh0VHhWcmtHamsxMjVtMER1emVaVDM2Mkk4ejV4RkUtWXpPdkYyRmhaWlhiT0hRSWxtcndLS2dKSndNRVFSSm9ydmZiQlhGeWdBMFZNOEptQWVaMm1mbEU1NUktY2FTc3pGTlE1cHlHdTk5aW5iQ3lwblo3azhvV3NoalZmM2Y4WHlzbWEtdUVVaGN0emYtdVloNVRyU1pmWk1vWlVpX3VpWmUxdF9r?oc=5",
-     "source": "Rediff MoneyWiz",
-     "published": "2026-12-04T12:26:46+00:00",
-     "summary": "",
-     "tags": [
-      "Finance",
-      "AI"
-     ],
-     "countries": [
-      "India"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "Ghaziabad consumer forum cites RBI rules, asks SBI to refund Rs 69k lost to cyber fraud",
-     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdTJKbUhLVE01cnYyMnJvSWNFWUQ3SWxqYkNEWWFLZXRqMGVwLXY5OVBEZWlaLWVEREc0OEI2MGs1eTVYUGJWSUxLRkgyQTVKZ1VrYk1Halo3czlBRjNFVEFOVXFSbUZ3N2djWkVuYU5ZREpjMlJaLXhuaEhyaTM1TW9FWm5KQ29GUjhmcTdhSy1kVVcteFZkYzVsbXRIdGpwTkRkV0ZLT0JNOFdYZU9NSEhxQmNKc19STlpjaTNvZHI3aW5sZ2Y4MzE0S241eGpZc3J6N2NLYm9tY3pUMENSZk96Ukk4alhhUV9JdFcxc3nSAfYBQVVfeXFMUFJaam5idmpzdjJNSGk0QnE0OHFLcWdKNzdQeUw4Uk11NW4wa2dqSkpyRndRelNqTndXUnAtWFVJMGQ1Ny1FODN0M0NGS1BJOEI4TkEwZVZRVHo1dGlVcGlocHAtVmxQQ3B5SXhyZFNUNTByU1VUTUFveWhyaE1SREdPak1qell6UDlTMTJ6VWR3NmhFZUE0SUlKb0J2dHNqSFN1M2ptQjQ0NjZ5dkhJRUt0WFJQRWo1VlNaMmRDQ2ltRVR6WGxScG9kVHpKMW5GLWhNcUh5R2Jrd1RmZEJSYTNSNFFMbGJidms4X01MUmdYdkg4aWF3?oc=5",
-     "source": "The Times of India",
-     "published": "2026-12-03T04:17:00+00:00",
-     "summary": "",
-     "tags": [
-      "Finance",
-      "Scams & fraud"
-     ],
-     "countries": [
-      "India"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "SEBI Extends IT And Cybersecurity Frameworks To Subsidiaries Of Market Infrastructure Institutions",
-     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPWVJYTFRzRkZFYTJERzlvc0dtWGtIU3UzeVJod0JoSU9MWmFzZzRWTG05eFVOQWdjQjBPS21WYlZFQno0cFhMcFhHaXpfbWVacHhMcTN1b0JtQjZ0aG1jNWxXRnk2YUFITzg5aUhWcXUtZ3YteWJla1NfNDJGRWJGVDZRSkg4dWpPS2VWdGtlWE96d2lsbXhkUGZVRHZNb3RNeGlVYVo2ZXBudlBBdjZfYWczYVR0c1F5eGk3VHUxclR6bjNDcmVidzRibnNwelZGS2Y5cFJPME9MbXkwVldNWnBtMDlSQUw5azNOZG10a2N3RjU0MHFJ0gH8AUFVX3lxTFBjYURiUE1sT2psbUNrNVFhejNULTJHaDZNallkVHcwelQ4aVl6MjJNZTlXdUhJOTVGTXdrZUxibExYNV95RVNvQUs3M2R2WXg5bkFWRlczWHRuZ3pHRUUtOVRYMDVzVjBTTXZxcDRheEgzSVJ2SXBMUk5JREZTLTk5Wnp1ZENRODlqcWV0SFBlUUdDV0pycmNnMHFNSjZSTUVYNkd1Z1hEbF9vR1p3Z0NUc2xISlBmZFoxeVhhc2hqNXJFRXhOT0JDZHZXUUFiNUdKaUhOTE5zdFpPbnBmcGxnOVQxR3NOakFVeS10RldYOENfVHJ2MUNGQzduVg?oc=5",
-     "source": "LiveLawBiz",
-     "published": "2026-12-02T09:03:29+00:00",
-     "summary": "",
-     "tags": [
-      "Finance"
-     ],
-     "countries": [
-      "India"
-     ],
-     "also": [
-      "ANI News",
-      "BusinessLine",
-      "Moneycontrol.com",
-      "The Economic Times"
-     ],
-     "closes": null
-    },
-    {
-     "title": "Sebi expands tech governance, cybersecurity rules to MII subsidiaries",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQX21wTEVqVnFoalBXYW43M0J6aEZ3dFpnLTRHbG0wT0c2MTY1ZU1iZkJhTlhrX2tTS0NUVnBwYnUyR0RBc0dNUXB1LUhSdnZibFNtMUV2aDZvRmJlLWtHWndRaTVOTUhyb1ZLR0JOTnVHU1k5eWJUd1B3OFZqMjhUNm04VmZNb1EzVFMwUWdBRVREc0w4blIzclI1Zw?oc=5",
-     "source": "FlipItMoney",
-     "published": "2026-12-02T06:01:37+00:00",
-     "summary": "",
-     "tags": [
-      "Finance"
-     ],
-     "countries": [
-      "India"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "Experts: RBI's updated KYC rules aim to balance fraud prevention and user safety",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNX2pnWHlmYjd5amdaUVZmaW1WaGhwNGZDT0RaMDBpaEt4blZERDMzN2x6MmhHbEV5NEhpcU1TaC1aaTMwaEdFUl9ONUpXd2psYXFud2xlY0tXaElTWlpRTEZqVVR1ZXdkN2h6UU9iOXQ5R3psbXptMHJFUXpQaWgwWDVTLXZtbUZaSHh4ZFNEQ0RKbF9FNWt2RUQ2OW1CWTZlNFpWMTloeGQ?oc=5",
-     "source": "FlipItMoney",
-     "published": "2026-12-01T07:43:45+00:00",
-     "summary": "",
-     "tags": [
-      "Finance",
-      "Scams & fraud"
-     ],
-     "countries": [
-      "India"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "Supreme Court Orders Banks to Release Cyber Fraud Funds Within 48-Hours",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1tZmpDeldDOUdZZWxpRWgxT3R3ejY1WExoRVRSUmtreW9yVmdobnN4WHhFX1RRWEtUSnVTRUZSclRETXFGU2lfbkdVSW5kb0NaaWduNDdaMmhUdlkwN1hsbXAzQjJDUkFM?oc=5",
-     "source": "The 420.in",
-     "published": "2026-12-01T06:35:59+00:00",
-     "summary": "",
-     "tags": [
-      "Finance",
-      "Scams & fraud"
-     ],
-     "countries": [],
-     "also": [
-      "India Legal",
-      "DT Next",
-      "Free Press Journal"
-     ],
-     "closes": null
-    }
-   ]
+   "stories": []
   },
   {
    "name": "Malaysia",
    "stories": [
-    {
-     "title": "In Singapore-style ‘corrective order’, MCMC demands MalaysiaNow amends headline, caption down to the last line",
-     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNRG5pWjFhT2VUcHl4VDBaaWdQTDFyeFZZQnRRTnlPeGhkMGNmWlNIV0hjMzFPYm01ZnhTUmZiZ0VsTHNick5xRUtFSWtkdDE2TWFDdF9QMDU5ZktXbjhhaTdTWXlwYWFvT0RTNEgxc2FjWmFWdXhicHVGOXNGZTVVdW54YzhEU0FrcTMwV0lpQXJHUURGNUNJZ2ZGRUg5M0xZaVZvbW1UYlhFa0JXRWQ3Nkc2VHIxc1dEdVRzUFBvYmlNVWpUVENBb0lXU0tUdzVYdUhsUzZwSVp3bGV3OXBUV0JjSmU?oc=5",
-     "source": "MalaysiaNow",
-     "published": "2026-12-07T06:29:25+00:00",
-     "summary": "",
-     "tags": [],
-     "countries": [
-      "Malaysia"
-     ],
-     "also": [],
-     "closes": null
-    },
     {
      "title": "Deputy minister: MCMC could help trace digital trail behind SPM exam leaks if police seek assistance",
      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQYmhqVzcwY0NFTWxQdk1Na1VzZFR3OE5jTnBnQWszdzJIQ2ZlOWlheng0Qll4MmtYYzU2V0VtVjBxa3czRHg3UDNSSmdBWEdZbGxIQlFxaEhwSUpiaG9TRlFGT0lyaUxNZGl4RUJFOUVnZXlkRm1xUjV3eGtOWWcwdE5ySWZiRXR4S1JrNjUyZlJoUmhDWkVLRDVldE1uYmRVLWR6U2xaNEI5TTlfb2tEcGtYV0EwWWM5eWRBeWJwaG9pYXVCVmNuekh5TXotcmRtYktpdU1VT3VpMVE3UHBYTC02cGptc0Nob2k5dnR30gHzAUFVX3lxTE5BcElmUU5ad3dHU09MMzh2a3JCdEVKT0RiUklzUm14anAyX3AzTWxJMDlkbS1wNXlrdEwzN1ZOOXZJS3FsdnZVM3ZveFlja0N3dHlRMDRoV0dJVnNuano4NVY4dVRiTnNxRTNNdGtHQzFFWG13eVNKc2QzaVlMWWhZTGx2TW1WZXlfdHUtT1BDZVlCRDg3TnU3OE1KclktNWxHMUN4Y05vTER3NTV6SkhOendyQWZKYmlBbzhKQlJ3RHh2RTZTNHYzQjgyRmtjYXpTSVI3UDZiRkdMVlVWaTdqb1JzM251NnJWVzVWb0IwajdBSQ?oc=5",
@@ -219,36 +37,23 @@
      "closes": null
     },
     {
+     "title": "Digital Ministry: Malaysia’s RM385.7b data centre boom draws 7pc of peninsula’s electricity supply",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPa2VxVkRiMkhyeG8yNm9GVlp3STh6d3U3MEpGejFmSmVnOVM3YWs2SDBhVDVSWWxhaTlpdzMzbWxfNXp1TERQQ2pybjQzTGpDS1RaZG0xalBWZ3RIcTcza3VJa3VZYldPd29ZLXIwWkxCVVpHYk94QkMzdWstRmE5YWpiNklBVUFnY0VSWEJFdW8tNVZsQklVMTlDc2o1QzhIeGt4RG1nMTBSdUFDZEtObjFDdVhwb0RMZmdudi1MOWFDbE1qc0lWLUE0RkUtZEVUNHRVY1ljYk5YbGJiZTF1dmNiZFptTHfSAewBQVVfeXFMUHBJWnF4Z0lpQWZRSHU3NS1Ral9OQTQ5dUo3aDhLcTBhSG5pdFpzdjlnUUpfY0t6MkxMeUxQTXhuREt1MG04aFVnQ3BCWDJ5czNxcmVrZHJjT1BkeVY2c2VuUjV5QTdwWExabWJaZDVUWnE1b1VEQnNpOWstcGFfRS1vM1ZVdlJ1c2xQRTJPM0ZoSzVjbGNXNVh3eDVCWUs0R0tNektNaTZkRDVyMEU1VFp1el9yVU9KNGE5RWdMcFRBME5NUmZUOG1oUkEwUnpQY2FsVjhwWVY4Q01Ob1BrZTAzbVd5M0VuNFhfOXE?oc=5",
+     "source": "Malay Mail",
+     "published": "2026-12-04T01:18:45+00:00",
+     "summary": "",
+     "tags": [],
+     "countries": [
+      "Malaysia"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
      "title": "Malaysia Parliament to examine strategy against organised cyber threats",
      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVThlOEhaWkdEZ2Z5bnlyRWw3X19XSndjdGtvQmxjcEdjSnVjSG50WXl5ckF1MEZmcWxtUTFIM214aGRBTm4tUUZJN0E4aE1NOXF0d3g5OGpVRkI1MmdOdDNOWURkQlRmR1hHcEVGSTM5dWFSYjFWd1ZRcXdEX1o3eEs5TGV5QURxenVNYWFGd3ZCRE9zeHk0bGpkeHRYVVhzMUcyX1pIWlI2d3FDZndibFpTYjRzeGZEX3VXaUU2bzZTajRzaVhBNDJUYnI3Vm5rWWRv?oc=5",
      "source": "ET CIO SEA",
-     "published": "2026-12-04T08:03:45+00:00",
-     "summary": "",
-     "tags": [],
-     "countries": [
-      "Malaysia"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "Digital Ministry: Malaysia’s RM385.7b data centre boom draws 7pc of peninsula’s electricity supply",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT1d4XzVYLTJadjRTakZCaXBjV1JrRzRzSkMwSllPTm5WcWRLbHJyZDZKQ3J1MzZ1Sk1PSTRZMFotZi1aci0wTWh5M2Y5MkhmOTVGRXlmd3NwQXNpYVJnY1RTUi1ReWVZNDRoNGQ5aWpUbWF5aDc5eVdwOUxTOGN3UU1xbFd5RlRB?oc=5",
-     "source": "Yahoo",
-     "published": "2026-12-04T01:15:00+00:00",
-     "summary": "",
-     "tags": [],
-     "countries": [
-      "Malaysia"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "Viral SPM leak video: MCMC to act if complaints received",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNU3BQdnhEYlNpMW9xeFpWcXB3UmcyN2xpVUh4R25iNzRsRkdzd0V2YzVsWFgyLUpqdUpSSkM0YmNyYVVPc3FFVHlVcEMzMUFoVWg3NmF0UGoyT0lTZV81LXBkekRhTmdCQTNTWEp5X1JIZGJOQ2lwa1JDVFJpb3RPZw?oc=5",
-     "source": "The Sun Malaysia",
-     "published": "2026-12-03T05:46:59+00:00",
+     "published": "2026-12-04T01:09:08+00:00",
      "summary": "",
      "tags": [],
      "countries": [
@@ -262,6 +67,19 @@
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMThzbWhrWlVpeUZDYlpYY250TWIwOC1oZUNOVUhMRkpLV1dYdnduYXpvU1o1SXhNZG11cTJKWTJGNXhINTlIVFhHSDdTZmxfWmtKSkNXUVFtdGlnbWpvbkkzbFo3bV9sdHNNaTc0Uy1rWDZya2hGWVhFVzBManBGdFlDcGZoMkZJOE1TekpxcEtYcUpjd0ZmVk81S21xNmNJUTJMeTFrdXkzemcyUFlxa1pQRkc?oc=5",
      "source": "Free Malaysia Today",
      "published": "2026-12-02T12:07:00+00:00",
+     "summary": "",
+     "tags": [],
+     "countries": [
+      "Malaysia"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
+     "title": "MCMC has no power to order ‘shadow bans’, says Fahmi",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZkpqSzBkVDBIcEtNbV9ITDJtSnBMeEZyZmlheVpjMHF1cEdIRDFRUTFFXy1YREVRMEswRmx5eTdsSTBrMnliZ1MtUXJVanpQVnBxdHpDSVk4OXJFdkEzdXBCVkwxZldEa0FyU1J5WU9VTTBkak9GSGF6ZjJveGRhN05PdmVOVVdPZkkzWXVoMFhfRVY3anJHYkdBY0tpc0cyUms4ZjllemgxTjlzazQw?oc=5",
+     "source": "Free Malaysia Today",
+     "published": "2026-12-02T05:57:00+00:00",
      "summary": "",
      "tags": [],
      "countries": [
@@ -335,7 +153,23 @@
   },
   {
    "name": "Indonesia",
-   "stories": []
+   "stories": [
+    {
+     "title": "Best Online Casinos in Indonesia 2026 – Rated for Payments, Licensing and Games",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBDUTkwYVdPcmlEczRtekZPV2ZXWldHYjdVSWE0dzZ0TWlhZUUxRk1tcndVZHM4T0RqRFVsUWcweldROHF4ZWdvSE9WREc4X2w4Vnh4QmZaQm5FOTdmY01ndnFFbw?oc=5",
+     "source": "Esports.net",
+     "published": "2026-12-04T08:00:00+00:00",
+     "summary": "",
+     "tags": [
+      "Finance"
+     ],
+     "countries": [
+      "Indonesia"
+     ],
+     "also": [],
+     "closes": null
+    }
+   ]
   },
   {
    "name": "Thailand",
@@ -350,9 +184,7 @@
      "countries": [
       "Thailand"
      ],
-     "also": [
-      "Beinsure"
-     ],
+     "also": [],
      "closes": null
     }
    ]
@@ -424,14 +256,26 @@
    "name": "Vietnam",
    "stories": [
     {
-     "title": "Vietnam Personal Data Protection Law: Consent and Penalties",
+     "title": "Vietnam National Data Exchange Opens: Public Security Ministry Unit Both Runs and Supervises It",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYzB3TnplQ2pVU2VIX28zSUhyaE5QM3RSY01ucXBoY0FmdnNTQWR2WERhVFRpejhuRW9PVVEyT1YzNVQ4OHJDSnFOd1ctRHhpTm40RFNFNGwtOHdNeDgydFFOcDB3SVZmTGROTkhJWDROa3RRcHBxX3JhZHRINnl2VWthRmVaMHNkTUpQRXI3dVBtNk1PYlZpVGF0WWYwbEVyMnhFS0hlbjZzZVdwZWtJejBzQjIxZXAzc19aQ0lrMlN4eGM2cUpWYnFMVkdGMDBJbTRDamRVMnJ4cEFJT2c?oc=5",
+     "source": "Tech Times",
+     "published": "2026-12-07T10:31:55+00:00",
+     "summary": "",
+     "tags": [],
+     "countries": [
+      "Vietnam"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
+     "title": "Vietnam’s Personal Data Protection Law: Can Businesses Reuse Customer Data for Marketing?",
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZzRndkJ1TGxROE83aGdaY21MendtZ1hBRm1sUndJdlZQUGI5eDNIcVZLRlBlRnBWYmZVaURZTTZ0RnZYUkpBTjFQaHVoU1JfOGZFay1DaExvMGNFYWRRS3BTQ3QzVnhSRjEySERiNllKQVV1dDkzNHhfekJkSlFiaGwwMjVUUW5nakJiUWJhMTZOUTl4al9lUkc3WQ?oc=5",
      "source": "Vietnam Briefing",
-     "published": "2026-12-07T06:35:50+00:00",
+     "published": "2026-12-07T06:36:12+00:00",
      "summary": "",
      "tags": [
-      "Data protection",
-      "Enforcement"
+      "Data protection"
      ],
      "countries": [
       "Vietnam"
@@ -440,10 +284,10 @@
      "closes": null
     },
     {
-     "title": "Cambodia, Vietnam boost digital cooperation",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNR3JldDlMSkdpMWlGZmNkVHJsYXRfYm0wMjNMODZVMVdNWm4zWWxGUGdnTDdBU0pqdm0xM2oxcG43RGgwZWdzeGkzMzlqd0NWRXVuOTVveXJVRldrSWgzUmxYV3dkczNVUzI3YmpVSjR5VmhGMUp5OWl1OTFmVjJIU0p2elFCRU93Q0E?oc=5",
+     "title": "Vietnam, Cambodia explore cooperation prospects in sci-tech, digital transformation",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNek0wM2k2Q2VXUnhlVk1NZDZsZWxxUXVGTDNEOGJlTTNDU2lkRVF6ZTlyenhvUG1JY2QwSXRVRVV4WUx1b1ZGUVJpSXdLZmgycFkwUlVlZm9GU0RIQWIzbV85cUkycU1JYjdWa3ktd2ZqWmJqQ2daQUt6R19fbUJzVDF1bUpPM3h6ejlKU0NCbndVcEVLb2d2d3NNRE90SGRMbG5QdjB1NWh0RHdTWmhjc1dvMlJLQjBfYzl4LV9R?oc=5",
      "source": "Khmer Times",
-     "published": "2026-12-03T17:02:55+00:00",
+     "published": "2026-12-02T17:00:37+00:00",
      "summary": "",
      "tags": [],
      "countries": [
@@ -458,28 +302,30 @@
    "name": "Australia",
    "stories": [
     {
+     "title": "Meta Blocked 1.5M Teen Accounts Under Australia’s New Social Media Law",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUDlrYUpXZ2Z5MmRiN3RCdllBMzlMUk1KTG5xMzY5YnUwZnlGRENVRTBEOEFxY0VWSHZ2WHg4Z1lMSnJLQ0tUcUFScWc5OE1NN21DUHRwbEFiSFBHNmlWS0JGa0tVQ1ZSOVY0cVUwVzJpVUJuSGotWUtqVlBkSUhNOVVIQTlhT0tYcFNSZ1VZZllCVE4waVIwOW1XOGs2eEk?oc=5",
+     "source": "Gadget Review",
+     "published": "2026-12-07T15:43:59+00:00",
+     "summary": "",
+     "tags": [],
+     "countries": [
+      "Australia"
+     ],
+     "also": [
+      "TradingView"
+     ],
+     "closes": null
+    },
+    {
      "title": "Australia’s CISC steps up SOCI Act enforcement, warns critical infrastructure operators of regulatory action",
      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQZ2YwcXFKeEplMFlUekVyQkFLbGJTR2RkVzVQMWhJcEtCRUloSF9EOGgyQjVpaVZSS2NzcUdpNjZ1cllqYzBuaEV6U1dyWkFpdjMzRjduSzJZN3lLVl9EZkRPTkIwRkdPakRPcXJtSTF6UWZSQkROOFNGZmxGZXV0S29NVThMWVdlZnAwdFZ3WTlLdkwzcW1xcEtSNW5zUTQ2TDlTMG5kX2RSYlUxMEphN3ZNQU9vdXdMMEluMUNQa3ZjWS1pWS1NcGMxbmEtaGxqZ0xGVGdxVlZDYlYxY1JPUGpGMmZ1eU9kcEk2Vmp0aw?oc=5",
      "source": "Industrial Cyber",
-     "published": "2026-12-07T07:17:11+00:00",
+     "published": "2026-12-07T07:20:08+00:00",
      "summary": "",
      "tags": [
       "Critical infrastructure",
       "Enforcement"
      ],
-     "countries": [
-      "Australia"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "Meta Says It Blocked 1.5 Million Teen Accounts Under Australia's Social Media Ban",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNamM4X0kydDNJYUVBQzhtZGFqRi1lYU9KME5oNThqTndmbzg1QTUwSzRPWHFSb0lvQWkzV0VqMnJvVHVnM1FoLUhMM3J4ZFE4N1JZMVl0ekVnczc2bS1kTEZLcVBLRThtcU5SSmdjdjhPVjZVU3prYzJMbFdKRFA1LS1FNVFlMkNWY2N2bjZJNjZpd2hBQi1ubm5qemZ5Q191V0FCcHJLYXBoNWZNTVdmcGhPUG5Mb0I1QjlOU3ZMVWtEOFM0endyR0RFWTdRQVQ5MEdROWFNYw?oc=5",
-     "source": "TradingView",
-     "published": "2026-12-06T08:08:00+00:00",
-     "summary": "",
-     "tags": [],
      "countries": [
       "Australia"
      ],
@@ -514,7 +360,7 @@
     },
     {
      "title": "OAIC privacy policy compliance sweep: first infringement notices issued and common mistakes to avoid",
-     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNN04yZXdHN2g1LW5TeTF0T0FtRUVsc085S1NtSjZPR0xzT1JCMEdCRG5fM3lITXhoU00wbmx6bGt1UlhzT2F2bmRhNE9WVVktbnJmZDR6VUVXbnZJWElsZ0ViYjdMTW54M2V0bXVDTkNMVzRPZExlVHpOU1Rqd085SlNCYUllS1Y0VFp3ME5zN2R5bTVXZGtRb1NPV3JJZ091TkpQWlM0dXFmUWZpM2wwV3lMMHlRejhXVWFVOGNrM0dFMGMzT0NPdXN2LUQ1R1hGRTJHUVk0WExRbG9QQl8w?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNalJGRUJ3TGswY2V2RGJOem9VekRoczFrSmJ5RW9ZbFdXMThjemF2cFVMNnVTVUd5LVdRSk52bk9FdEFGTEw4c3dReFliaHBNWjY0NzBDdmlXdmZva2pkeUx3Nzh1Ml8zNUVGUE01aVNQb3ZaWXdrNzZmQUJyS1pXcmZKRmlmRGwxYXhhOHhhTGVyRWZ3SmZTbTQ4NExrZ1hkbmNKdFZPUl9uWEpHdmU3SnZXMmFlZmxhd0Q2WGVIVXlSVHZGU1pFVlNvRmt2WGlvTTVVdUoyLW10Zw?oc=5",
      "source": "Lander & Rogers",
      "published": "2026-12-03T08:00:00+00:00",
      "summary": "",
@@ -561,10 +407,23 @@
    "name": "India",
    "stories": [
     {
+     "title": "MeitY mandates 15% IT spend on cybersecurity: Secretary",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVnJBM0JKWUxmQlh3eXNYaENhNXBUUnF1akhHcFd5M1owdVlQYTNKTDEyQVpJLVVpS2JPR0NjOUVVRi1nUXFqMk1ULVZTMFM0dFU0cHh2S05OeUpucjJqdVdlcG1rT2dNRjVWWnE2VGF1bE9SbTlIWktBbE5lVm1Mc3ZHOHhxZi1sazktR2NBbGlsUV9JMkY3d2dyUHFtMENxT2xLeXlMUFV6Ul9jZ2JvcnNxZ004R0NRMEdDeXlvdVdOOW1YdWZv0gHMAUFVX3lxTE00R0xvT2M2Z2VkbFlER3hEQ0ZBUVJBNXlxRng2eUg5eUVyZGtFZ1lLZHdGNXowTnJWUzNvUWQtbEJ1M1NBbUtneGFvTUZrR1psTi1RUV9hWThadzhIdmdGX2NaVHNwVnk0WXVfbTFCUk1Gb1BYUEtleDhJTng3UEwxM2d0Y1cxSGtkN3ozanJ6ME5JeDR6VjYwX2lvTEc0ZUxETUhwTEUxc1BLV2lQRHdYM0xzV1EyeDBnRlN4eTdUSV9vODV6NzlyNDlNUw?oc=5",
+     "source": "The Times of India",
+     "published": "2026-12-07T17:05:00+00:00",
+     "summary": "",
+     "tags": [],
+     "countries": [
+      "India"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
      "title": "DPDP Act and the consent reset: Is India’s ad industry ready for a privacy-first future?",
      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQUdOelMyZXFjTmJVQzJkdTVwQ0g5Qk1HbHVhQk1sV0oyNUlZYUhSR0dvTm1HUmdQNEhTOVhQWFdhc21WdmJLMUxzNFpxbnFVanBSTEZ2c2Z3ZVpCeUhPY2ttVjd2Y2JJT1loV19rTUV0SHY4MTBKbDY2UHZxSFJKVEJjNEJLV2xGekpLMGhyT19XQkVTQ25kSTlBRWxSZTZTRTVNVlA1VzdDQ0dwU3hxQXNoMnNtM2hxaWlKZQ?oc=5",
      "source": "Adgully",
-     "published": "2026-12-07T05:26:59+00:00",
+     "published": "2026-12-07T06:24:26+00:00",
      "summary": "",
      "tags": [
       "Data protection"
@@ -607,14 +466,12 @@
      "closes": null
     },
     {
-     "title": "The Systemic Risk Question: India’s AI Security Auditing Guidelines (2026)",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZDRCT1hoVUFoM3d3a3JZejZIRGNCNmlVTkZ2RVB5WS1uQWY0UDZlRGMtcU5LR3hGNTFJSDBhTEtETUdqV0FDUzAxQ2FuMU54d3pibFc3ZVB6eVprdzZJUUJ1dm55UXQ2WU14elhWU29ZX2xwUl9kaE1uRkJrQzlQT1dGWFdFdEpoeVE?oc=5",
-     "source": "IMPRI Impact and Policy Research Institute",
-     "published": "2026-12-05T08:45:14+00:00",
+     "title": "A hacking group's orders named an Indian toll plaza. NPCI, NHAI and CERT-In have not said a word.",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcncyc3NMa1d4RHpvVzJWMVFDX0w3d3E1cHpuT0VlZXlHUTlQLWVyejdWejRuVC13QThPUXJLa2xfMDhFZ01BQ29FRG5WUW5rdHF0clhST0pjUHBFRHBINDdYT1pYcEtuZEpOR2xZTEQ4cXl0S2laWkpmVENqMHNMeEJQM2tlZmVYaTVXTGh3SjJZSkxjcjlCSS1jNzZIOWtNY2EtTzI0bTU3aFN0RVlFWlZUSy1IdDZ6cTRfZkJ3?oc=5",
+     "source": "Internet Freedom Foundation",
+     "published": "2026-12-05T06:16:30+00:00",
      "summary": "",
-     "tags": [
-      "AI"
-     ],
+     "tags": [],
      "countries": [
       "India"
      ],
@@ -622,12 +479,14 @@
      "closes": null
     },
     {
-     "title": "A hacking group's orders named an Indian toll plaza. NPCI, NHAI and CERT-In have not said a word.",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcncyc3NMa1d4RHpvVzJWMVFDX0w3d3E1cHpuT0VlZXlHUTlQLWVyejdWejRuVC13QThPUXJLa2xfMDhFZ01BQ29FRG5WUW5rdHF0clhST0pjUHBFRHBINDdYT1pYcEtuZEpOR2xZTEQ4cXl0S2laWkpmVENqMHNMeEJQM2tlZmVYaTVXTGh3SjJZSkxjcjlCSS1jNzZIOWtNY2EtTzI0bTU3aFN0RVlFWlZUSy1IdDZ6cTRfZkJ3?oc=5",
-     "source": "Internet Freedom Foundation",
-     "published": "2026-12-05T06:16:30+00:00",
+     "title": "The Systemic Risk Question: India’s AI Security Auditing Guidelines (2026)",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZDRCT1hoVUFoM3d3a3JZejZIRGNCNmlVTkZ2RVB5WS1uQWY0UDZlRGMtcU5LR3hGNTFJSDBhTEtETUdqV0FDUzAxQ2FuMU54d3pibFc3ZVB6eVprdzZJUUJ1dm55UXQ2WU14elhWU29ZX2xwUl9kaE1uRkJrQzlQT1dGWFdFdEpoeVE?oc=5",
+     "source": "IMPRI Impact and Policy Research Institute",
+     "published": "2026-12-04T22:33:34+00:00",
      "summary": "",
-     "tags": [],
+     "tags": [
+      "AI"
+     ],
      "countries": [
       "India"
      ],
@@ -706,6 +565,21 @@
      ],
      "also": [],
      "closes": null
+    },
+    {
+     "title": "Sebi extends technology governance, cybersecurity framework to MII subsidiaries from April 2027",
+     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNMWtjbGQycl8zd2VkVzU0WlJlbzdIQ0t4V0lQVUJtVzl5WmQ5QnZGcGdzSW12b0hDc1lFb1V6QlZ0RW5FWHVTUFNIbTdPalpsZHlVQXVOekFVX05LNDMxTzJoZGtSRmZSOGlRMFRkT2JEbm94Mm5sZC1wOFdrLXNmTUhFYk4wLVVJeTk0SHpVZlBlTnN4R0dTbFVGU0o0WVdYdlJtd2toSzdXRkRTWWg4Z01TMWd1WkRWVXB0d3ZqLVJGWnU5VlNwZmJ1TUJaT1VENWhHVk5BaUxZQnRDZEJ0U2N3aW1LSGZfMkZaMFZreWlYdjJUSVJjMW41eGbSAYICQVVfeXFMTnZweXdvOGJTMXBZUVlya3lsT0hoZ2tfcGFQOUhSaFJKalU2Snh1YkZBNXRKUnREbDhVQnFyaGpxSkFwYU5telAtNndDVkhEU3A3ZzFjWWl1UVJhS3huNUZHejhBSHl5OEpUSmhsWDBFRVRoNGRaSWRXdVBGdUlFSVJocUpiWjJRUks4a19yZnVsd0MyVkV1U3k2d0FOTXN0MG9iT3R1YkdoekYxYVBVeHVWVE1lR2dWSEgteEkyX0NLbkJ1LUhlNUJ3SHNFcHRzSFRjakU0bmNHRG8wWUNEc0tLNVVhb3pLUUNFVkxNRi1lVm0teWlIMVdzRWNxeHpYZnV3?oc=5",
+     "source": "The Economic Times",
+     "published": "2026-12-01T13:54:03+00:00",
+     "summary": "",
+     "tags": [
+      "Finance"
+     ],
+     "countries": [
+      "India"
+     ],
+     "also": [],
+     "closes": null
     }
    ]
   },
@@ -752,22 +626,6 @@
       "AI"
      ],
      "countries": [
-      "ASEAN"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "Singapore calls for deeper ASEAN integration to avoid ‘bending and begging’ to superpowers ISLAMABAD – Singapore Foreign Minister Vivian Balakrishnan said Tuesday that deeper economic integration could help the Association of Southeast Asian Nations (ASEAN) act as a group of middle powers and avoid “bending and begging” to global superpowers. Speaking at a conference marking the Singapore International Foundation’s 35th anniversary, Balakrishnan called for closer regional integration in infrastructure, trade and energy, The Business Times reported. With a combined gross domestic product of about USD4.5 trillion and a population of 600 million to 700 million, ASEAN has the potential to rank among the world’s largest economies, he said. He cautioned against overestimating the bloc’s bargaining power before it achieves meaningful economic integration. Balakrishnan said ASEAN must also adapt to advances in artificial intelligence and biotechnology and to shifts in the energy sector.",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOEF3TVlKWS1vNGdta0dDQ2lrN3dRVnhVNkxwWjJuVWpUaEY3bUkxUTBIUHlfMVdUVlIyYkk2MXVBRHZjb0R5LWotdzVLYWJkM3RKbnA4aUxHeXQxdjBWY3F1eEQyeGNHZ3BCQXptb3dmV2dFQ2tXeEdwbUZjblhoelZUdGdYbTBONzdPODdfWjJObHBOZ3F0Z2s3S1Qyb2NhVDQ5dTRiRFpRY01NQmZLc19kOXdKbWZvUkJZelJfcE5Pc3VTZHB4MFBLWXI5TUVneGp1Vg?oc=5",
-     "source": "Facebook",
-     "published": "2026-12-01T15:20:08+00:00",
-     "summary": "",
-     "tags": [
-      "AI"
-     ],
-     "countries": [
-      "Singapore",
       "ASEAN"
      ],
      "also": [],
