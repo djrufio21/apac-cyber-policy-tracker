@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-08T08:09:08+00:00",
+ "generated": "2026-12-08T21:18:01+00:00",
  "sections": [
   {
    "name": "Financial Sector",
    "stories": [
     {
-     "title": "India markets regulator partners with WhatsApp on investment scam alerts",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRzBXQ1VheEZjT1JWY21pRUV0a3hlR09hMWZTZUpxckVKSkJjYm91WmFQS2haTWJ0RjF3aUw1RjJlcTRWa3lLZjl1d0FLcS1RdjZlajR1d0ZLVVQ3ZHdtelBfbFpFblotRDVyRnl5SFZQelowd3NWUGRxV1ZYOGdKVHNEQUlRN1lWM0RwbHZLbWdNSk1rV1ZrRWpnWHJ0TTFzLXBJR2dwQmw?oc=5",
-     "source": "Reuters",
-     "published": "2026-12-08T06:46:48+00:00",
+     "title": "SEBI WhatsApp Scam Alert: Regulator Teams Up With Meta to Flag Investment Frauds",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMmhPdmtPRVpxNGlpRWxzbnVKa1JTVnktTENYSXJ6YTc3aGhkOUlRZzN4ZWlNZEtXOEFlT3V3a01SWUZueGZra1dqaHN4SXo0cUNXS25KejJjc0UzMHRUSEJhOEppOEpCUmlTekFmS09pR0tocW83RUZoTkNTcDhBcllQcWE4SFhPWmc?oc=5",
+     "source": "theopenpress.in",
+     "published": "2026-12-08T19:33:32+00:00",
      "summary": "",
      "tags": [
       "Finance",
@@ -17,31 +17,44 @@
      "countries": [
       "India"
      ],
+     "also": [
+      "Reuters"
+     ],
+     "closes": null
+    },
+    {
+     "title": "SEBI achieves 40% increase in enforcement productivity with new AI tool and Scam Alert feature",
+     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNMmJkTllRaFN0YXBVdEhqeFJXRlNzbVc0S04wcnJraVlCY0Ztb2N0VllHVUt3UlV6M3BEaFNuaF9McmZnOTVQRi1MaVpialR6U2VFb3hMN0dsQ3J6Y3k0OTUyal82NVZPQ1cxSG5HUzhNcmVMRHYzWWpOUkZBYWtkSExpV19tc3ZfdkxjVWpQenltWWh6c3NTRFo4NmdsN01lSFNRQXpQY2tfdmVCZTlvd2V2REJqMnZ2VjN4U1ZLVmRyQ0NFS05GbWx1N1FpNjFYZ09Ya2ZUMmZMRXljWUNlZ21GZXRlZ2pSODBDSnN6dEJhbEMzTmh0T3pFcFFRUzZBZUQ40gGIAkFVX3lxTFBoRW9UZDRzcW02N1psVlFjSVJfZG1rUTlqVEZGdkJnVHRENV9maEdDMDNreWtkSGNFSnU2ZldLUlNtaWdTYjI4Q1hGNV9JNDFTQ2xndndSQ1FSUXo5S2lLUWtXWHBNZTM3NDJjM1Jlam5ZWkJLRVpOMUdlR2VqeWptNFpHb2lOVmtxdlA3Vk16UVVYbzZuREFyWTFiQWpaZ0lMdlc4bVFxR0g2cHU2UnBuOXFEWDB5SE81NHNUTkcwZkNGbWlqX3BZN0xITHQ0UUZ0QUtWdXZtSmZWVENSMFpQNUJOYzZiVER3MjF2cHZESUVBMmVJQjlaRlVETFNwdDJZcVRjdU84aQ?oc=5",
+     "source": "ET CIO",
+     "published": "2026-12-08T10:30:00+00:00",
+     "summary": "",
+     "tags": [
+      "Finance",
+      "AI",
+      "Scams & fraud",
+      "Enforcement"
+     ],
+     "countries": [
+      "India"
+     ],
      "also": [],
      "closes": null
     },
     {
-     "title": "Razorpay IPO: Draft Papers Reveal Rs 77 Crore Cyber Losses, RBI Red Flags on KYC",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQ2Y2SnFqcVlJX1VuTU5FWGhWYjVHcWh0ci1WRndjSmVHOUh3eHBpTEl4SklJSmdSWmRjRktmSVczNWJncEFZUlk5aU15YV81ZUxabENCTEFFR2FqdnNBYXJ6M3JvSEthN1pYLWk3VDhIcGZNXzdVeFFzRDFBLXVycXJ4M3BBTGx0YlhV?oc=5",
-     "source": "theopenpress.in",
-     "published": "2026-12-07T21:25:46+00:00",
+     "title": "Razorpay DRHP flags`58-cr cyber security losses, RBI compliance lapses",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZTVZSXE0SGVHZ09CRXVJQ3I1VlROUE41d2RWRGFDaUlnZlBweDNLWHlsazBHVUtnWGhLTGxrMTR3aGVFemNnMV9tMTFfWWltZjZuQUxFTV93d2Q4NXpLdGJJNGRub1dRTHBXWEJEVnRFZDJHSzFnMEJUT0h1bVczTlVuSnk2Mld6aTNZdFVGRjhObjFTVWJzWG1jMHRLRFY3VlFLZFVZd3BZRDZRaFMtMV9iTWRyanpFZ1Z1MWZKUXHSAcYBQVVfeXFMUFlrMElPeGtRbGRpYjU0elltMEJGNGNzb2hvNXdxQW9WYWNiWV9HQk93SmhwQlNYamtMTnFwenJTck5xRjV4LUZpYlA4QmZuWjJLNF90d0c2dWZJSWpmb1lqTGJJVWZCZjU3aWtFbHNaMlZEemVna3FzOElWNXAzaFZHajdGYWtUTjlESkR2NnJNMGE3b240b2o3VllxYjV4SVE4S2hSd2VCWHpYSnNKZlRjMjRkMmpKaXZURHhGOFNjakJSZGxR?oc=5",
+     "source": "BizzBuzz",
+     "published": "2026-12-07T21:20:55+00:00",
      "summary": "",
      "tags": [
-      "Consultation",
       "Finance"
      ],
      "countries": [
       "India"
      ],
      "also": [
-      "FlipItMoney",
       "IBTimes India",
-      "The Economic Times",
-      "ETCFO.com",
-      "Free Press Journal",
-      "Rediff MoneyWiz",
-      "MillenniumPost",
-      "The Week"
+      "The Economic Times"
      ],
      "closes": null
     },
@@ -94,6 +107,42 @@
      "closes": null
     },
     {
+     "title": "Razorpay IPO filing discloses Rs 77 crore cyber loss, RBI compliance issues",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWEtWQUtSaEVhME9DNjNaZkFmSEhOdENBY0JfU1dVVGExUmxLUGVscnJoYVI2LXJPVWlqRmxxYzJnM2hQRHdRd1VjYWJ6eWI2aEZxUXlKTnBveE1CYWI2eXNuekNJRzRBd2c3ak55cklRS0xNRm1wVktRREtpYjhZZ0w4N1RqWFFYN2NTQ01PZ0NQclJvY2VJeFp5MXFQR2xKbERR?oc=5",
+     "source": "FlipItMoney",
+     "published": "2026-12-07T09:36:44+00:00",
+     "summary": "",
+     "tags": [
+      "Finance"
+     ],
+     "countries": [
+      "India"
+     ],
+     "also": [
+      "Free Press Journal"
+     ],
+     "closes": null
+    },
+    {
+     "title": "Razorpay draft IPO papers list financial losses from cyber incidents, RBI flags on rule violations",
+     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOQnF5b1JTS1JJd1JIMnpkZExtOFFPSW5haTN2d3d2UmFKNlNBWFpQYmhtN2Q4MmJFZmZ3VTNXMms0a3l4ZzJiaUZiMThxUTcwTUx3cjZxb0VKdy1TeHFvZFdSY0dsd0E1UlNZRVc0LWJMM2czZHhuOUpZSnJrV0ZmM3NxT3pJb2V2ODNfelE5Zm1HLWI0UW1LTHFqNFNTQmJlYkgwZ1NOVlZGNXQtalRCTjlHQkJhT0lVTm41RXo5NkpZdV9xRzlzbkN2cDZTVUItVHNaOFZVYjcwVktCVjduWmdfTERNR3ZKbkx4RF9aWl91M3E3OHpPNDYtSnQ1NHJn0gGGAkFVX3lxTE1GVmh5eVN1ajQwZUNjR1ZuWXdKNjVqZ3J4UUJFQUlJRFBwdzdNWHliX2lHbUVCVUs4ZkUtYjRKUHQ4MGJxOWRtcWstYVdXNkZYX3lqVldoUXFGWk92N1U2VTNqVWFPeVM1ZWYySWNxNER1emljLVFfYklkd1M4cTM4Um5va2RCcU5hdXlVMUU5UnVuUmgtLThUbEcyWU54VFlPWG5HZlJxaF9rQ1RBWFdRckhvVEcyMlBvUlZSVXF2UXhiWHktdV9jR2RzTWNhak1yUGNWb25Nam05M19kOVhJNWpISnNLMHpJcEN4Q3FKdk1jcVh4dGZBLUw3S2xPakltZkl6VlE?oc=5",
+     "source": "ETCFO.com",
+     "published": "2026-12-07T07:30:00+00:00",
+     "summary": "",
+     "tags": [
+      "Consultation",
+      "Finance"
+     ],
+     "countries": [
+      "India"
+     ],
+     "also": [
+      "MillenniumPost",
+      "The Week"
+     ],
+     "closes": null
+    },
+    {
      "title": "Digital Arrest Scam: New RBI Refund Rule From Jan 1, 2027",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9IQTk3RHVlVVQwR241OE5iVTZ4MEUxUmp5bkhPckswOE1ubHB5TkxReWdEUGlkUDdSbDF2eWozLWtGTHlnd3Q4TXVXUGk5ejBOU1Qzb1VTMGFQemVkeWJFbkFtWnNIcWxfc0NN?oc=5",
      "source": "Geekman",
@@ -114,24 +163,6 @@
      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPNGptVlVsU2wwazJydF9Zb3FEdGdLb1ktTjZZc1Bib1JqZVNFUzV1YjBzaWc4eG1iR1k3SUxYNkMwTmRIeF9jVFA3YlktbFNMZXNGY1lka1R6ckJHcER2dUwtSDc2SVJSLXlwNDI4LXAtZUZ3NmVnWjlYV2E5Vy1TNFhGdDJISG8yRm42SHZFZUxpYkw5YmFsVUJQSFpWa1NsZFRxQmNaczAzci1FdEJ6QnFGaVdpaW16VEdJalhUU05zREptbmxSSzJwUDBMR1JrZ2Jlc2N1X0pnR3BOZHlNaTVxNU45b1c0ZmZxZVoybmc5YU51MXhHZGhoZkxVR3QwTUtPNFk1UzFMQdIBjwJBVV95cUxNTDV1c1BrbGlocEhJQS1UenExUFczRjBJQWt6VkFyeEo0OFk1UHVRbW82RnZFbVJ0bEJhTXRxVVFzdmw1R0NqbzhfUlFWUGJMWkw2eHp5YU1KU3ZQU29tWDhQYnFHX0lYeXBUcHNSWjBQdGxINU8yVy14MUszeWM2alJpVWt3bDRRbk8yWnI4cXRVVVhCa0MxSy02SVlZV2xjeFgyS0EtU3BIaVZnWHhoLVVFRmkzZ2pjc0pQSXR2emN3Q3dDVEdrYllxMzA0VjZWQXdFWnhkOUI1T0RWU0ZieWZwbVp2ZXNoY2tlSEhNSk91d0lqbEZlWFItSW90S1M3eTdCZHd0NGQ0dUxXSW53?oc=5",
      "source": "ETLegalWorld",
      "published": "2026-12-04T15:24:19+00:00",
-     "summary": "",
-     "tags": [
-      "Finance",
-      "AI"
-     ],
-     "countries": [
-      "India"
-     ],
-     "also": [
-      "The Tribune"
-     ],
-     "closes": null
-    },
-    {
-     "title": "RBI Flags Cybersecurity Risks to Banks, NBFCs; Strengthens AI Guidelines",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMklHM0YzREVVSV9jYVhoVlA2NHJ2a1phLTN4b3lTUER0OUM2YjJoWW5ZTGs5WmcwYjhhRHJCSGlUd3Rpc05KdDJmcU9HSjFRamZCdXFjS1JGMGNsNHpIUDduRWVudjc0U0JSOFlua0lkVXhaWl9sTlpkN0dnLVVIZ29rTG5OWXJHanRJVXpRTEdQMERLdWVWeG1aVTAxNnNPcUx4OUJxakVsU3lRS3Jtc2wxVUZwX3lwcUhQWHdDZ9IBxAFBVV95cUxQWW5mc2QwZHpCOEZSMXFQd2lZZE0tMnh0VHhWcmtHamsxMjVtMER1emVaVDM2Mkk4ejV4RkUtWXpPdkYyRmhaWlhiT0hRSWxtcndLS2dKSndNRVFSSm9ydmZiQlhGeWdBMFZNOEptQWVaMm1mbEU1NUktY2FTc3pGTlE1cHlHdTk5aW5iQ3lwblo3azhvV3NoalZmM2Y4WHlzbWEtdUVVaGN0emYtdVloNVRyU1pmWk1vWlVpX3VpWmUxdF9r?oc=5",
-     "source": "Rediff MoneyWiz",
-     "published": "2026-12-04T12:26:46+00:00",
      "summary": "",
      "tags": [
       "Finance",
@@ -202,12 +233,7 @@
      "countries": [
       "India"
      ],
-     "also": [
-      "The Tribune",
-      "BusinessLine",
-      "Moneycontrol.com",
-      "The Economic Times"
-     ],
+     "also": [],
      "closes": null
     },
     {
@@ -222,9 +248,7 @@
      "countries": [
       "India"
      ],
-     "also": [
-      "Rediff MoneyWiz"
-     ],
+     "also": [],
      "closes": null
     }
    ]
@@ -242,9 +266,7 @@
      "countries": [
       "Malaysia"
      ],
-     "also": [
-      "Malay Mail"
-     ],
+     "also": [],
      "closes": null
     },
     {
@@ -359,6 +381,19 @@
    "name": "Singapore",
    "stories": [
     {
+     "title": "MDDI proposes laws governing resilience, environmental sustainability of data centres in Singapore",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93Rl9jQWJ4OFAzZmczRTVQQTcwT01yN29Xd084Z3B4Qnc5NzRJeUgxNm1yUXYtV1hlb2xENlpZOXgwVEFmVGpQaWtjM2JieUJ2YjFRSHFUUVJLaElDdEE?oc=5",
+     "source": "The Straits Times",
+     "published": "2026-12-06T22:24:20+00:00",
+     "summary": "",
+     "tags": [],
+     "countries": [
+      "Singapore"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
      "title": "Telco Zero1 reports data breach involving customers’ personal details; PDPC investigating",
      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1QakxuOEx5T1VDTzM5U09lSm96TUxOX1h6a3RzSDdUbmREQTVfcnNZZ0x2eF85TXhzb0gzTlZtdHFjdWFGQW5ORmhfSEdXa3FkMHRCaTNNNnc2ZHlIaEpJOEJGbFMxTHhkQkR4VGJFdy1TX0ltZEp5ajBtZ0I?oc=5",
      "source": "Yahoo News Singapore",
@@ -407,6 +442,19 @@
    "name": "Indonesia",
    "stories": [
     {
+     "title": "Data Processing Agreement Indonesia: Budget, Timeline and Vendor Rollout Plan",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONDFYWU9xOHF4cmJzOHJYdTlOcjZXeVVMUzIyZGRFekRuSklOc3VTZDFiLW5iTFE2cHJoNHdnMGFybmd2SWtmb1FrV28tTDlpQ0tsVEExSDNJbWNac1NYbGxoeEdvSExLUWlwQjloMVFjQUFWbnkwcjFuT0dKeGpiOFkwWkJ1dHJjNF9XLTZyX2JoaXAxRHhF?oc=5",
+     "source": "Global Advisory Experts",
+     "published": "2026-12-08T10:58:28+00:00",
+     "summary": "",
+     "tags": [],
+     "countries": [
+      "Indonesia"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
      "title": "Best Online Casinos in Indonesia 2026 – Rated for Payments, Licensing and Games",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBDUTkwYVdPcmlEczRtekZPV2ZXWldHYjdVSWE0dzZ0TWlhZUUxRk1tcndVZHM4T0RqRFVsUWcweldROHF4ZWdvSE9WREc4X2w4Vnh4QmZaQm5FOTdmY01ndnFFbw?oc=5",
      "source": "Esports.net",
@@ -427,10 +475,10 @@
    "name": "Thailand",
    "stories": [
     {
-     "title": "Thailand Confirms Cyberattack Targeting Prime Minister’s Office and Consular Data",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVnhILUl0Y2lUQ201Vi0tNjUwMS1lM3RGRmY1Snl2eFRZVmR3Y0JwaG03eXhsZDFCWFBQQUpteHBzbmhONTZ3SkNxNWptS0haQTczaVNEVk43QjdGLV9DdGtNYlpRRnFlYVI0bEJEU1A2V0RDOHZRcXlTZE15clZ3Q2N5QlFnRS1LRThseVVPNFBHUmw5d1RWOHNfaTFoaEhIT0dHWnNNc3YyUFNsX1hwZGxJOFlvVV9vN1l1TnhiMzVTOW50eXhmTUFuaw?oc=5",
-     "source": "Thailand Business News",
-     "published": "2026-12-04T03:46:09+00:00",
+     "title": "Thailand confirms cyberattack on Prime Minister’s Office and consular data",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSjZEYktrMGpfSS1MSFNxU01MYXdjYzBzdG9wYjNERmlzUHhhYjRCbjllZGU5MW1NZ25PakhXV05NM2UzbnlFaVgzVjdyUkR1UndLM01UdUNhSU9RbjNUcUJyMmRDZEdxREd5bGxST1VkY3Y5cmZmelBWS1V5YlB1U1UzUUo2VldXLXV4TzBaX3M?oc=5",
+     "source": "Beinsure",
+     "published": "2026-12-03T17:24:46+00:00",
      "summary": "",
      "tags": [],
      "countries": [
@@ -444,6 +492,21 @@
   {
    "name": "Philippines",
    "stories": [
+    {
+     "title": "Pag-IBIG Fund, the SSS, and PhilHealth signed a memorandum of understanding to integrate services for Filipino workers, in line with the E-Governance Act and the Data Privacy Act of 2012. The agreement aims to harmonize databases and establish shared service points. | via ANC 24/7 Link to the full story in the comments section.",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOR3lBa1I0S1BTMGwwSzU1YmE5TXR0VGNiZmt2U1h3cHB4Z3U2RE1TR19MNktwc2dzdkRwS01DMVNkMDZCVjFLc01aRmNVQ2puUEhZenZqTWIwb1VzYmZLREQ2bGtQbzc2OWhBcGFYT0J1WHdGTFl5TEpXNHJqRDdzOEpNUUhJT1BXTUxfbGpmOGNIamVHSmh6Z0ZweHhCckVJUXRWaGJLNFFxMURGXzNtVUZ5VFFGMmR1UmZRZlU0WnJBblJtcWo2NzJpaHBMSTdvV1ZqX2ZNTQ?oc=5",
+     "source": "Facebook",
+     "published": "2026-12-08T18:18:40+00:00",
+     "summary": "",
+     "tags": [
+      "Data protection"
+     ],
+     "countries": [
+      "Philippines"
+     ],
+     "also": [],
+     "closes": null
+    },
     {
      "title": "CICC, Scam Watch PH team up vs 12 holiday online scams By Raymond Carl Dela Cruz MANILA – The Cybercrime Investigation and Coordinating Center (CICC) and Scam Watch Pilipinas have partnered to intensify public awareness against the \"12 Scams of Christmas,\" as holiday-related online fraud continues to rise. In a press conference at the CICC office in Quezon City on Friday, CICC Undersecretary Renato Paraiso said consumer products and services fraud accounted for the biggest share of holiday-related complaints, with 130 cases or 58.30 percent of the 223 complaints recorded from 2024 to October 2026. \"Walang holiday ang mga cybercriminal. Sa halip, sinasamantala nila ang pagiging abala at excitement ng publiko tuwing kapaskuhan upang makapanloko (Cybercriminals do not take a holiday. Instead, they take advantage of the public's frenetic lives and excitement during Christmas to scam them),\" Paraiso said. During the event, Scam Watch Pilipinas lead convenor Jocel De Guzman presented th",
      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcWMzVkxrZVJ6dUo0bElfWWZlZmpaQTNKellOUE9NWEhuRERyZldFU1BzQmtIVS1NejMtUzFWRTB3X1pvQmVmS0s1d0Z1T2dGRHdBV0lCWElEWjFMWjg0b2tkd3FkT0g1N0VPMHlwUi0tSmdxeEp2UkJ6T0xpUXdlUDNpOWtnU0ZTczlzNU9QUDJheXgyM05NQTlJc3o1SW43VXBiYUtLT1RRNU9wb1A0cDFjLVJNb1VRNmp2cy1GWXYtTmZLSDEySTdneE56UDE5TWRJ?oc=5",
@@ -537,7 +600,50 @@
   },
   {
    "name": "Vietnam",
-   "stories": []
+   "stories": [
+    {
+     "title": "Vietnam National Data Exchange Opens: Public Security Ministry Unit Both Runs and Supervises It",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYzB3TnplQ2pVU2VIX28zSUhyaE5QM3RSY01ucXBoY0FmdnNTQWR2WERhVFRpejhuRW9PVVEyT1YzNVQ4OHJDSnFOd1ctRHhpTm40RFNFNGwtOHdNeDgydFFOcDB3SVZmTGROTkhJWDROa3RRcHBxX3JhZHRINnl2VWthRmVaMHNkTUpQRXI3dVBtNk1PYlZpVGF0WWYwbEVyMnhFS0hlbjZzZVdwZWtJejBzQjIxZXAzc19aQ0lrMlN4eGM2cUpWYnFMVkdGMDBJbTRDamRVMnJ4cEFJT2c?oc=5",
+     "source": "Tech Times",
+     "published": "2026-12-07T10:31:55+00:00",
+     "summary": "",
+     "tags": [],
+     "countries": [
+      "Vietnam"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
+     "title": "Vietnam Personal Data Protection Law: Consent and Penalties",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZzRndkJ1TGxROE83aGdaY21MendtZ1hBRm1sUndJdlZQUGI5eDNIcVZLRlBlRnBWYmZVaURZTTZ0RnZYUkpBTjFQaHVoU1JfOGZFay1DaExvMGNFYWRRS3BTQ3QzVnhSRjEySERiNllKQVV1dDkzNHhfekJkSlFiaGwwMjVUUW5nakJiUWJhMTZOUTl4al9lUkc3WQ?oc=5",
+     "source": "Vietnam Briefing",
+     "published": "2026-12-07T06:36:12+00:00",
+     "summary": "",
+     "tags": [
+      "Data protection",
+      "Enforcement"
+     ],
+     "countries": [
+      "Vietnam"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
+     "title": "Cambodia, Vietnam boost digital cooperation",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNR3JldDlMSkdpMWlGZmNkVHJsYXRfYm0wMjNMODZVMVdNWm4zWWxGUGdnTDdBU0pqdm0xM2oxcG43RGgwZWdzeGkzMzlqd0NWRXVuOTVveXJVRldrSWgzUmxYV3dkczNVUzI3YmpVSjR5VmhGMUp5OWl1OTFmVjJIU0p2elFCRU93Q0E?oc=5",
+     "source": "Khmer Times",
+     "published": "2026-12-03T17:02:55+00:00",
+     "summary": "",
+     "tags": [],
+     "countries": [
+      "Vietnam"
+     ],
+     "also": [],
+     "closes": null
+    }
+   ]
   },
   {
    "name": "Australia",
@@ -622,6 +728,34 @@
    "name": "India",
    "stories": [
     {
+     "title": "Govt mandates 15% IT spend on cybersecurity: MeitY secretary",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNnNhTGJERHZxQ2hJclZ5YVNfaV9CWU9zSldoQXVYdU13Z1hGV2RxMWxna3o5RHZxYjZuRXVONDl3VURrQ3d2bFJlV3BYcEo3WGNVQjRJcmpqcUVUV0NocG5tR1l4VU11RGFMMWpIZmVUa2FJMDNDZ2VRNE9jZkN2bWlhVzRuRC1qRllJRUFTYXVIdnFhU0tXeFg4TThEMnRZTHhzT1RTRlhRXzBlOE9VOTBrZ043TkwxWmpDUG5iaGo0MGFZbXZFQmpLQ3ZWeExFZGpr0gHTAUFVX3lxTE02c2FMYkREdnFDaElyVnlhU19pX0JZT3NKV2hBdVh1TXdnWEZXZHExbGdrejlEdnFiNm5FdU40OXdVRGtDd3ZsUmVXcFhwSjdYY1VCNElyampxRVRXQ2hwbm1HWXhVTXVEYUwxakhmZVRrYUkwM0NnZVE0T2NmQ3ZtaWFXNG5ELWpGWUlFQVNhdUh2cWFTS1d4WDhNOEQydFlMeHNPVFNGWFFfMGU4T1U5MGtnTjdOTDFaakNQbmJoajQwYVltdkVCaktDdlZ4TEVkams?oc=5",
+     "source": "The Times of India",
+     "published": "2026-12-08T13:07:00+00:00",
+     "summary": "",
+     "tags": [],
+     "countries": [
+      "India"
+     ],
+     "also": [
+      "MediaNama"
+     ],
+     "closes": null
+    },
+    {
+     "title": "MeitY exempts national security-related content blocks from takedown notice rule | India News",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTk1BUUgtVlJPOG5FUmRJbFFDVElGTWJyVF8wdzdSSFZlVGN6ZjkxdnRPRi1CVDhvcGNWMEpfYjZWWk5hLTdjSVFFc1hsdEg5MmgxVEVIVHN1andjTDloQnFIei1Ya1EzdU1paVhqYnB0OHdmTVlPeGxFTFI3ZUwtQXdrSWw1MV9EWURfbnJOSXRFd1RIQlo0OHFqWjlzM3BfVHdwWG5pbTBGMHU4OXNkQkhnbnFpaDZBVW5TS2JLVW5sa2lJQ0NraW5VYlNSbEV0U1ZIemdIemM3RG_SAeABQVVfeXFMTlg1MXUxTWdmc0ZfR3dGVHZ1QktCamMzd3hMbjcwdlZBTzdDRnppUC1FYzBidmNYeEMtVWFubENVb1RoN3RyZFFIQml3ZXBjc29nMU42NDN1UkRxbE9XaDZvVlk2eENzWmNwOXRZYlozN1hQaWl1R2dRcTNZZ3U3dXJteWMydWZOWVBGMVYzNnc2SXN2Vy1Oa2FVaURkcGFNWWdOaG9WaUJtSXREbngwZFpPYzV1Q3k5UkQtVkdQX1BCWGZxMHN4X0taQnBwV1kzZE9fNVRGVkd1Sm9jVWxBVFA?oc=5",
+     "source": "Hindustan Times",
+     "published": "2026-12-08T10:23:15+00:00",
+     "summary": "",
+     "tags": [],
+     "countries": [
+      "India"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
      "title": "Digital India BHASHINI Internship 2026: Earn Rs. 20,000 Per Month in AI and ML, Law, Finance & Management; Check Details",
      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSTBwanZTaEdqWVk0YWlnUjBZU3ZicGFiQ28xUlRqbVc0WmlQaklMdmk1cElrdmVNTmJOM0ZqcVFGQk54ckhpenhVVTdYZ2J2Zm1mMXk2OExBeGNKOHFpbjhWWGRUVE1wQUs3QUJKclp6UzU5T1d3N09JME56Uzg2TldqNW9Xd21WVzloR1c4UTg5bGU1Z2JhVVVmN3RDbXpQWl8ySEtKeHZxWmQxUUdvRVhURndHUHBrU0twaXNaNzF2NjRvZ243a0FraEFOQlBGelRwYUxDUmpaNExHUFA0dHk4amJ3d9IB7AFBVV95cUxOUnRYSEZhelRkXzJsWEdhd29JRnY5UlhjNzFJV2VVNUNfSGJwX0ZzajFWczZBajBUbHdZd25KdC1JdHI0cDh1MlFQcjdyN3V4cnFxcTh6RGphdEIwMlZLcEVaSXBCWjlXZmdfd0tlX0lXTXY4bGh0VFdfUjFXb29QcTFfYlZQVnF5b281a1ItcV82TWhxdkgwTi1SX18tT1NXQ3BuYnFnMUlzN1h5ay1NMzBfV0hRcGs1aXloM2dQSkpfeUpLZXpkYXl6MEJtVEkzS0lJNmFtekRlRk5qeEVHa21FNVFkaGJjTkpDZg?oc=5",
      "source": "Jagran Josh",
@@ -645,19 +779,6 @@
      "tags": [
       "Data protection"
      ],
-     "countries": [
-      "India"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "MeitY mandates 15% IT spend on cybersecurity: Secretary",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVnJBM0JKWUxmQlh3eXNYaENhNXBUUnF1akhHcFd5M1owdVlQYTNKTDEyQVpJLVVpS2JPR0NjOUVVRi1nUXFqMk1ULVZTMFM0dFU0cHh2S05OeUpucjJqdVdlcG1rT2dNRjVWWnE2VGF1bE9SbTlIWktBbE5lVm1Mc3ZHOHhxZi1sazktR2NBbGlsUV9JMkY3d2dyUHFtMENxT2xLeXlMUFV6Ul9jZ2JvcnNxZ004R0NRMEdDeXlvdVdOOW1YdWZv0gHMAUFVX3lxTE00R0xvT2M2Z2VkbFlER3hEQ0ZBUVJBNXlxRng2eUg5eUVyZGtFZ1lLZHdGNXowTnJWUzNvUWQtbEJ1M1NBbUtneGFvTUZrR1psTi1RUV9hWThadzhIdmdGX2NaVHNwVnk0WXVfbTFCUk1Gb1BYUEtleDhJTng3UEwxM2d0Y1cxSGtkN3ozanJ6ME5JeDR6VjYwX2lvTEc0ZUxETUhwTEUxc1BLV2lQRHdYM0xzV1EyeDBnRlN4eTdUSV9vODV6NzlyNDlNUw?oc=5",
-     "source": "The Times of India",
-     "published": "2026-12-07T17:05:00+00:00",
-     "summary": "",
-     "tags": [],
      "countries": [
       "India"
      ],
@@ -704,35 +825,6 @@
       "AI",
       "Data protection"
      ],
-     "countries": [
-      "India"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "MeitY cites developments in advanced AI models as consultation paper delayed | India News",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSkZGaWhiNTBkdW1OX1ZMTDcxc1EzNm1SaFI0dGpyWHZoT2NfODBwWU80bFRjQlI1Z1piVW9qRWs2TWhQQUVtSjRrX2hNVzVlb1ZZOGhac0VnSWNScHJEYjVzVXJiZ2pPU1FpX3B2YmZ0RmhuMDRHN1pqZmxTdXNGUXQteE84eVZpb0Y5cGJxUnZwdU1GSHJqUV9vRGhKZ3ZzWU1uVzBZOGk4R0p2eGViVkZicVgxR1l2VU9kUU1nNEIwVUhEX1ZocTZ6WFNmRXhha28xVFN30gHbAUFVX3lxTE0xVi1EZ2plZG5mUFd6RUdHQzYyUW1UUkY3Q0pxSkR6dGUwcngyNm54NEpQQnQyODBvMGhZdXhkNU5qS19wRHRpYWwxT0pTM3VvLUtLTXhmMDMxZUh1UHppQm5tVlBCN1Z2SWNwWmdKM3VtMk5za256UHdERXNxS1ZzMWZEMWV6NzdjZk9WeE9zMkk1Uk54SVFnYmo2eGcwY0tLdGc5SWFGRk1pS3lJenZXTlp5SFlFTTU0c0hjbTZCX1BkMDhwS3NpaEc5TE9KYU9iakhWSEhNTlZ2cw?oc=5",
-     "source": "Hindustan Times",
-     "published": "2026-12-06T10:09:16+00:00",
-     "summary": "",
-     "tags": [
-      "Consultation",
-      "AI"
-     ],
-     "countries": [
-      "India"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "A hacking group's orders named an Indian toll plaza. NPCI, NHAI and CERT-In have not said a word.",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcncyc3NMa1d4RHpvVzJWMVFDX0w3d3E1cHpuT0VlZXlHUTlQLWVyejdWejRuVC13QThPUXJLa2xfMDhFZ01BQ29FRG5WUW5rdHF0clhST0pjUHBFRHBINDdYT1pYcEtuZEpOR2xZTEQ4cXl0S2laWkpmVENqMHNMeEJQM2tlZmVYaTVXTGh3SjJZSkxjcjlCSS1jNzZIOWtNY2EtTzI0bTU3aFN0RVlFWlZUSy1IdDZ6cTRfZkJ3?oc=5",
-     "source": "Internet Freedom Foundation (IFF)",
-     "published": "2026-12-05T06:16:30+00:00",
-     "summary": "",
-     "tags": [],
      "countries": [
       "India"
      ],
@@ -817,20 +909,6 @@
   {
    "name": "Regional & Global Bodies",
    "stories": [
-    {
-     "title": "Iran Proposes Cybersecurity And AI Cooperation With Qatar At Doha Telecommunications Conference",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVzdhTWpyejB0MENuRlVyRjJsTXZyVlNEbE9hR0ZHTktrVkVSVEt5eVhsMkNWMkd1Nk5mcnJrd0ZJajVvbEtibThwems5NnB1dHdvMWtGbFNwWW1WSHA2VnVTLWVaSWptdVY0d3FuSXhqXzNHSkp2RmhvOW5obmRaUE5fd0VEU2ZEZnIweE55MENlNjRYNXhlelhMeGUtazQwZE1uZWlONS1UbURXM0d1dXptRmJPdw?oc=5",
-     "source": "MEMRI | Middle East Media Research Institute",
-     "published": "2026-12-04T18:33:17+00:00",
-     "summary": "",
-     "tags": [
-      "Telecom",
-      "AI"
-     ],
-     "countries": [],
-     "also": [],
-     "closes": null
-    },
     {
      "title": "ASEAN Leaders Call for Regional Cooperation to Tackle Online Recruitment Scams",
      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOR1ZScnJsbUxBbmI1ZlFENjdKZzlVb01EckRKaVJyTVowRkhZNmlibU4zeXZDZzAwSTVYZV9zbGllaWlNbmJyUnN4VmhkMnFfT0hsLTNjSmd0MEJKV3ZEVkFVbkthUmxnYWJsYkFNNWhTSGNlUGtWX3ZIRmRvUXlqNEIxWXRxdzdmU0lTWGRSSXY5ZjFpcGtuTWlLLTNFUTBLQThtZVAtRWpzNUw3Uy1KNmdYYXVNRnN3bWZfdXZxX1ppc2IwRTN2c9IBzgFBVV95cUxQYlRMR3JvdTNPcHlueWoyR0hsMXByaVFxVGZNVWpndEhwUnREbDluZWR3WVZqT1ZFUXpneVNISV9nWUloNzZmanpITEZGa1MzSVg1LWotNVRWaU9nR1hFekw2SFpfNjlsR3RpWG5RdkpXMWxQU2NXYUdrWERWZFN4Q0J2b1oydGpaZVVJX1M5YmZJNWZXbWFTQTZWdDFCR1l1M09obFBYTmc0dUp5V2hneTdTVW9MRzVQUHhyNDR5emJiZFRreXZxTk1pdGI1QQ?oc=5",
