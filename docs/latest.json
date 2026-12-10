@@ -1,14 +1,30 @@
 {
- "generated": "2026-12-10T00:00:18+00:00",
+ "generated": "2026-12-10T11:14:28+00:00",
  "sections": [
   {
    "name": "Financial Sector",
    "stories": [
     {
-     "title": "RBI's Payments Regulatory Board reviews steps to curb digital payment fraud",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdkNsdDB4RGtWaGJaeHh4VDNLNjdfal9MMlg1aDlDMkE2RjlGQ1QtUVY1NkZ2cktWOU1CVkNGaW41QVZMV3VfMGxUNmk3MFdGTFc5VV9nRlVkbDFQUGxJOGw2NjNTMWNqYVhZMU1qNzh2a1ZrQWowLThGc0tEb3c0NklJdWlkanpONUx2R2Rhd3M4QjhLTHBjX05RV3lKYl9SMVVtblJ6TEpVRlNqVHA5VjhFbzQ4akptZ25TTmNnN0xpYnVNVmcxXzFqVGV6ZXdiVTlNMUFQMU5kd9IB3wFBVV95cUxNVmEwWFI3dEhsX0diOTRoT3NKZ2ptbW96djBHaF93S050bk5Wc0RhbzFDMkJmSWNlVC1XSUFCZ05hcVdLUm9CRzcxdkVUUzJwSE9KYVU3XzViWE14UDlKU3pCVFI3WWIzWWFqcXh6a2hBeEdGZk05cUJ2d1RoTnA0MGZuUVFKTWtTVktfdXhIZEotMkVPaUlvVUlwR3lCUUFCWUplZEs5LVhxdWE3TVlEOEFSX1Ric0ZrdVBkb19nSXVlT3JrcGs1RENrR1hWQ1pzQmxQcDFxNW9Ob21fNkF3?oc=5",
-     "source": "Business Standard",
-     "published": "2026-12-09T14:24:41+00:00",
+     "title": "Standard Chartered's and HSBC's recent incidents not cyberattacks or data breaches, said HKMA chief executive",
+     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNWXRRdkU4cnZDWmtqbnk5WVlRSjdKcWJnOF9PV0VXaDBybEtmeW8zcWk3aGo0STNobEI4YkMzeWhkUXRSYjc2elV2UmV6RllMOURnRHh5WE80aWdjRVMyc3ZWT1NkZFdKOHJWdS0wSzZubGRtQkxySE1TWFNweXd2OGRBZkRFZFp0cFNKWm9DZFlCV0NMRWdFOVFNTFptVjBCVTI0YnExR1pHYzVGWGwxWFlpeHFBTjB3Ui1GUDYtVnR6QVpfRC1tSWZoWExDX21NQVlpTi1vUXlGLWNjcFd3NTdkQmMwZVZMMGJ2eDgwSWh2UQ?oc=5",
+     "source": "The Standard (HK)",
+     "published": "2026-12-10T09:42:59+00:00",
+     "summary": "",
+     "tags": [
+      "Finance",
+      "Data protection"
+     ],
+     "countries": [
+      "Hong Kong"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
+     "title": "RBI Payments Regulatory Board Convenes to Address Digital Fraud and Cross-Border Payments",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUnVyQ3dpVS0wTWhMZkV0dHQ3d1J2Z3h1OFAtR2JfVGp1d0NuN21zdTczNmVzNFh2ejY5ZWNMS2I3ZzNNNW56Z2FaUHJ5QW51NVRBaEd4dVhNZFJFOUltejN0NmlDVzBERkwxZ1Nlc2hNbmI1RGVkWm5RbWpIc1hVY3NvX19pWW1XMDJqQjZqS2huTHhfTmd0cER5NzA2aWY1V3c?oc=5",
+     "source": "FF News",
+     "published": "2026-12-10T04:20:20+00:00",
      "summary": "",
      "tags": [
       "Finance",
@@ -18,8 +34,24 @@
       "India"
      ],
      "also": [
+      "Business Standard",
       "Moneycontrol.com"
      ],
+     "closes": null
+    },
+    {
+     "title": "Australian banks to meet regulators after flurry of cyberattacks",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSGlLSHRYazRqdS1Wc05JbzBOdkNoQ3NFb0hfazhxVWZKczI4SVc4WXRKX3hJRV8xQXlCTGZJMy1vTWltUDctZGs5OUo5T3EybkdrZHdRTTZSUVpNR29uX1daSHFjRVNBRnVBYWlBQ2J5R28yUUhjbDBmY290dDNFOU0wOXpERy1EOTUtWWp6SjVwWUJGbm9pU2JRUkFuRVFFVGhCNVBNY0dQLWxE?oc=5",
+     "source": "The Malaysian Reserve",
+     "published": "2026-12-10T02:33:45+00:00",
+     "summary": "",
+     "tags": [
+      "Finance"
+     ],
+     "countries": [
+      "Australia"
+     ],
+     "also": [],
      "closes": null
     },
     {
@@ -73,7 +105,7 @@
       "India"
      ],
      "also": [
-      "ETLegalWorld"
+      "ET LegalWorld"
      ],
      "closes": null
     },
@@ -142,9 +174,9 @@
     },
     {
      "title": "Razorpay draft IPO papers list financial losses from cyber incidents, RBI flags on rule violations",
-     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOQnF5b1JTS1JJd1JIMnpkZExtOFFPSW5haTN2d3d2UmFKNlNBWFpQYmhtN2Q4MmJFZmZ3VTNXMms0a3l4ZzJiaUZiMThxUTcwTUx3cjZxb0VKdy1TeHFvZFdSY0dsd0E1UlNZRVc0LWJMM2czZHhuOUpZSnJrV0ZmM3NxT3pJb2V2ODNfelE5Zm1HLWI0UW1LTHFqNFNTQmJlYkgwZ1NOVlZGNXQtalRCTjlHQkJhT0lVTm41RXo5NkpZdV9xRzlzbkN2cDZTVUItVHNaOFZVYjcwVktCVjduWmdfTERNR3ZKbkx4RF9aWl91M3E3OHpPNDYtSnQ1NHJn0gGGAkFVX3lxTE1GVmh5eVN1ajQwZUNjR1ZuWXdKNjVqZ3J4UUJFQUlJRFBwdzdNWHliX2lHbUVCVUs4ZkUtYjRKUHQ4MGJxOWRtcWstYVdXNkZYX3lqVldoUXFGWk92N1U2VTNqVWFPeVM1ZWYySWNxNER1emljLVFfYklkd1M4cTM4Um5va2RCcU5hdXlVMUU5UnVuUmgtLThUbEcyWU54VFlPWG5HZlJxaF9rQ1RBWFdRckhvVEcyMlBvUlZSVXF2UXhiWHktdV9jR2RzTWNhak1yUGNWb25Nam05M19kOVhJNWpISnNLMHpJcEN4Q3FKdk1jcVh4dGZBLUw3S2xPakltZkl6VlE?oc=5",
-     "source": "ETCFO.com",
-     "published": "2026-12-07T07:30:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPeXZJRURGc2dicEJyUlM2akRBblgtQzM4VFFGWHgyTm5ob3E5OXJ5UFM3dHg5cU1sanBHS1ZXZ0VKSGt5bTRQcmRsRTVJOTA3aWxoZmgxRXRxMklWRDVuVnQ5MGJLekNwRmx2cW5IX1ROZUhKUDZtWGNvd0RSdjBYcUt0OGJkX0JrNlpnRjlnbnRybTcyOTFubTU2bHZrWFc3TnVYS0xSRTcwOU9KT0R2dkEyRXFBV3VLYkwxQzF1R0M3UEpXUTBPRmZWVXU2X0Jpa2htdU9zZzk2NFhpMkV1TVNjaURmMTVuVTRfYk5qONIB9AFBVV95cUxOWm16dzNJMlZjcjJSR0dmcDVBN3N0R3Awb2lJM1JyMGh2UHQ0ZEhWZU1IVm5IeHVzdElPeUtTQjExV1M4WTZ5TVZlZGo2VkF0NF9MZ0tLWG1yWE9Kd24wQkJOUjJOSHUwQVlqN3V6UHl2ajdFalo3OENnM2MyWU4tMWVJaU9vLVc3VlB6c3RKNXVKNUdiWTJEUGhwckdpWHhwbzZ0eERoZEhNM1hzbUlYSGw2cmtzbUhmcm5Jd21vcWR6b1pYaEhLMGh0eEJmMEhTb2syQ1NMYVNkaGtUTTM3Nmh1ZFRLd2gzN25kNHVIbGUzaWpI?oc=5",
+     "source": "bfsi.economictimes.indiatimes.com",
+     "published": "2026-12-07T05:17:30+00:00",
      "summary": "",
      "tags": [
       "Consultation",
@@ -154,7 +186,6 @@
       "India"
      ],
      "also": [
-      "Rediff MoneyWiz",
       "MillenniumPost",
       "The Week"
      ],
@@ -177,29 +208,14 @@
      "closes": null
     },
     {
-     "title": "HK financial regulators warn public of scams following data breaches",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSy1oS2k3YnhKekh3ZzNEYzdiamdsN1pQcmJCckkyNXdPc1NwLVA2SkdySlduSFM3R0I1SGIzTTNBdGVsN0cwZ0NZeXJSa0tBRzlYd1VEQThLM25QdTd0RTAtRjZQNnZRcVlJaXBiTnlPTzJJUFp0cURibU4yNXpOUTJleWxqUEZPNnAweUJhRFR3am9zalVMbklFZ2ZicTI0bjRYVk1Ubng3dkpoZXFiZFdEZWJ1ZFU?oc=5",
-     "source": "The Star",
-     "published": "2026-12-03T08:21:00+00:00",
+     "title": "RBI Policy: Will ensure banks' systems stay safe from cyberattacks, AI risks",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeEx6OWw4ODdMOVpOSHFmd2t5QXNSWTIwcU5nTjA5T0JSZktaSWRWY1JWNFNqZWFscGFob1g3VmxucGxKR1MtY0xILS1oaHphRkVSQ2VxejN6d1ZQYlV6RHhHNVM0X0V4Y0VFcWpra3BxbF9ITDg0Vk5WYWRBSklBM3FPUURGc3RjRDk4OGY2R2NPSGpZaVRpOExPcWlqeE5CSTVlWG1DaDU0RlozTnlSSE9pVDZnOFZvbW1sYQ?oc=5",
+     "source": "Informist",
+     "published": "2026-12-04T11:10:40+00:00",
      "summary": "",
      "tags": [
       "Finance",
-      "Data protection",
-      "Scams & fraud"
-     ],
-     "countries": [],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "Ghaziabad consumer forum cites RBI rules, asks SBI to refund Rs 69k lost to cyber fraud",
-     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdTJKbUhLVE01cnYyMnJvSWNFWUQ3SWxqYkNEWWFLZXRqMGVwLXY5OVBEZWlaLWVEREc0OEI2MGs1eTVYUGJWSUxLRkgyQTVKZ1VrYk1Halo3czlBRjNFVEFOVXFSbUZ3N2djWkVuYU5ZREpjMlJaLXhuaEhyaTM1TW9FWm5KQ29GUjhmcTdhSy1kVVcteFZkYzVsbXRIdGpwTkRkV0ZLT0JNOFdYZU9NSEhxQmNKc19STlpjaTNvZHI3aW5sZ2Y4MzE0S241eGpZc3J6N2NLYm9tY3pUMENSZk96Ukk4alhhUV9JdFcxc3nSAfYBQVVfeXFMUFJaam5idmpzdjJNSGk0QnE0OHFLcWdKNzdQeUw4Uk11NW4wa2dqSkpyRndRelNqTndXUnAtWFVJMGQ1Ny1FODN0M0NGS1BJOEI4TkEwZVZRVHo1dGlVcGlocHAtVmxQQ3B5SXhyZFNUNTByU1VUTUFveWhyaE1SREdPak1qell6UDlTMTJ6VWR3NmhFZUE0SUlKb0J2dHNqSFN1M2ptQjQ0NjZ5dkhJRUt0WFJQRWo1VlNaMmRDQ2ltRVR6WGxScG9kVHpKMW5GLWhNcUh5R2Jrd1RmZEJSYTNSNFFMbGJidms4X01MUmdYdkg4aWF3?oc=5",
-     "source": "The Times of India",
-     "published": "2026-12-03T04:17:00+00:00",
-     "summary": "",
-     "tags": [
-      "Finance",
-      "Scams & fraud"
+      "AI"
      ],
      "countries": [
       "India"
@@ -287,21 +303,6 @@
      "closes": null
     },
     {
-     "title": "SPM paper leak: MCMC ready to assist police in probe",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQ1c5elN3ek9lZEduVy1vLWduX2xkN2NJYjZZSXl1aEE0ZWpIZTRTVmQ4U2ZXdUtIRUlNX19vWTdEakFqT2Z2bzYwWXRUdGZIM2hZT0Q3V3hmczBBbm9sRzhlR1NyR3YwUmgydnhyTkxvSFBMZExOb2F2RnlQTWJBOV9sSklUY3JxWjFwMXR5UHVQOWdleEdkRkRwcWphQQ?oc=5",
-     "source": "The Vibes",
-     "published": "2026-12-06T00:24:00+00:00",
-     "summary": "",
-     "tags": [
-      "Enforcement"
-     ],
-     "countries": [
-      "Malaysia"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
      "title": "Digital Ministry: Malaysia’s RM385.7b data centre boom draws 7pc of peninsula’s electricity supply",
      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPa2VxVkRiMkhyeG8yNm9GVlp3STh6d3U3MEpGejFmSmVnOVM3YWs2SDBhVDVSWWxhaTlpdzMzbWxfNXp1TERQQ2pybjQzTGpDS1RaZG0xalBWZ3RIcTcza3VJa3VZYldPd29ZLXIwWkxCVVpHYk94QkMzdWstRmE5YWpiNklBVUFnY0VSWEJFdW8tNVZsQklVMTlDc2o1QzhIeGt4RG1nMTBSdUFDZEtObjFDdVhwb0RMZmdudi1MOWFDbE1qc0lWLUE0RkUtZEVUNHRVY1ljYk5YbGJiZTF1dmNiZFptTHfSAewBQVVfeXFMUHBJWnF4Z0lpQWZRSHU3NS1Ral9OQTQ5dUo3aDhLcTBhSG5pdFpzdjlnUUpfY0t6MkxMeUxQTXhuREt1MG04aFVnQ3BCWDJ5czNxcmVrZHJjT1BkeVY2c2VuUjV5QTdwWExabWJaZDVUWnE1b1VEQnNpOWstcGFfRS1vM1ZVdlJ1c2xQRTJPM0ZoSzVjbGNXNVh3eDVCWUs0R0tNektNaTZkRDVyMEU1VFp1el9yVU9KNGE5RWdMcFRBME5NUmZUOG1oUkEwUnpQY2FsVjhwWVY4Q01Ob1BrZTAzbVd5M0VuNFhfOXE?oc=5",
      "source": "Malay Mail",
@@ -377,19 +378,6 @@
      ],
      "also": [],
      "closes": null
-    },
-    {
-     "title": "The REITs affected by Singapore’s Digital Infrastructure Act",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYVlUbW5Rb0NuS0JaY0diYXpWal9ma3RyV2gteGFkMzN0cjNkVzlxX3A0S3BtX3pudmNrUTJzdEVVNkE4ZWx2b1FoRFFEUWhXY3QtSjNrMW9WQ3YxalFMNGNQYWwxYWQ1enVJMzVXNjZWYTZ6d04wNFhXWHZpenRsTkFSUlc0OXQwUURiemRXQ0wwbFQ2OTN3cG9hVHZFdnA3UVVHMWNFSXhPRVk?oc=5",
-     "source": "The Edge Singapore",
-     "published": "2026-12-03T04:29:17+00:00",
-     "summary": "",
-     "tags": [],
-     "countries": [
-      "Singapore"
-     ],
-     "also": [],
-     "closes": null
     }
    ]
   },
@@ -445,10 +433,10 @@
    "name": "Thailand",
    "stories": [
     {
-     "title": "Thailand confirms cyberattack on Prime Minister’s Office and consular data",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSjZEYktrMGpfSS1MSFNxU01MYXdjYzBzdG9wYjNERmlzUHhhYjRCbjllZGU5MW1NZ25PakhXV05NM2UzbnlFaVgzVjdyUkR1UndLM01UdUNhSU9RbjNUcUJyMmRDZEdxREd5bGxST1VkY3Y5cmZmelBWS1V5YlB1U1UzUUo2VldXLXV4TzBaX3M?oc=5",
-     "source": "Beinsure",
-     "published": "2026-12-03T17:24:46+00:00",
+     "title": "Thai PM orders faster Clean Air Act preparations and stronger cybersecurity",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQ3ZUdlRFcTBTYjYyWlNTX3c3WXd6Y0MwZC1RTVdmUU1sNU5CSTNtaGVhdV9MbXN4OFktbVh0VWNKQ0tLOEtObnYxMVFlYzVNZUowTmJ5eEw4OWdNZ1FhMkNoZDVkcFZoSTM2SXBiUnNKRXRXMWdfc2lTbmExOG5kbktqcGJzRERkZ1YwRzRJN0xJVjFmNHVfY0NsZnZIMVd6dlJxdzd3YlJGT3lQUFNGdUQ2bzh5WlgtVlVBMi1yRU4?oc=5",
+     "source": "Pattaya Mail",
+     "published": "2026-12-09T18:48:14+00:00",
      "summary": "",
      "tags": [],
      "countries": [
@@ -533,33 +521,127 @@
    "name": "Australia",
    "stories": [
     {
-     "title": "eSafety slaps TikTok with $364k fine as new children’s privacy code revealed",
-     "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPSXNKVUphNHVuamd3QXNfQ0g5QkxMVEN2NFpEaTdNYmhkaUdieGFMZjJWTnJQWW1uREhoZVcyOU5yVWtQdDdIdDRMN2xXejlEM1oxN241aE42SDJlakQxTXFCdHlnTjlNblp0X1pjLVBBbjF2Si1UMFItcVlpVUFiemd3VmM2X1BrMlViQ2xVaHdTM2dYdTBzd2tYVm1mcjRuSGhJVVhJWS1aYnFZVTNXb2lUTUw1VjFpUzY4eklib3NEaVB6OHUzdWpBNHFnM2pLZWlQQjVPUzNyTzBYTHN4S2ROR3BSejU5YzY0WUx6SmpTak4yTmw2eXlnRERJaWY2RkRKRmdjWm9aMHhSTUpLdWdBdjlOcFlwMGdwTm9R?oc=5",
-     "source": "The Daily Telegraph",
-     "published": "2026-12-09T23:37:30+00:00",
+     "title": "Australia Fines TikTok Under Social Media Law",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN3RTMnJvWFVtcFg2M3ZWZUZmZ1I5S3p1YTJGa3Fsd2RhY3prNTJMYzJiTURzNDRzX0ZoS3ZGRnhOVkJ1WEFTc1ZDdnAtSFpXLWVmTXQ2TWw2TWM0c1g1U01IWVI0U19CenUyOGF3MW82SV9Qd1lLNWx1ZUxKSkRXZHBFWQ?oc=5",
+     "source": "Silicon UK",
+     "published": "2026-12-10T08:05:47+00:00",
      "summary": "",
      "tags": [
-      "Data protection",
       "Enforcement"
      ],
      "countries": [
       "Australia"
      ],
      "also": [
+      "www.mojkraj.hr",
+      "Telecompaper",
+      "1News",
+      "news.sbs.co.kr",
       "Tubefilter",
-      "Nacionale",
+      "BigGo Finance",
+      "Windows Report",
+      "News Mobile",
+      "South China Morning Post",
+      "Tempo.co English",
       "Reuters",
+      "Firstpost",
+      "WION",
+      "Japan Wire by Kyodo News",
       "Law and Society Magazine.",
       "The Straits Times",
+      "The State",
+      "Bloomberg.com",
+      "The Times of India"
+     ],
+     "closes": null
+    },
+    {
+     "title": "Australia Social Media Ban: Kids' Access Up on 8 of 10",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNHROQXNSNF9ELWpFUFNxalZ6aFd3amtvV2ttU3VYQkl4MVR0SjhXMVlQZHp6WXpnMnM1cngxU3V4VTJfQkxOaV9tSFZiYW0xcUlkWXR6U3RxVmh4ZU5PRWxtNU9adkdJbkR2dHltRjBDS2pSOHc4SndlRC1jc2wycEVBM1oyVXkxMGhibzVJNUV0cVJjcWtWakpKNzZlY0ZHR0E?oc=5",
+     "source": "shattered.io",
+     "published": "2026-12-10T08:04:38+00:00",
+     "summary": "",
+     "tags": [],
+     "countries": [
+      "Australia"
+     ],
+     "also": [
+      "Bloomberg.com",
+      "BBC"
+     ],
+     "closes": null
+    },
+    {
+     "title": "TikTok fined for breaches of Australia’s under-16 social media ban",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdFpPZE8tdDROczU2VkdadTNNRmtUdF81U0NBMlpXcHJiWDFHNS1hZ0NkTU1ETHZXWTYzLWNxbHFIcnR3QUdmdnVSZ2VPTmdVQTc3bFV5ZEJMT0RlM1pXNzFveEYwUExLZ29fZEVuN1JjVUpSYWUxMHFtSmVITDRiX2N1S0ZhS0xELS02QThlTW9wMGRMTmpyeHdKNzNwS2l4a1RBVlpCcC1Semo1MzdKZg?oc=5",
+     "source": "Social Media Today | News",
+     "published": "2026-12-10T06:44:43+00:00",
+     "summary": "",
+     "tags": [
+      "Enforcement"
+     ],
+     "countries": [
+      "Australia"
+     ],
+     "also": [
+      "Desi Australia",
+      "Politico",
       "AFR"
      ],
      "closes": null
     },
     {
-     "title": "TikTok first to be fined under Australia's social media age ban",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbU1UM1UxbUN1ZWQ5ck55cW1yd000UFpneEotRS1qcXlQT0JRX3NmbUU2cHdjaEN2Mmd0S0ZicGxRcExhNjJDa1hrZzl5MmQ1TEt5LURYcHdNdFNkZGwtTWY3TXFaRXZJLXg0VlVQbnJuM2xObzhHSFR5YkRHWWdTbHhpUnl4Y0FqakZyNjVscE1GdFFKSThkTVRla216NkU?oc=5",
-     "source": "1News",
-     "published": "2026-12-09T23:08:42+00:00",
+     "title": "AI transparency rule gives Australians greater control over their data",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONDlHTDhBSmxZR3ExaERYWXBOdEhPRG50c1gzYl9GcERfdkZHM3BOR1Q2TlFoWXIzR2luT2lwUU5iVG1RRHRfSG94Ry1lbW8wTE9UdGpHenJWZmtlN2hCVWxDbmQtZHdnQlFoZzVqdXhsMUJhZlpsVTJrbUcta1NpUEh6QXVXemZ1RnRQSUQzM0x1UTZwcWE1SXp5UUxidnNiSG9Mc1ZBbjFFVTd4NWlPWXk2V0dpWUdyOTFMa2xQUFo3RG1wTG5DNzFoVjhGdlhQN05qU29xZw?oc=5",
+     "source": "Technology Decisions",
+     "published": "2026-12-10T04:30:55+00:00",
+     "summary": "",
+     "tags": [
+      "AI"
+     ],
+     "countries": [
+      "Australia"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
+     "title": "Australian Home Affairs Minister warns of new era of constant cyberattacks",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQ3puQS03MmVTbTd1djlQMmhsQkVXTW5VSVNMWjRiMjZKa185a3JmYm5HN3BqWmM5VW5jRTRLbXdVdmNwdjdrT3RKY0NRc2JlRGVaVWlvNnNsd2dzRXhhWHhBT1N6VG42Um9WUWpITlA4N1Q1N0piWl94UEROeUNuQXktdWk3aUdFT1ZxU29NbzVTZFVvMUsyZnJhTHRtSk04aHdHXzdtWU0ybkVoSGYyeU1fLUliOVRZV0VCVmh0dW9fQVNMamNJdUZn0gHKAUFVX3lxTFBDem5BLTcyZVNtN3V2OVAyaGxCRVdNblVJU0xaNGIyNkprXzlrcmZibkc3cGpaYzlVbmNFNEttd1V2Y3B2N2tPdEpjQ1FzYmVEZVpVaW82c2x3Z3NFeGFYeEFPU3pUbjZSb1ZRakhOUDg3VDU3SmJaX3hQRE55Q25BeS11aTdpR0VPVnFTb01vNVNkVW8xSzJmcmFMdG1KTThod0dfN21ZTTJuRWhIZjJ5TV8tSWI5VFlXRUJWaHR1b19BU0xqY0l1Rmc?oc=5",
+     "source": "Lokmat Times",
+     "published": "2026-12-10T02:08:37+00:00",
+     "summary": "",
+     "tags": [],
+     "countries": [
+      "Australia"
+     ],
+     "also": [
+      "Social News XYZ",
+      "ABC News & Headlines – Australian Broadcasting Corporation"
+     ],
+     "closes": null
+    },
+    {
+     "title": "Australia Requires Companies to Disclose AI Use in Privacy Policies From 10 December 2026",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTkprNll1UjJMOEpfekJzcGx6WGh1VnE5eE14S1hFZE96VlpMVG5Ld2E4TkdSbTRsNXBoR1ptbTBZLTNXQUd1QVZ3NkpFQXVZYUxzU09jSlBWNldPVm5JQ1E4QlRMejJfMXVtazNaUzRZQUxpV2lpbTl0aXF6REQzSlNzNG5VbmUtS1E?oc=5",
+     "source": "Wisevoter",
+     "published": "2026-12-10T01:05:00+00:00",
+     "summary": "",
+     "tags": [
+      "AI",
+      "Data protection"
+     ],
+     "countries": [
+      "Australia"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
+     "title": "Esafety has fined Tiktok $364k – but can it make the platform pay?",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRHpEdDRTTWptOUhORWc5R2RETzJTaXIzX3dpalRaNkdmMUwxNU9XUU54VC1zaURzZ2IxNm9UcnFSNHBKOUhOdGhmY2luaEExY0lZNXlUSGpOQUhIaC1pVUJYVU9lRkRJaGNvaTNQZkpUWG5xa3hVMUFxa3lKWnJuVHZSOFFyTXlhdjA3MEMtWV96TVUxdkkydUtR?oc=5",
+     "source": "Mumbrella",
+     "published": "2026-12-10T00:58:17+00:00",
      "summary": "",
      "tags": [
       "Enforcement"
@@ -568,17 +650,26 @@
       "Australia"
      ],
      "also": [
-      "BigGo Finance",
-      "Windows Report",
-      "News Mobile",
-      "Tempo.co English",
-      "Free Malaysia Today",
-      "WION",
-      "Bloomberg",
-      "The Times of India",
-      "Politico",
-      "BBC",
-      "Desi Australia"
+      "Nacionale",
+      "NT News"
+     ],
+     "closes": null
+    },
+    {
+     "title": "TikTok faces $364,000 fine amid eSafety's social media age crackdown",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeDM0ajFKSDk5cVQ5cUNqejBnQ1MyWDNlWXdEU0Jod3NIZFNwbmRLdVRfQWJaRDl1RkliZEVYeTJaZm5tSzQ0dXhEaHBocVMxTjBTVDc5WTVwQ0NKbjBLODVPU2hSNGVMbVBBNS0zZ3NlMlRvcXBoaTlwNnhONndvRnVGb2tCVmZhWjI5NjhlWGRRUlFtTGcwOTVRV3ZlRGhrMVE?oc=5",
+     "source": "Mi-3.com.au",
+     "published": "2026-12-10T00:47:26+00:00",
+     "summary": "",
+     "tags": [
+      "Enforcement"
+     ],
+     "countries": [
+      "Australia"
+     ],
+     "also": [
+      "Oz Arab Media",
+      "Daily Mail"
      ],
      "closes": null
     },
@@ -590,23 +681,6 @@
      "summary": "",
      "tags": [
       "Data protection"
-     ],
-     "countries": [
-      "Australia"
-     ],
-     "also": [
-      "Lander & Rogers"
-     ],
-     "closes": null
-    },
-    {
-     "title": "Australia fines TikTok over social media ban as cybersecurity concerns mount across the country",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSDNSek5CM0Zic2dtU3pTOTB2SGF0Q3haRXlXTUpaTkUyYVRCekhYamFwWmg1bFBnN2U5LXl5YW9Fcy0td2NFVFh3RmFSRGxDX1JFS041NGZMbW9BZE9LQVZqdGI1anhZQ3dNWWVOXzdqSnliYTNoQ182X3ptRTljcWt6LWVObi1Bd1RGYWd6bUx1UVBrcEFsajdXQXNxa1Fpd19FUzFVZHNQRDNpTG8yTFlOQVUzRk03c21HMWJPWGNEQUJRMEs0dE81SXdieWpDc19rSlN0TdIB3AFBVV95cUxNQkNWMEZYdHVFZml4cS1JOFpJRjV5dV85Q3NRa1lXY3ZKN2lhcFNqekJ0WUFTSzZLR2hlTjM2VkgweEQ2U3FZRnpaVGlKbElkWUgxZkxwWWxpSjlqZHpSRHdNODZxdlZITXlEeGgwT0xaUU82ZWc4Q3lvMzBiMG9CNEQ3SkpvNUJrNmNhODJwZHg0T19JV2tiamc5bTQ4aDYxbGdobzYwVXd6b2NQRmZEYU84VFI2MmJSUndHY0Y1dGFvTW9BbmZiMVE1Y253elJRWG84MXFmLVc0MHhh?oc=5",
-     "source": "Firstpost",
-     "published": "2026-12-09T13:42:17+00:00",
-     "summary": "",
-     "tags": [
-      "Enforcement"
      ],
      "countries": [
       "Australia"
@@ -628,23 +702,6 @@
       "Australia"
      ],
      "also": [],
-     "closes": null
-    },
-    {
-     "title": "TikTok faces $364,000 eSafety penalty",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBwbDNwSVZkQmhhMjktczlpVUN3NHJVU1F1SVAtMTloUUJ2eUIwS09XWW11NFp1azNiVzc3SWM2YVBiVFZpb0tBSGliMzdwaDJqY2d5RVVseVNWZDVid1lZRi1aMzZkc29U?oc=5",
-     "source": "Oz Arab Media",
-     "published": "2026-12-09T12:30:53+00:00",
-     "summary": "",
-     "tags": [
-      "Enforcement"
-     ],
-     "countries": [
-      "Australia"
-     ],
-     "also": [
-      "Daily Mail"
-     ],
      "closes": null
     },
     {
@@ -703,21 +760,6 @@
      ],
      "also": [],
      "closes": null
-    },
-    {
-     "title": "Australia’s privacy watchdog issues first infringement notices under new powers",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSkQxT1l3VlhyYV9BWkg2aEgxLTJzdnpHalQ5amhra0l6NmhLeDhFMHZNVnhfS2swb0hMNFBZM25fc0RqWThidlF6VThkNVNycW0tU0xSOTUtejJMTmJIU1VMczhiMFVsbFZ0MWdINWw5WDQ3MVJGQVBEa2dOalJQWjVvR2QzeDBCV0ZfQVBLR3FiWUxqckR2engyOUhGdmtwNTJjZXRiY25ucUdYTXViVFBsekJNOTA?oc=5",
-     "source": "Cyber Daily",
-     "published": "2026-12-03T00:13:31+00:00",
-     "summary": "",
-     "tags": [
-      "Data protection"
-     ],
-     "countries": [
-      "Australia"
-     ],
-     "also": [],
-     "closes": null
     }
    ]
   },
@@ -725,13 +767,29 @@
    "name": "India",
    "stories": [
     {
-     "title": "RBI panel proposes quantum-safe cybersecurity framework for banks, targets full adoption by 2029",
-     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeWRjcHRoREotRVVwX1czbTZpVW5OVkxCU0FmMDlteFlZYV9ZN1VXNWkwVUtKUjFuZXRNdnRoMHJUaHFHTjgwdmY1dHRsQ2ljMnEteHlfUzNEMkNaNnNKbVRtMHRWZmhqOXloaG5HbEY3UzVsRXFYOXFURjBkVTFpTVR6ZldNbDMzMXRRS1JxRnM3eGhnUWtFOXJzemNRdjg5NnllQUswRTdPakdBelo0c01NUEFBZ3FjSUpiTnZrMGc3cEIzUHNZVUJ4N2RpalM3MjAwSmp5ZHF1OHh6ZW1Tc2ZuWUZZbTdVd0IxaTdfclMyWDlJbFRVVk1mbVFYUdIBgwJBVV95cUxQZllvQVYtcnlKQ2Rya0JtUWNsVmF5MUc5bTdrTGNqekhMY2VCTDFfdkNNSnY2SWd0WUxNY1FCMm8tTzdiQ3ctd19IUnZMVnFyOHVIN0k5S1NTOEw5c1NRWlR4MFEzblN4Mlc3SWdCNDZ1QXpobGdLWk93dmpJbW9UbFBtQkd2Uk85c1Jia0F4VlVSSXFxcFdSTHpMbndrbWRwcVFMTVVHWmV3X0RVejg1a1g0TzVZc2ZVQldnTk10aF9GNVZIUVl3amRmcS1wMkc1akpGdmM3eG5OQ2kxMUJLbnBYX2VoZnFmbHRfUEZxUm1mSEp0TDBvNzRncXNkaFBhTWhR?oc=5",
-     "source": "The Economic Times",
-     "published": "2026-12-09T11:55:18+00:00",
+     "title": "DNLU Jabalpur, IALA launch 3rd batch of live course on Data Privacy Law, DPDP implementation and AI: Register now!",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUUxTU2pMQmRfRXBRdkJzWktXOFFQekNTdmV4VklJVlJXWXRMSHRZRUl1TVFxeEpMUjhqZHk3YXdkLWtZWnhnY1V4cEo1U1hwZDk0b2dPU2Izc0xqZ1NsQ0UyemUxVms5QVRVWkxhQlpEWlFOanR2N3RiN29PaG9VZlRqRDZjRVp6NTg3aV90T1JKZXoxeEFta0JCX0l6R3lKem5nSlBiV0dzNWxJWnBmNFE4cDl6SF9pR19WWkV6S3VneUhXbVBLSS1iSVFOdVBVMER1VDJSNk1UTlJoc0RVZE1ZWdIB8AFBVV95cUxOUEtKWl8xdHhsb0tiUWExS0lvUG5HMmV4UmVTdmpuWm5VRjlZdXN6U2doSVRVQXQ3eTVmUUJnSXFCNFctRE5BYTNjSGdqN0s4dWhVd1IxeVNsTEVyWUJCX1VVUU9YVFVZZWJ0OGEyVnY4b05BRThuVWwwSklvZnhQRnliSFV2VkhXTlRIaWxIMnZ3ZnNIby1OXzhOYU1uaWxVdWM2ZnV6c2pXQWRuZ2tVa2pmN29waVY1eHZ2MDZfZno3NkV1RFVickJLMHBmdU1xVGphWXFfdU4zdVoxWXJKbDFlWmdQZkJMWlJoamowa2U?oc=5",
+     "source": "Bar and Bench",
+     "published": "2026-12-10T10:30:00+00:00",
      "summary": "",
      "tags": [
-      "Finance"
+      "AI",
+      "Data protection"
+     ],
+     "countries": [
+      "India"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
+     "title": "Cybersecurity In 2026: The Rising Bill For Indian Enterprises",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPa3BOZzBSSTcxYUZLQ1ltV1pyUFpvcEx6SWVNakJGZlpjMG1aV3B0Ujk4Rjg5YnFnT1hseFdUcTF3MTE2d2pqRGZZVHBNWllidUFIYmktS0h1S096bVJtU1Q5R0VVWUYxNC02LWpKQlp2ZUJ6aXVBRXNXNjFVRmRfSkFXc1BEOE1mcGZLVVNaSWRNdENSNXFiZVlyTENEcUR4NU9ubHVnZGdNeEN0TkUzblBtbzFEYk5iRTNwTDlzRmh1VkEzbTBLdw?oc=5",
+     "source": "BW Businessworld",
+     "published": "2026-12-09T19:30:05+00:00",
+     "summary": "",
+     "tags": [
+      "New law"
      ],
      "countries": [
       "India"
@@ -750,22 +808,8 @@
       "India"
      ],
      "also": [
-      "MediaNama",
-      "DT Next"
+      "MediaNama"
      ],
-     "closes": null
-    },
-    {
-     "title": "MeitY exempts national security-related content blocks from takedown notice rule | India News",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTk1BUUgtVlJPOG5FUmRJbFFDVElGTWJyVF8wdzdSSFZlVGN6ZjkxdnRPRi1CVDhvcGNWMEpfYjZWWk5hLTdjSVFFc1hsdEg5MmgxVEVIVHN1andjTDloQnFIei1Ya1EzdU1paVhqYnB0OHdmTVlPeGxFTFI3ZUwtQXdrSWw1MV9EWURfbnJOSXRFd1RIQlo0OHFqWjlzM3BfVHdwWG5pbTBGMHU4OXNkQkhnbnFpaDZBVW5TS2JLVW5sa2lJQ0NraW5VYlNSbEV0U1ZIemdIemM3RG_SAeABQVVfeXFMTlg1MXUxTWdmc0ZfR3dGVHZ1QktCamMzd3hMbjcwdlZBTzdDRnppUC1FYzBidmNYeEMtVWFubENVb1RoN3RyZFFIQml3ZXBjc29nMU42NDN1UkRxbE9XaDZvVlk2eENzWmNwOXRZYlozN1hQaWl1R2dRcTNZZ3U3dXJteWMydWZOWVBGMVYzNnc2SXN2Vy1Oa2FVaURkcGFNWWdOaG9WaUJtSXREbngwZFpPYzV1Q3k5UkQtVkdQX1BCWGZxMHN4X0taQnBwV1kzZE9fNVRGVkd1Sm9jVWxBVFA?oc=5",
-     "source": "Hindustan Times",
-     "published": "2026-12-08T10:23:15+00:00",
-     "summary": "",
-     "tags": [],
-     "countries": [
-      "India"
-     ],
-     "also": [],
      "closes": null
     },
     {
@@ -860,6 +904,22 @@
      "closes": null
     },
     {
+     "title": "MeitY cites developments in advanced AI models as consultation paper delayed | India News",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSkZGaWhiNTBkdW1OX1ZMTDcxc1EzNm1SaFI0dGpyWHZoT2NfODBwWU80bFRjQlI1Z1piVW9qRWs2TWhQQUVtSjRrX2hNVzVlb1ZZOGhac0VnSWNScHJEYjVzVXJiZ2pPU1FpX3B2YmZ0RmhuMDRHN1pqZmxTdXNGUXQteE84eVZpb0Y5cGJxUnZwdU1GSHJqUV9vRGhKZ3ZzWU1uVzBZOGk4R0p2eGViVkZicVgxR1l2VU9kUU1nNEIwVUhEX1ZocTZ6WFNmRXhha28xVFN30gHbAUFVX3lxTE0xVi1EZ2plZG5mUFd6RUdHQzYyUW1UUkY3Q0pxSkR6dGUwcngyNm54NEpQQnQyODBvMGhZdXhkNU5qS19wRHRpYWwxT0pTM3VvLUtLTXhmMDMxZUh1UHppQm5tVlBCN1Z2SWNwWmdKM3VtMk5za256UHdERXNxS1ZzMWZEMWV6NzdjZk9WeE9zMkk1Uk54SVFnYmo2eGcwY0tLdGc5SWFGRk1pS3lJenZXTlp5SFlFTTU0c0hjbTZCX1BkMDhwS3NpaEc5TE9KYU9iakhWSEhNTlZ2cw?oc=5",
+     "source": "Hindustan Times",
+     "published": "2026-12-06T10:09:16+00:00",
+     "summary": "",
+     "tags": [
+      "Consultation",
+      "AI"
+     ],
+     "countries": [
+      "India"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
      "title": "The Systemic Risk Question: India’s AI Security Auditing Guidelines (2026)",
      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZDRCT1hoVUFoM3d3a3JZejZIRGNCNmlVTkZ2RVB5WS1uQWY0UDZlRGMtcU5LR3hGNTFJSDBhTEtETUdqV0FDUzAxQ2FuMU54d3pibFc3ZVB6eVprdzZJUUJ1dm55UXQ2WU14elhWU29ZX2xwUl9kaE1uRkJrQzlQT1dGWFdFdEpoeVE?oc=5",
      "source": "IMPRI Impact and Policy Research Institute",
@@ -922,6 +982,32 @@
   {
    "name": "Regional & Global Bodies",
    "stories": [
+    {
+     "title": "South Korea to support ASEAN digital agreement in 2027",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSFUya2V6VUp6Vl9OSkRNY1BuRGRiWVdyamJHbTdRVXNqMXBJTGl4Q0xPMzdSRjJvakxsZlYyVEUxc1FEdUdMQ0dwc1JqQTNndjRURG1wWFpzc1NfZ0lmNmIxRXNLbWw2b3hqSzhuNkRnbm5xVkwzXy1EWTdOWHpCSFJhaldaNnpDWDVKeUdwWEdPMHJPTWpOV2ZjU2JmdXBNVkRsdHVCV0VoRlhON1NKWnNrMmJYdE1vdFRfUjBpOTBpanpsMnpSaHQ0Ulg?oc=5",
+     "source": "UA.NEWS",
+     "published": "2026-12-10T05:14:55+00:00",
+     "summary": "",
+     "tags": [],
+     "countries": [
+      "ASEAN"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
+     "title": "IDEAS: ASEAN Must Address Regulatory Barriers to Advance Cross-Border Digital Trade",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPR24wbFg1Rm1pZ1FXS09uRGM5cFZ5YmVhNmpEN2w3OVQ5LVBNVGRldTdjd3MzRWVuVTByZ2lnN3gtTDRpNnk2Nll6WXZpT05jbVVRVGxRUFk0Yy1wVWczc3ZuSllyTlJRdUxlaVZFM3dUaUU4RFF0UXN1alFpTjNNWVhlc0xuTHNiR3dLOWc5Vk4xU0pkMXFEbUlkWGszRjhYSzJGM0VqN2JLcVpNc0thdzY5NWNDNHJJVjRZWUxhQQ?oc=5",
+     "source": "The Institute for Democracy and Economic Affairs - IDEAS",
+     "published": "2026-12-10T03:47:12+00:00",
+     "summary": "",
+     "tags": [],
+     "countries": [
+      "ASEAN"
+     ],
+     "also": [],
+     "closes": null
+    },
     {
      "title": "From AI Data Centers to Power Grids... South Korea and ASEAN Broaden Economic Cooperation Horizons",
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1lRG55cUp0SnNZLXJ2Y2RCVzhqb3pBTzc5SW5iTFhmUE9JRklCa005eDdONGMyZE5GSmlVQ3dGSFowUzdzSlhwNVc5SERVYmdxbW9nZEZaRE5Yd211T0VsLWhrTHI?oc=5",
