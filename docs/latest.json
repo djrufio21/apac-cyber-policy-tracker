@@ -1,9 +1,24 @@
 {
- "generated": "2026-12-14T10:40:05+00:00",
+ "generated": "2026-12-14T13:25:23+00:00",
  "sections": [
   {
    "name": "Financial Sector",
    "stories": [
+    {
+     "title": "SEBI Cybersecurity and Cyber Resilience Framework (CSCRF): Complete Guide",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPLVFXWW05czV4MXdCeXJoT0FhQmtKbzFybTBwY0RDRXVCMGVhNWU0X3NpcHlHdnRYdnQ5ZTFIR0RsSDNSWnM1ZnZCaWlUUFdWVnEwclBSLUY1dVpYN0hYTGI3d05rcXpyVlU0aFJoNzNKcmlzR25id2lVd3RjUnZnemNBVkZzR1NpbEJQMFpSbHJxazl4X012M2dHZkdOeXhtQXJ3Q1M2bHBUaFZyWVgzQmU2WHVzQktJclFtRmVncFNpX2NsMG1XQmZ4Zl8zUQ?oc=5",
+     "source": "CloudSEK",
+     "published": "2026-12-14T11:55:26+00:00",
+     "summary": "",
+     "tags": [
+      "Finance"
+     ],
+     "countries": [
+      "India"
+     ],
+     "also": [],
+     "closes": null
+    },
     {
      "title": "94% of Users Demand Quick Fraud Protection as RBI Reviews Digital Banking Rules",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmVUdtbUxJNG5Pc1VYTmtsam1zdUVpSWZFOFhvY01zNU9NcHFlekJUamNEUUNxR1AwZFpYR0FSbWpjWlh5S21rUV9PSlkwcFk0dDAtSXFwZjVZZVpuUnE5bllkWHc1bms?oc=5",
@@ -81,6 +96,22 @@
      "closes": null
     },
     {
+     "title": "Standard Chartered's and HSBC's recent incidents not cyberattacks or data breaches: HKMA chief executive",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOYk1WakphV0gtWGFMbVdKZFZaRWNZMkJRcFRGdXBTNVJNNUFHeGpBNkxENGxjdnJfZkd6WlR3MlFTcmFRai00LThZZFdpTVlaSi1VTm0zVkl1Z1hyZ2F2VkhvTV9MdTIwR24xZnhtUWUwOGtYT19CRTZHVzFLb2NnaVMyMWhSZnp2ZmhUS1FDei1YbjZuYkRSYWNLMmQtOENMT21ncU8zOUxjZXV1WVFweWpHa2FCbWxubENIOTlrZllVRjdFSVRrTzZ1TktBZ2wyZGUyQ3BjRzhzeWVEUGF4WDJ4ZHpQRWN6Q3VZ?oc=5",
+     "source": "The Standard (HK)",
+     "published": "2026-12-10T09:42:59+00:00",
+     "summary": "",
+     "tags": [
+      "Finance",
+      "Data protection"
+     ],
+     "countries": [
+      "Hong Kong"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
      "title": "RBI Payments Regulatory Board Convenes to Address Digital Fraud and Cross-Border Payments",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUnVyQ3dpVS0wTWhMZkV0dHQ3d1J2Z3h1OFAtR2JfVGp1d0NuN21zdTczNmVzNFh2ejY5ZWNMS2I3ZzNNNW56Z2FaUHJ5QW51NVRBaEd4dVhNZFJFOUltejN0NmlDVzBERkwxZ1Nlc2hNbmI1RGVkWm5RbWpIc1hVY3NvX19pWW1XMDJqQjZqS2huTHhfTmd0cER5NzA2aWY1V3c?oc=5",
      "source": "FF News",
@@ -133,44 +164,10 @@
      "closes": null
     },
     {
-     "title": "SEBI achieves 40% increase in enforcement productivity with new AI tool and Scam Alert feature",
-     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNMmJkTllRaFN0YXBVdEhqeFJXRlNzbVc0S04wcnJraVlCY0Ztb2N0VllHVUt3UlV6M3BEaFNuaF9McmZnOTVQRi1MaVpialR6U2VFb3hMN0dsQ3J6Y3k0OTUyal82NVZPQ1cxSG5HUzhNcmVMRHYzWWpOUkZBYWtkSExpV19tc3ZfdkxjVWpQenltWWh6c3NTRFo4NmdsN01lSFNRQXpQY2tfdmVCZTlvd2V2REJqMnZ2VjN4U1ZLVmRyQ0NFS05GbWx1N1FpNjFYZ09Ya2ZUMmZMRXljWUNlZ21GZXRlZ2pSODBDSnN6dEJhbEMzTmh0T3pFcFFRUzZBZUQ40gGIAkFVX3lxTFBoRW9UZDRzcW02N1psVlFjSVJfZG1rUTlqVEZGdkJnVHRENV9maEdDMDNreWtkSGNFSnU2ZldLUlNtaWdTYjI4Q1hGNV9JNDFTQ2xndndSQ1FSUXo5S2lLUWtXWHBNZTM3NDJjM1Jlam5ZWkJLRVpOMUdlR2VqeWptNFpHb2lOVmtxdlA3Vk16UVVYbzZuREFyWTFiQWpaZ0lMdlc4bVFxR0g2cHU2UnBuOXFEWDB5SE81NHNUTkcwZkNGbWlqX3BZN0xITHQ0UUZ0QUtWdXZtSmZWVENSMFpQNUJOYzZiVER3MjF2cHZESUVBMmVJQjlaRlVETFNwdDJZcVRjdU84aQ?oc=5",
-     "source": "ET CIO",
-     "published": "2026-12-08T10:30:00+00:00",
-     "summary": "",
-     "tags": [
-      "Finance",
-      "AI",
-      "Scams & fraud",
-      "Enforcement"
-     ],
-     "countries": [
-      "India"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
      "title": "​SEBI issues interim order against 44 entities in Rs 8.7 crore Spice Islands share scam",
      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcV9LZ1dMYXdiZlNIaFZObldIUkZaalVTV1VCMFM3WVVRSWEtX3VjbXFyMFEzSWtRWE54WUlxTmExQkZrNVJuNno4TDRUZi1GMjFhVFNkY2dST243R0ZIbEpHSWtfamkzdFlfSVNmdmlOa2Nnek51cFlMemRGakpkVFd0alJFMXFFdnpHRHNPcjlkbHk0UjJMQk8wNjVwSzZKR093WFZqZ2s?oc=5",
      "source": "The 420.in",
      "published": "2026-12-07T13:28:28+00:00",
-     "summary": "",
-     "tags": [
-      "Finance",
-      "Scams & fraud"
-     ],
-     "countries": [
-      "India"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "RBI's new fraud rule: 85% back on losses up to ₹50,000, but only once in your life",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQaGdzV3NpYUNzdEpUTmdUNTM2c0wzdzFGZjVMU00wNHR4eEV2LWowQmdycV9hREVJZ1Fqa2dSZHJMYmVZRkNOX3luM056ZzljU09XV0JseFhWMnVOMVRBOEFJak85X3NUWUw4T2x5OFVZS3hvZlNobVhzeHVlaGxUS0tiOTR4OFd5b0FQNTJPdTYwRUJiUGxldC1ZOWEzcTc1SnVNd3FuQ1U5am04UWwtczUzdVpHSWpBeUJYeTZXSjIwemtuTVppZmZndnBSUkhUSWVJVWpDMUk0RENYdVHSAeMBQVVfeXFMT2FJZUU1VTltbnZKYWM2SW9FX2xlYzFVQ08yMFhWTkRQNXpERXFWUzBwTTlrV09Sdm9nd0IyVGZLdmVOb2U1MmdtUnFHQ1RHbmg0b2JCbk85bUNMa2NUeGhaQzcxX1duS2VHRUlpTWVndG4zSDVNVWlJYlFaMzctLWFNczh1Szd5MEpvaU1hYmVCU3FCTlAyWENaSDRmUEJ6OTlQMWZBMExBdnFqLTEtMzJJWElmRnNsOWhWa0wzQl9TRWRpYXhUZE9RdEl2V21wMlBVUngyX0dFRlNXQ04zOXcwTkk?oc=5",
-     "source": "Business Today",
-     "published": "2026-12-07T12:37:17+00:00",
      "summary": "",
      "tags": [
       "Finance",
@@ -191,7 +188,7 @@
      "title": "Anwar says AI Governance Bill to complement cybersecurity, data laws",
      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcDhYV0Z5LUxnTm5LUENIUnhjUExYX1E3M1NqY2VLY196VGJ4OHlwc1VVZVQzUFBTdmxRcmxBYnM3N0NWeE9IdjVCUGxJSjJhUENEaHB5WS0teUhib2hXcUFKSE5Va2dtY3NfeHNUVjVBWTQ0R0syZ09DcWJzZmlWZFZpTW1jcy00YTJIUXdVVnFqUER6VUdvYW9aNDAtODVpVnk1SlVtR0ZiR211OUJJZXZxazlvZ9IBuwFBVV95cUxPQ1B5WklsSVZiV1FtbTFFN3BxVzh2a1BqOVU0Ukg1cWxoWDYzbHdmcC1oaUVrZU52UFFScW8zeUszT3VZMHVhbWZ6dUFKVWNJZl9raVNnZ3V5VmVnUlBYM3dUVVVSdjJrZ2lLaldWNjNlWGxHWkNIdDF1S2xSQkNiNnNRNmxUV05OVDNMNzd6bVFGZXFCeVpaeUJWRURSS0FPQVFiYmZkTGROclNwRTM2WmwzNTN0QkE1d2pN?oc=5",
      "source": "NST Online",
-     "published": "2026-12-11T18:36:24+00:00",
+     "published": "2026-12-14T03:03:51+00:00",
      "summary": "",
      "tags": [
       "New law",
@@ -252,23 +249,25 @@
    "name": "Singapore",
    "stories": [
     {
-     "title": "Malaysia, Singapore to strengthen cooperation on online safety, says Fahmi",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVjk0VHo5dWc0WVdqWGZtZHRUTnc3X055S3RqMVg2X3BMUnFoYjZrZmkxRHNBQlR5OG5xZm9YODFsdVlpbnlTRDNncUdLQVFhTHRJYlp2ZDVSOTdxaUVZNDVWNTdaZnFFTDg0STFJbF9qOEtOSEsxU295S3NtNm4wUmhPNnlXT1NDYUlWOFloRmxyaXo2eFJXUUdrdTctN3RseHZUMmRPdFpCQVoyMTV6WHh1M0lZNVBRNjJzSjEzQQ?oc=5",
-     "source": "The Star",
-     "published": "2026-12-14T10:18:00+00:00",
+     "title": "Singapore and Malaysia agree to strengthen online safety cooperation to protect young people",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSVd0azBMX25aeVB0Si0talhhMl9RaHdNQ1dZdF9vQ3NkanJOLUpzWmZXVFVuYVNFSXlacFRTZ3pzcFJwaHZ0bXYweTBZRVdHa2FlVzlpX3RnUi1FcU92YVN1bjZaTWZVWmZzUWxKc0dqRXV5N1J0QWV2aGoyczAwUnBuT3JRdExhQUV0bWJyM253MWJTbThhUzRnNXVSWlF3Z3dJT1Bwa19VR2RPYnBLRmRjWUNvUmkwaGhoTm9mb2IzQQ?oc=5",
+     "source": "联合早报",
+     "published": "2026-12-14T12:52:51+00:00",
      "summary": "",
      "tags": [],
      "countries": [
       "Singapore"
      ],
-     "also": [],
+     "also": [
+      "The Star"
+     ],
      "closes": null
     },
     {
-     "title": "Malaysian communications minister to visit Singapore for regional online safety talks with Indonesia",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQd1VIRThHbVlXcmFJM2VDQUd1cXJqMFRUcmRub1dibThvU3FUYWpfelFYVlJVbUlZOVNWYkhxTjFwTWpqMmZtZVJCYW9Wd3NuTC1VWmZtZEMzMVlxd0VfRzdVcUFXc3V6a3p5T0ZfSTBJRF8xaEZleGU1MThDQkNzSGJDR2tnQ25xWWJYQV9CY0NSSkpIbXF6WWJ5OG1QYTRHVld1SE5MQXJ4OWtCOE1oTGtCWDdydEpEUGd5UlVwbGRqM2hO?oc=5",
+     "title": "Singapore and Malaysian ministers discuss online safety",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUWFHYUxZODRBempOdHVGd2VodHo1VGxJZWk2WmNZOWtZanpiRHlOOENraW1seXBWcFN2RnNsQjh4WndDYnN3cVNLQmFfRGRrZmJ1eWx6ZGxaYjJHSndrTTJrNEV0Z3pZdWN1Vm5kZm5EYWMybkc4b3RNQUxOUVFvODZ4UEJ0UTJmdlB3UTJQOFVLWDdJUlctN2o4QjlReGQ4?oc=5",
      "source": "联合早报",
-     "published": "2026-12-13T12:42:13+00:00",
+     "published": "2026-12-14T11:52:43+00:00",
      "summary": "",
      "tags": [],
      "countries": [
@@ -306,21 +305,6 @@
      "tags": [
       "Finance",
       "Scams & fraud"
-     ],
-     "countries": [
-      "Indonesia"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "Komdigi Says AI Cooperation Must Reach Indonesia's Corners",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9fUmxCUnB2VlYyNWNXMGpsVGZiVFdGVmF2dUJjbm9WNFJTcDM0RnRhUDhXUDROYnN3NTBHUENIekhoU2dBSFhlckNERQ?oc=5",
-     "source": "VOI.ID",
-     "published": "2026-12-09T07:46:20+00:00",
-     "summary": "",
-     "tags": [
-      "AI"
      ],
      "countries": [
       "Indonesia"
@@ -430,6 +414,7 @@
       "news.sbs.co.kr",
       "BBC",
       "毎日新聞",
+      "Tubefilter",
       "1News",
       "Nacionale",
       "BigGo Finance",
@@ -612,6 +597,19 @@
    "name": "India",
    "stories": [
     {
+     "title": "Prolonged global outages raise cyber terror concerns, India needs dedicated cyber laws: Expert",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQjE0Ykl6a3FvdWo5OWN6NjBIVjNsS0NZbUdXRnZkWnJJSWhaLVBjckZTM3FGT3I0VUF4Qm9EQUFGOHNaaFExWXJYS2dJcEFEZWxGSVFmNFpOQ0JhUk4xWWthVGhGRi15YWJxRkRUZVlJQ05kRTNvc1YwT19SU0RFUnZqcjg3SEdqOUxPM19UaTQ0T0ZEb18ySnZab0FMc21LTVNpVmRhZV83U1hfS0xjV0plU3RGNU1ZN1lDWmNia2RWOTdINGRySHREai1zN1I5a2trUTJqVUxnM0RMNEJwM0Rn0gHnAUFVX3lxTE9sdUQ4cUpESVVTMVQtdW9GUjNxZHNGR1lpU3FTTFdZVWJ1R0tQazk2ZVFfTGRrQWs3QWV6NDY2N0ZZcnF4N0FvdlE4LUxiNm5hVVR1WXZjbVV1OWlLRlgzMTJpSVpQRDlVd0RKbnlUMG13blVieUtPM3R5NG5CbVZvZERDY3BRdV85bHh5b25NSUtpaklZYmUtUnhpR3hjUkxBcEZhZkVrQVBiakpTZWpVbkcwYTR4ZzAxSjZ3RVdQeW1XWm5yMEVlbjVzRmpzY3llWjEzTUU2WjR4MmRpYnhsWjM1TkY3UQ?oc=5",
+     "source": "Livemint",
+     "published": "2026-12-14T12:40:05+00:00",
+     "summary": "",
+     "tags": [],
+     "countries": [
+      "India"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
      "title": "India-Canada CEPA to expand cooperation in AI, quantum and cybersecurity",
      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQV3QxbG1NOVQwMkd2NVlIaVlEU18xOUFsZEdyWElER0M1akNiS0huc092eXc3YnhZQ09jc2llMmFRVzE4UlVHckVlQW56RmlMNzNQbFVDR0pJclpIRVQ1Sm9JWXFDOEo5MkRzSzNDei1fOU83LWFQUVFUbGlWWTIxQmY3Znp5Sl9ORWFVTmdBZk96anE1QTVhZVV3RktsamlTUWsxM1JOaEI4cUxmM0hzYWswbFcxckhNUkd3?oc=5",
      "source": "NewsBytes",
@@ -648,6 +646,21 @@
      "tags": [
       "Data protection",
       "Enforcement"
+     ],
+     "countries": [
+      "India"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
+     "title": "SARC, DataSurity Lead DPDP Compliance Push at DSCI Summit; Ranu Gupta Calls for Shift from Paper to Proof",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONVgySzByQm91SXpxanp0VXdrNklRMTFiWEYxR1p2VXJFdFBfdW9Rb3Y3Q1BiOGFmd2lIcVhiUW9aYzBZb1JhMnZBMjd2bGpDaDBDVUVsaGgyN3UwQVlZNURadGFnYnFMUFp2YkVHRlYyN1ZObjhLYU9Dd2liMHc0NER3RHFOVHp1MUwzNUtvRmUwcVM1VnJpX05UYUExYmJoaGNYUzJ1cXZWcFNfM1gzOHBVc25WUlA0YlJrMXJwWUFsVE5yUEZzR3JfeUs3ckZvdWtpZVJXbjZrNWNYRmNSbnh1RQ?oc=5",
+     "source": "Big News Network.com",
+     "published": "2026-12-11T08:06:00+00:00",
+     "summary": "",
+     "tags": [
+      "Data protection"
      ],
      "countries": [
       "India"
@@ -696,9 +709,7 @@
      "countries": [
       "India"
      ],
-     "also": [
-      "DT Next"
-     ],
+     "also": [],
      "closes": null
     },
     {
