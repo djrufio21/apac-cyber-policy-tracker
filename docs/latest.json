@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T06:31:36+00:00",
+ "generated": "2026-12-15T16:42:49+00:00",
  "sections": [
   {
    "name": "Financial Sector",
@@ -62,7 +62,9 @@
      "countries": [
       "India"
      ],
-     "also": [],
+     "also": [
+      "TechnoSports Media Group"
+     ],
      "closes": null
     },
     {
@@ -156,10 +158,7 @@
      "countries": [
       "India"
      ],
-     "also": [
-      "theopenpress.in",
-      "Reuters"
-     ],
+     "also": [],
      "closes": null
     }
    ]
@@ -167,6 +166,22 @@
   {
    "name": "Malaysia",
    "stories": [
+    {
+     "title": "Anwar says AI Governance Bill to complement cybersecurity, data laws",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcDhYV0Z5LUxnTm5LUENIUnhjUExYX1E3M1NqY2VLY196VGJ4OHlwc1VVZVQzUFBTdmxRcmxBYnM3N0NWeE9IdjVCUGxJSjJhUENEaHB5WS0teUhib2hXcUFKSE5Va2dtY3NfeHNUVjVBWTQ0R0syZ09DcWJzZmlWZFZpTW1jcy00YTJIUXdVVnFqUER6VUdvYW9aNDAtODVpVnk1SlVtR0ZiR211OUJJZXZxazlvZ9IBuwFBVV95cUxPQ1B5WklsSVZiV1FtbTFFN3BxVzh2a1BqOVU0Ukg1cWxoWDYzbHdmcC1oaUVrZU52UFFScW8zeUszT3VZMHVhbWZ6dUFKVWNJZl9raVNnZ3V5VmVnUlBYM3dUVVVSdjJrZ2lLaldWNjNlWGxHWkNIdDF1S2xSQkNiNnNRNmxUV05OVDNMNzd6bVFGZXFCeVpaeUJWRURSS0FPQVFiYmZkTGROclNwRTM2WmwzNTN0QkE1d2pN?oc=5",
+     "source": "NST Online",
+     "published": "2026-12-14T23:21:21+00:00",
+     "summary": "",
+     "tags": [
+      "New law",
+      "AI"
+     ],
+     "countries": [
+      "Malaysia"
+     ],
+     "also": [],
+     "closes": null
+    },
     {
      "title": "Google, META, TikTok Commit To Malaysia's Online Safety Rules Ahead Of Jan 1 Age Verification Rollout",
      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZXRlVWwxY05WT3kyTF9tRmFiTGtNOWd2QWpyazBRQ1lpWUdGY2hFZWhSbm5HbFVJNVFBaEFFcjFiUHB4QjBsOGNQNFQ2RUQ3VXREUUo0eTJUSm52SVprbXNIbEhQMFV4MlFnNEVVQUxYaWN1eXJUQ2Y5dFd3cHpCeko3TGxYN29Pb3F3TkFVSUlNeEtBS1plX2JwUkFUaFJZbWd6Uy05MDczaUNTZUx2ZU4yX1Y0aWNZMks1eDJRZ0o0QzZRS3Rfa3ZrZHNkU3hlT1VQQjVES1N4cUU?oc=5",
@@ -181,24 +196,6 @@
      "closes": null
     },
     {
-     "title": "Anwar says AI Governance Bill to complement cybersecurity, data laws",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcDhYV0Z5LUxnTm5LUENIUnhjUExYX1E3M1NqY2VLY196VGJ4OHlwc1VVZVQzUFBTdmxRcmxBYnM3N0NWeE9IdjVCUGxJSjJhUENEaHB5WS0teUhib2hXcUFKSE5Va2dtY3NfeHNUVjVBWTQ0R0syZ09DcWJzZmlWZFZpTW1jcy00YTJIUXdVVnFqUER6VUdvYW9aNDAtODVpVnk1SlVtR0ZiR211OUJJZXZxazlvZ9IBuwFBVV95cUxPQ1B5WklsSVZiV1FtbTFFN3BxVzh2a1BqOVU0Ukg1cWxoWDYzbHdmcC1oaUVrZU52UFFScW8zeUszT3VZMHVhbWZ6dUFKVWNJZl9raVNnZ3V5VmVnUlBYM3dUVVVSdjJrZ2lLaldWNjNlWGxHWkNIdDF1S2xSQkNiNnNRNmxUV05OVDNMNzd6bVFGZXFCeVpaeUJWRURSS0FPQVFiYmZkTGROclNwRTM2WmwzNTN0QkE1d2pN?oc=5",
-     "source": "NST Online",
-     "published": "2026-12-14T03:03:51+00:00",
-     "summary": "",
-     "tags": [
-      "New law",
-      "AI"
-     ],
-     "countries": [
-      "Malaysia"
-     ],
-     "also": [
-      "Facebook"
-     ],
-     "closes": null
-    },
-    {
      "title": "No total Waze ban for now, says govt – MCMC studying app; national map/navigation initiative in the works",
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSVVodmg0U18xTjZtMFFKcEFfbnVjS2VJVzEtZmZycjY2NHFheFhIenVJcmw2bHdXNkhrRWQwOXdXM1k4QmJUWkV1RUo5WjJ3b3hCNjIyNk5xZHRpQ0FFM1JDZ3phcWtmTlBLTXhBTDV4aXFlMHBEb2VyY2w0ZWhNT2hja1RiTGZHVE9reg?oc=5",
      "source": "Paul Tan's Automotive News",
@@ -209,6 +206,22 @@
       "Malaysia"
      ],
      "also": [],
+     "closes": null
+    },
+    {
+     "title": "Malaysia foils over 200,000 cyberattacks, plans Cyber Force by 2030: Defense Ministry",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5TMHEwM0ZhUXV2bkttU0pwRk9nMHRaTVRYVXhrWjhwVU0xbE9NUDgzekp2V2wtalZQQ0l3cExZMVlybGdCdDJQY3NYZkJpV3Rh?oc=5",
+     "source": "The Edge Malaysia",
+     "published": "2026-12-09T11:31:27+00:00",
+     "summary": "",
+     "tags": [],
+     "countries": [
+      "Malaysia"
+     ],
+     "also": [
+      "Facebook",
+      "KLSE Screener"
+     ],
      "closes": null
     },
     {
@@ -231,6 +244,21 @@
   {
    "name": "Singapore",
    "stories": [
+    {
+     "title": "Singapore CSA signs MoU with SIT to strengthen cybersecurity skills, research and critical infrastructure protection",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNmh6N2N2WXpkVWVJbjFhbVhYREdtTmhTNzlIakJMN2RLVXplYzU2ZFE0OGpUSHZKN0xIR3NwWTdjMUJKVkZMTXZnVW5uakhhRC1zRUVlYlp5dGVFbnRpZzFKbHZmMkdnaGZKcWp6NktzVEp2OWtIc2FIeXBqTktfeEdYRmIwZFlFUXRObkcyNWo1cE5IdmZEcUNQVjExTzg2X0NISXVsLUVuNGNYM09RdlZyT2ZIb0hhZVBBR1FoQTlCNXJYYmxuU3lDRTVFSU5za0VfRzQzcEN2UEtrenp3VkJB?oc=5",
+     "source": "Industrial Cyber",
+     "published": "2026-12-15T08:25:24+00:00",
+     "summary": "",
+     "tags": [
+      "Critical infrastructure"
+     ],
+     "countries": [
+      "Singapore"
+     ],
+     "also": [],
+     "closes": null
+    },
     {
      "title": "Singapore and Malaysia agree to strengthen online safety cooperation to protect young people",
      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSVd0azBMX25aeVB0Si0talhhMl9RaHdNQ1dZdF9vQ3NkanJOLUpzWmZXVFVuYVNFSXlacFRTZ3pzcFJwaHZ0bXYweTBZRVdHa2FlVzlpX3RnUi1FcU92YVN1bjZaTWZVWmZzUWxKc0dqRXV5N1J0QWV2aGoyczAwUnBuT3JRdExhQUV0bWJyM253MWJTbThhUzRnNXVSWlF3Z3dJT1Bwa19VR2RPYnBLRmRjWUNvUmkwaGhoTm9mb2IzQQ?oc=5",
@@ -263,7 +291,23 @@
   },
   {
    "name": "Indonesia",
-   "stories": []
+   "stories": [
+    {
+     "title": "Indonesia's data rules start January 16. Their enforcer does not exist yet",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPY1BIaDRUMEh4SUc0S2EyYkdVRmljaGJFQkY1NVFkYWNuWnpEZ1N6Yy02dWhQMWVER2JlMlVUVXdEeTlrbGVZZU5IN05fM0VOb0trVnJqakIxVnlZM2g3S0d6VFVKWTNZQ3JPOWpBWjJFbzFKM2pZZFZMaHk1SFc2cjhTenRqLTY4enE0OVZ2LXNZeUxn?oc=5",
+     "source": "PPC Land",
+     "published": "2026-12-13T19:12:08+00:00",
+     "summary": "",
+     "tags": [
+      "Enforcement"
+     ],
+     "countries": [
+      "Indonesia"
+     ],
+     "also": [],
+     "closes": null
+    }
+   ]
   },
   {
    "name": "Thailand",
@@ -287,37 +331,16 @@
    "name": "Philippines",
    "stories": [
     {
-     "title": "The NBI taps US Homeland Security’s Cyber Crimes Center to strengthen its crackdown on online child sexual exploitation, scam hubs and cryptocurrency fraud. The US agency commits to expanded technical and investigative support. NBI agents will undergo specialized cybercrime training in the US in April 2027 as Manila and Washington step up cooperation against transnational criminals. A formal cooperation agreement is expected in February. | via Zyann Ambrosio, ABS-CBN News",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSHVfZ25FaDR2VU1VMGRGckJaZGNWZGpIUkpXWnJ6TGo3a3hYYWRwcnVqTFFNVGRiT3FiLVAyZWJvQmdzSzZuLWlDU0NjUDZpMEhSbHc0clZsd0l4R0doVWNoVFhIX2lUSmV1RGxsakNZSElHb2Ftd3ZJZG9jUXdfb2JJNFJxTGlzVGF2VmFlTnNuSzZUZ0dSTGpCWmhOZGhUNnEySEZaejVuZ0preEthQXhLWFJNeGFiRWwwRm1GMHJoNEsyOG9SY1c2cGtTRGV1dl9xa29DVDI?oc=5",
-     "source": "Facebook",
-     "published": "2026-12-09T23:40:30+00:00",
+     "title": "How Filipino internet users pushed back against the Discord platform ban",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOemkxTzRyV1BDZWk5ZC1jSjd4RWs4bjhTdlVBRHg4WW5WVGNjUGkwMmN0OHk5TXNWa2ZxX3JxQWNSVkxVUGI3YW5Qa3NCUWdjdHpwSExMZlFCWWtFUy15QWdQd2lvcG1Pc29CR29nVUVMZDlPUDBHZEFCX3dVY0d6STVSMTBtRGU5WDIyX1dXWGRaamZJbXdzMXVjZ3hyS3hydFZRb3hDUEl6SUxRVUE?oc=5",
+     "source": "Global Voices",
+     "published": "2026-12-15T08:27:51+00:00",
      "summary": "",
-     "tags": [
-      "Scams & fraud",
-      "Enforcement"
-     ],
+     "tags": [],
      "countries": [
       "Philippines"
      ],
      "also": [],
-     "closes": null
-    },
-    {
-     "title": "Modern technologies to play major roles in beefing up PH defenses - DND By Priam F. Nepomuceno MANILA – Cybersecurity, artificial intelligence (AI), and space-based technologies will play major roles in beefing up the country's defense capabilities, according to the Department of National Defense (DND). This was stressed by DND Undersecretary for Information Systems and Cybersecurity Fabian Pedregosa during the Cybersecurity Conference (DND CYBERCON) 2026 held Monday. \"It encompasses cyberspace, space, the electromagnetic spectrum, and the broader information environment,\" he said in a news release Wednesday. The DND CYBERCON 2026 was attended by cybersecurity practitioners, officials, and staff from the DND, the Armed Forces of the Philippines, and the DND’s defense bureaus, who were discussed about perspectives, areas for further dialogue and cooperation on cyber defense. Pedregosa said the world's increasing dependence on digital technologies presents significant opportunities",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMEdwaG5lWVc5eGlVSzlVcXpCV0lFeTFNZ3Z4U3lPbURKRnVxRXVpZWFsTU5CcG9BVGx3VFdJTTJQRFRDR1d2RVJKbEhLbUg0eG1yVjZFLVNxZy03QVYwVTlpVTBuOVZPV2llT1ljaUVjamt4dGFZR2p5M1hia2h0cmZCQ2N0STBfUUVkYzc3NUEyeXN0QW9za1Q1QmFDODU2V3lYZzI4T1JENV8zdlpZR0lnNk1rdlNGWmxxZWlXWjFtV3FiZG5pVDRlY0RsOWNqa1JMTw?oc=5",
-     "source": "Facebook",
-     "published": "2026-12-09T09:00:20+00:00",
-     "summary": "",
-     "tags": [
-      "Telecom",
-      "AI"
-     ],
-     "countries": [
-      "Philippines"
-     ],
-     "also": [
-      "The Edge Malaysia"
-     ],
      "closes": null
     }
    ]
@@ -329,6 +352,23 @@
   {
    "name": "Australia",
    "stories": [
+    {
+     "title": "Big Tech failing to tackle AI-generated child sexual abuse material: Australian regulator",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdUMxYlNzeGFvRlNyMk9Ub1lMSjl1UFRZQ01VZlBWRXRUNFc3dW1MbFBzYnJ3Ty16UURacDRXSU9LSFVqbVVRN1otU1JTQ3VzS25wcjktUXJMVzQ0dnM2czVNR1poT1E3VXRYYVFKRUpTVW9YeUxWelU5OUJGV2pDVUtPZXA4X1gzcEtGdDlUYlI0Y29lWkNlVzlmYU1wSXRqczBDOTd4WFpWSk9TOVZ1OXU4TlhSWkZMbjZYM1NJYUZlZXl0LXg5SGVCWXhYVzQ?oc=5",
+     "source": "The Straits Times",
+     "published": "2026-12-15T13:18:00+00:00",
+     "summary": "",
+     "tags": [
+      "AI"
+     ],
+     "countries": [
+      "Australia"
+     ],
+     "also": [
+      "MLex"
+     ],
+     "closes": null
+    },
     {
      "title": "Australia fines TikTok in first action under social media ban for under-16s",
      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQb2JmRXFkNDhSSTVFSEE0SzRJM0hMbDdDMEtSakhjUDZDMnhZQ0kyMzhkN0llU1NlajAzelZ5YmMyZjdvWTVTYWpVOE53X281V0JCVzV4ZkdkS0NvVWZzMjFkRnRmcHkzWGRaY2VUdkxzd05GdUd1emN3aFFsQ0lYWEZkNEVWQmJ2ZFBnelVBZkEzNGhHNjRaV0pQRklMUnZsMXlobGFJMHYxdTVkU2pHQm9lSDVjaWhqaFVZeQ?oc=5",
@@ -347,7 +387,7 @@
       "Connected to India",
       "shattered.io",
       "Social Media Today | News",
-      "Bloomberg",
+      "Bloomberg.com",
       "news.sbs.co.kr",
       "BBC",
       "毎日新聞",
@@ -362,22 +402,10 @@
       "WION",
       "Nilepost",
       "The Straits Times",
+      "Bloomberg",
       "The Times of India",
       "AFR"
      ],
-     "closes": null
-    },
-    {
-     "title": "Big Tech resisting Australia’s social-media ban, eSafety chief says",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRzlKZl84N19QTVpoNDZhblNuZVRRaUxuZ2VfM2xLQkxlUFNfYkl1eXVrbjZsSWFWMTVmWnQzOWVKTVJGOWdrZUF2d2NGMFBPbDk5WkFoRl8ybVEyUWtzS1dRZnV5bERfckladjlnSkFzZ0xXM180S1JiZkd3dVk1bS1pQmVjQ0xIYWVrTmZRRzNIR2xQd1VpdFQ5VHkzQVhtd2tFZ2tyYndUaHFlbWfSAVpBVV95cUxOV25obExzVlJ1OVM3YjdMQzdGSGdEY3lMdzZlb2w4OGhidU1ISUxiTFRNdERpaTgwM2NLTmhQMlg5bThJTXRqaHlLUGxaQTM5clo4WGpRUkptaXc?oc=5",
-     "source": "MLex",
-     "published": "2026-12-11T00:41:04+00:00",
-     "summary": "",
-     "tags": [],
-     "countries": [
-      "Australia"
-     ],
-     "also": [],
      "closes": null
     },
     {
@@ -403,21 +431,6 @@
      "published": "2026-12-10T08:14:00+00:00",
      "summary": "",
      "tags": [],
-     "countries": [
-      "Australia"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "Esafety has fined Tiktok $364k – but can it make the platform pay?",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRHpEdDRTTWptOUhORWc5R2RETzJTaXIzX3dpalRaNkdmMUwxNU9XUU54VC1zaURzZ2IxNm9UcnFSNHBKOUhOdGhmY2luaEExY0lZNXlUSGpOQUhIaC1pVUJYVU9lRkRJaGNvaTNQZkpUWG5xa3hVMUFxa3lKWnJuVHZSOFFyTXlhdjA3MEMtWV96TVUxdkkydUtR?oc=5",
-     "source": "Mumbrella",
-     "published": "2026-12-10T00:58:17+00:00",
-     "summary": "",
-     "tags": [
-      "Enforcement"
-     ],
      "countries": [
       "Australia"
      ],
@@ -519,6 +532,34 @@
    "name": "India",
    "stories": [
     {
+     "title": "How to protect child’s data? 2 papers identify loophole, say MeitY draft departs from consent rule",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPV0tkbV9Ub2ZySktEdi0ycU9sV0Z6aEt1VzE1YUNtRGt5WXNsLU85aDlfUUR6Unl6UFRXZWlhTFFpTVNrQnVzSzdlM3BGSkwzRk5NUVZMYVplMllDdGtLc3Y3OVJEbEY2blYxVF9yZDFkSjF3VXRIejhVWWJkVmRvN3dndVV4S1U2cjd6TU1rU0psOHNfamhlMFZ1OEMwc0JnX2VIQXF3V1ZyRlY1SU0yTzc3ekJtUzRjN29tcG1XQWxzQWpUeHh1VNIBzgFBVV95cUxPZGRhU0NSQ0Zfc3QzLWN0NGkybUdLT0NNb3phTXRTS2pvc2FxNWNxZWFRLU9qcnNGdldETzlxRmdhc1ZCT2N3eFMxWWN6b05nNEU3cW1wRmFsZ0RJdTNYa0tBSmNuQlh0a1JIZEdGSHlENy1oSUQ5OUR3Y19WazdxTnZDS004clpVZDhKMXlkSzhXTWxCZTEwTTd5clBjcWNsMHl6enRXZFJtRDJTM3QwU0xkUmN1b29VcklwUlpLc1pTYWNTWVZiME1HZzBiZw?oc=5",
+     "source": "ThePrint",
+     "published": "2026-12-15T11:57:00+00:00",
+     "summary": "",
+     "tags": [
+      "Consultation"
+     ],
+     "countries": [
+      "India"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
+     "title": "MeitY rules may raise laptop, desktop, server costs in 2027",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUmVYemVWY2xTemQ0TlR2MTYwMmw2N3lhRTdEZVo3ZzNuSi1ReXpuU1NlaXVGbkRaZDI0ZC1JR0RHT0U0SmthYUE5S0hGUVhhUlpGLUFkX1NoaXhMT1VjSFZSV01EVmNzVi1YYXUtRGZZVEtKanAxWFMzWllFaXU2ODdVdU9ySm95d2UxaTV2cTBPV2t1Qld0U0RzNXpfQ0dPQlJyMg?oc=5",
+     "source": "Inshorts",
+     "published": "2026-12-15T07:07:57+00:00",
+     "summary": "",
+     "tags": [],
+     "countries": [
+      "India"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
      "title": "DPDP Act 2023 for CA Firms: Protecting Client PAN, Aadhaar and Financial Data",
      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZEZvMjl1TE1ZZWhoNFpDNzBjSFRjVUtRSEFGTjNCTnk5c0lPYV9IckRXb0dqMElITDNoRzM3MXh0V1pMWTZWcHJOSE5abTJ4a2Q5SUdYMFVVSEFfSC1uSDNyWWtzWDV2WUw0d2hGZGl6QXc2MkFqWG5vdzhsbFJENXAybWhsNEtrQzUxT3RPZkdGelM3c2FXQlV5QTM0UnNEMlE3VlJxbWhhS09hcE84clV3NFc0b0h1QVpRdnozVQ?oc=5",
      "source": "CAclubindia",
@@ -580,21 +621,6 @@
      "also": [
       "ANI News"
      ],
-     "closes": null
-    },
-    {
-     "title": "Proofpoint Launches Data Privacy Platform in India to Help Organisations Meet DPDPA Requirements",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVE1RdUVFUy1JUlVxRVVEV3hnaVZUUEw0TWhJT2d5R1Zwa1pxTmRuM1MzSndtanRLWm92NmZxWUVUcUNTQnZPbS1TZWVieHVRMzhEY0pFa2xzTm1LR3ViSVRNX1BTSkp1OTZmbEpMR2NkMUdKakhyNnEwTzhJQTRWWlMxYU5YaWV4R3J3bW9kbzU0a1F2MjRlSWQ4ZEFWMjhuWnpVckJhdDNKSjhvRDhOa0lnU0lxeTM5ZDB4SmFzMkdXMkVaRkViazl3WkRHZnVtNUpSZ9IB4gFBVV95cUxNUW1MZ3lnSVhjWU1CMkpOZlEzWlMwY094OW5GeGRZazQ0QVEtLTNHajBqeW1sVlJRS25Qd05sWldEMW55dWZDaHJwQWVUSWhmRkJsNDFJYU0zdTVCODM5VDJIdmlqRWJUOF9RdlhTR19EQUo5Yzk4cmV0X3FDYmx5dmdubnk0VG51UC1RcWNZSlFhZnNtdkRPWkFmcVNQdXoteVBBME12end3ZmpBVl84MnRkVFRKNHhRUFRKWTdhWnBMeFNycWVUQ1JSUUh6Y0RKbDdIMHpaOS0tNDJPSDBZZ093?oc=5",
-     "source": "digital terminal",
-     "published": "2026-12-14T05:53:00+00:00",
-     "summary": "",
-     "tags": [
-      "Data protection"
-     ],
-     "countries": [
-      "India"
-     ],
-     "also": [],
      "closes": null
     },
     {
@@ -671,21 +697,6 @@
      ],
      "also": [],
      "closes": null
-    },
-    {
-     "title": "Digital India BHASHINI Division Signs MoU with Life Insurance Corporation of India (LIC) to Advance Voice first Multilingual AI and Expand Language Access in the Insurance Sector",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0yNDZYOEV6TkNqd3BLWXFublMwbmhpc05qZHVHVW43ekxXbURobnFrMl8xXy1HSlBrSTU1TjFjd1BrUjZENTdCZVNrUzlwR0lqZHFTT0F1M1h4YkZDUHE2UjNKQzhDR29TSUp5Q3ZmOWxMZGpoQlpsb3h3?oc=5",
-     "source": "Press Information Bureau",
-     "published": "2026-12-08T10:22:00+00:00",
-     "summary": "",
-     "tags": [
-      "AI"
-     ],
-     "countries": [
-      "India"
-     ],
-     "also": [],
-     "closes": null
     }
    ]
   },
@@ -696,7 +707,7 @@
      "title": "Australian prime minister urges human control of AI amid wave of cyberattacks",
      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUlJlRjVGMTJfVVdyT2g4UnQ0X0JVRTJKLWgzLWFDSjA2Y0hEZU1UZzBNekNvX0w1VVpYdXQxbEp2Yzh2dERJMl8zd18xRThoNUJ4elh3RDZ4RzBIQWd4MEdWbUt6SnN0WEJHYWpTanVFSzBENFlMWkZsaHF2dHpnSkNuWlFiUWtZWjlfdF9FQnNZekVCRnFGcFpBU1I1RG0yNzB2RFVTSmY3N1JoZ3pHMmgxV2plVVhXVjZ2YWF2aGZzZk5P?oc=5",
      "source": "Reuters",
-     "published": "2026-12-14T03:41:43+00:00",
+     "published": "2026-12-13T23:29:00+00:00",
      "summary": "",
      "tags": [
       "AI"
