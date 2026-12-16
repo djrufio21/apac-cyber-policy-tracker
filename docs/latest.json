@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T04:16:24+00:00",
+ "generated": "2026-12-16T10:10:36+00:00",
  "sections": [
   {
    "name": "Financial Sector",
@@ -27,21 +27,6 @@
      "tags": [
       "Finance",
       "Scams & fraud"
-     ],
-     "countries": [
-      "India"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "SEBI Cybersecurity and Cyber Resilience Framework (CSCRF): Complete Guide",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPLVFXWW05czV4MXdCeXJoT0FhQmtKbzFybTBwY0RDRXVCMGVhNWU0X3NpcHlHdnRYdnQ5ZTFIR0RsSDNSWnM1ZnZCaWlUUFdWVnEwclBSLUY1dVpYN0hYTGI3d05rcXpyVlU0aFJoNzNKcmlzR25id2lVd3RjUnZnemNBVkZzR1NpbEJQMFpSbHJxazl4X012M2dHZkdOeXhtQXJ3Q1M2bHBUaFZyWVgzQmU2WHVzQktJclFtRmVncFNpX2NsMG1XQmZ4Zl8zUQ?oc=5",
-     "source": "CloudSEK",
-     "published": "2026-12-14T11:55:26+00:00",
-     "summary": "",
-     "tags": [
-      "Finance"
      ],
      "countries": [
       "India"
@@ -165,6 +150,22 @@
    "name": "Malaysia",
    "stories": [
     {
+     "title": "MCMC to audit social media platforms ahead of under-16 access ban",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbGxRaGZZWDBhc040VDNRcDh1eDJJUUFnQy1sMGJOTFFPM1NDQ1dKdGVtaWFaVU1yRkhuMllsQ0hnYmp3ZVQwcXBvV3VKUEJaWlZJM3RWN3ZSUzRja0lHYVdzTHVCYU1Jd2x5UUZ0cGF2X0NDajBQczFkdWlFN2FCRTJlN3JFbHlrUjNkcmRpRGhTdHM?oc=5",
+     "source": "The Sun Malaysia",
+     "published": "2026-12-16T07:13:17+00:00",
+     "summary": "",
+     "tags": [],
+     "countries": [
+      "Malaysia"
+     ],
+     "also": [
+      "shattered.io",
+      "Social Media Today"
+     ],
+     "closes": null
+    },
+    {
      "title": "Anwar says AI Governance Bill to complement cybersecurity, data laws",
      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcDhYV0Z5LUxnTm5LUENIUnhjUExYX1E3M1NqY2VLY196VGJ4OHlwc1VVZVQzUFBTdmxRcmxBYnM3N0NWeE9IdjVCUGxJSjJhUENEaHB5WS0teUhib2hXcUFKSE5Va2dtY3NfeHNUVjVBWTQ0R0syZ09DcWJzZmlWZFZpTW1jcy00YTJIUXdVVnFqUER6VUdvYW9aNDAtODVpVnk1SlVtR0ZiR211OUJJZXZxazlvZ9IBuwFBVV95cUxPQ1B5WklsSVZiV1FtbTFFN3BxVzh2a1BqOVU0Ukg1cWxoWDYzbHdmcC1oaUVrZU52UFFScW8zeUszT3VZMHVhbWZ6dUFKVWNJZl9raVNnZ3V5VmVnUlBYM3dUVVVSdjJrZ2lLaldWNjNlWGxHWkNIdDF1S2xSQkNiNnNRNmxUV05OVDNMNzd6bVFGZXFCeVpaeUJWRURSS0FPQVFiYmZkTGROclNwRTM2WmwzNTN0QkE1d2pN?oc=5",
      "source": "NST Online",
@@ -218,27 +219,25 @@
      ],
      "also": [],
      "closes": null
-    },
-    {
-     "title": "MCMC weighs RM500,000 penalties for gaming platforms failing child safety rules: Teo",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYUJwRjFFcUo2QTZ2RkZsZTZjenEyVEs5S0NVTThkOC1jcGFHeUZHWnBLeDAwWEdjM2hfaUI3Nlktd19IVDdyM1lQMURDUVRHQ2tfQzI1VXZZNzhKWmpXT0tyTXVpamEyREU5WUVsX2JVSG55RHdsU3h5eTItbzVBWS11ZWczX1BFWFNpeEhHTF9paE03MVltNGgxZnRPZjZpYUlBQmFjZlk5eWZ0R0lCUld0cF9jaVU?oc=5",
-     "source": "scoop.my",
-     "published": "2026-12-09T09:02:51+00:00",
-     "summary": "",
-     "tags": [
-      "Enforcement"
-     ],
-     "countries": [
-      "Malaysia"
-     ],
-     "also": [],
-     "closes": null
     }
    ]
   },
   {
    "name": "Singapore",
    "stories": [
+    {
+     "title": "Singapore's Digital Infrastructure Strategy",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPb0FIU0JDQ3hQbXJvcC1RamVYdk1jaE5jS2ZJU3dHZ0xkSDlCazA2ZmdENWZrQl9yVTJDVUIyT0JQbHN6WjM2cTJ6bjVjRjg0dHBYM1I0UDh6ZFZJbTlQUGdmLW15cjdPWC05SnA3UlFPcTdXa2FuREJHRFU0N0p3bHFzWkJITmtOUExGUG9RaTcwNzdGbU8yZ21uVFhxOE91ZGh1UW95WExYZXNsU210MmRMbE1HRndUNlpmNUJuMWstTDkwcTZGdU9wTjltZEtqQjNzU3Y1R0Q2Ul92RVc5NmZCNXYxdw?oc=5",
+     "source": "businessnewsthisweek.com",
+     "published": "2026-12-16T09:11:55+00:00",
+     "summary": "",
+     "tags": [],
+     "countries": [
+      "Singapore"
+     ],
+     "also": [],
+     "closes": null
+    },
     {
      "title": "Singapore CSA signs MoU with SIT to strengthen cybersecurity skills, research and critical infrastructure protection",
      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNmh6N2N2WXpkVWVJbjFhbVhYREdtTmhTNzlIakJMN2RLVXplYzU2ZFE0OGpUSHZKN0xIR3NwWTdjMUJKVkZMTXZnVW5uakhhRC1zRUVlYlp5dGVFbnRpZzFKbHZmMkdnaGZKcWp6NktzVEp2OWtIc2FIeXBqTktfeEdYRmIwZFlFUXRObkcyNWo1cE5IdmZEcUNQVjExTzg2X0NISXVsLUVuNGNYM09RdlZyT2ZIb0hhZVBBR1FoQTlCNXJYYmxuU3lDRTVFSU5za0VfRzQzcEN2UEtrenp3VkJB?oc=5",
@@ -286,7 +285,23 @@
   },
   {
    "name": "Indonesia",
-   "stories": []
+   "stories": [
+    {
+     "title": "Komdigi calls for strict AI regulation in Islamic finance",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ0VBdkp1ZEZQZzNwXzdjT0JZODNVWGV4Y090VkhKYmVSNjBJWkt2cExnZlBHc05NODNrYVVKMmZDNU5LRzZvdnlMYUhPWm14MXl4NXpJdm5ycEgtTEM5S2xSZHUzREJtTVFpS1J1cTg0VUp0VHJXMVRRNDBjdXNGUGVQaldZNXFXQWJpOXMwQXQwVTBxckROUGtsQUd4bW8?oc=5",
+     "source": "IDNFinancials",
+     "published": "2026-12-16T05:50:00+00:00",
+     "summary": "",
+     "tags": [
+      "AI"
+     ],
+     "countries": [
+      "Indonesia"
+     ],
+     "also": [],
+     "closes": null
+    }
+   ]
   },
   {
    "name": "Thailand",
@@ -361,7 +376,7 @@
    "stories": [
     {
      "title": "Big Tech failing to tackle AI-generated child sexual abuse material: Australian regulator",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdUMxYlNzeGFvRlNyMk9Ub1lMSjl1UFRZQ01VZlBWRXRUNFc3dW1MbFBzYnJ3Ty16UURacDRXSU9LSFVqbVVRN1otU1JTQ3VzS25wcjktUXJMVzQ0dnM2czVNR1poT1E3VXRYYVFKRUpTVW9YeUxWelU5OUJGV2pDVUtPZXA4X1gzcEtGdDlUYlI0Y29lWkNlVzlmYU1wSXRqczBDOTd4WFpWSk9TOVZ1OXU4TlhSWkZMbjZYM1NJYUZlZXl0LXg5SGVCWXhYVzQ?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQQjhFLThXUjJEMXJtNGNFRllIOUREV2IxSnVQM0ZUMmpZcThyUlRpM1Atc0RLNjFfSjBJNUxSbm5HTHU1di0yQkVTdEI0OHZzRk12aUxvWFRqMmV3X3k3MDhBeFc1V19YQ1JMazJCbVFuN1dSb0tMTXlnMFJlamxaMm1XM3ZrTGJBSFUxb3RUWlBCVEZ3SWNxUEY0alBacXl3OWFucUdIZk8wU0ZhbVBFaU9vcXNBQ1k2Y0NKRm5OdUl4Rm13cWFrSVFITlFDUTNLQ3BtLW9lU2ZTd3EydnAxTHVTVW5vT2tfSUpn?oc=5",
      "source": "The Straits Times",
      "published": "2026-12-15T13:18:00+00:00",
      "summary": "",
@@ -392,8 +407,6 @@
       "Australian Cyber Security Magazine",
       "Quartz",
       "Connected to India",
-      "shattered.io",
-      "Social Media Today",
       "Bloomberg",
       "news.sbs.co.kr",
       "BBC",
@@ -401,6 +414,7 @@
       "1News",
       "Nacionale",
       "BigGo Finance",
+      "Windows Report",
       "South China Morning Post",
       "Nine.com.au",
       "Reuters",
@@ -612,6 +626,21 @@
      "closes": null
     },
     {
+     "title": "India EXIM Bank floats backing for Sri Lanka CERT and Cybersecurity Policy",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQc1JTX1VTdXRvOVJwR1BDMGhkTnJ0VHpMNGdvUTlDX3FuSnhQNUdkYWlnNWRNSzBtNnhvaDlhVTllbG5NUU5wTk85SjlzaVgtVEQyS01uUnBWN2c4MExVMGp0OFh3RnZOUXhvMUlrQ2J6OXlJXzZpbUpFSzZGVzU5OVIwZ25IWFB4Y1ZJYXZ2eHpSSGw0dkJWQ1diQ2pqMFBldE1XdUFMdGlqdEs5cG1aU2lBTHBKenJOTmpCak5ldXV3aVZ6Z3d3QQ?oc=5",
+     "source": "Ceylon Daily News",
+     "published": "2026-12-14T19:45:21+00:00",
+     "summary": "",
+     "tags": [
+      "Finance"
+     ],
+     "countries": [
+      "India"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
      "title": "Prolonged global outages raise cyber terror concerns, India needs dedicated cyber laws: Expert",
      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQjE0Ykl6a3FvdWo5OWN6NjBIVjNsS0NZbUdXRnZkWnJJSWhaLVBjckZTM3FGT3I0VUF4Qm9EQUFGOHNaaFExWXJYS2dJcEFEZWxGSVFmNFpOQ0JhUk4xWWthVGhGRi15YWJxRkRUZVlJQ05kRTNvc1YwT19SU0RFUnZqcjg3SEdqOUxPM19UaTQ0T0ZEb18ySnZab0FMc21LTVNpVmRhZV83U1hfS0xjV0plU3RGNU1ZN1lDWmNia2RWOTdINGRySHREai1zN1I5a2trUTJqVUxnM0RMNEJwM0Rn0gHnAUFVX3lxTE9sdUQ4cUpESVVTMVQtdW9GUjNxZHNGR1lpU3FTTFdZVWJ1R0tQazk2ZVFfTGRrQWs3QWV6NDY2N0ZZcnF4N0FvdlE4LUxiNm5hVVR1WXZjbVV1OWlLRlgzMTJpSVpQRDlVd0RKbnlUMG13blVieUtPM3R5NG5CbVZvZERDY3BRdV85bHh5b25NSUtpaklZYmUtUnhpR3hjUkxBcEZhZkVrQVBiakpTZWpVbkcwYTR4ZzAxSjZ3RVdQeW1XWm5yMEVlbjVzRmpzY3llWjEzTUU2WjR4MmRpYnhsWjM1TkY3UQ?oc=5",
      "source": "Livemint",
@@ -705,10 +734,23 @@
    "name": "Regional & Global Bodies",
    "stories": [
     {
-     "title": "Australia probes criminal links to cyberattacks, Albanese urges AI safeguards",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeTljT3hXSWR4MGtod1lXNG1GSEFpd00xSExmNUxaczJWU3pueWlDbG5aaG85clBBTlRiblFCcHlTUGxtZXZ0bmFDUkRnNWMzQ3A5dHdWVVJ4ZXVxQlFIS3ZTQmFVNFRlNHJEd1VrT215dlZOVGFOZTJtZnk3VVd5V05Oajd1eFJPdDM2TW11T3lDNFVqTWpQVk51TTdKUDgwaU5tZGNNbDZNY0dRbHZSZmcwOE95UEtJZnpaV0VGbnItYW9L?oc=5",
-     "source": "Reuters",
-     "published": "2026-12-16T00:15:52+00:00",
+     "title": "Why AI demands a recovery-first cyber strategy",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONGR4dEkzUFpVdmdSYXB4cEVnMTZ2dTNDZ3Qyd2Nmb0xuVXdXd0FGY2hfLXJwZk41LTByREhuWHJMeDJFVWpkQ1JnUmlzczhYaTNjcUM0VEFXNlQtTk5wZGVCUWpZeGtGZTl2UnFUNEIyNDZ1Q3hJRGxtclJ4SWVteHQ5T1dnanFmZWVN?oc=5",
+     "source": "Frontier Enterprise",
+     "published": "2026-12-16T09:50:57+00:00",
+     "summary": "",
+     "tags": [
+      "AI"
+     ],
+     "countries": [],
+     "also": [],
+     "closes": null
+    },
+    {
+     "title": "Australia probes criminal links to cyberattacks as Albanese urges AI safeguards",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbE1RakhPYzZCaU5XMC1FVm9uNG1QX2FQOTF3ZnpFN3JrSVk5cVVjcWg2R3EtZHFTaE4wSm1fbS11d3RvS0lPc09KeTk1R3NuYmd0MXJ6RUV5NHd0ZzJTejBCOU1DNjhxS1JKRUd4Q2VIbU0zT01jU1RPZF9oc1NINGx4a1NwZw?oc=5",
+     "source": "Charlotte Observer",
+     "published": "2026-12-16T05:04:08+00:00",
      "summary": "",
      "tags": [
       "AI",
