@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T19:24:49+00:00",
+ "generated": "2026-12-17T03:12:23+00:00",
  "sections": [
   {
    "name": "Financial Sector",
@@ -61,22 +61,6 @@
       "Scams & fraud"
      ],
      "countries": [],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "RBI Issues Voluntary Framework for Responsible AI in Finance",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZWJmN1pjdXlYSGg1amRIejA3WGdWM01lT0MzWF9KTEdqY1dlX1hWemNIY01zdjdNYnJaSjV2SkFNeTBYLWozZWNmdlk0Y1oweko1RzRyRnhUVDNPM2FtSEtzd0s2RlRMd3czNnozbkpvZHVUNFZkZXhWTThjUDc1T1h0NmN5T09XZWk3UkluV0JYR0thN0NodGY0bjdGSkk2R1c0SWNTUjZnZXEyUmI5V0930gG3AUFVX3lxTFAzT09sZlNvNGN1cGFiZHk5eFU3WXlqaDNJS1hvaEJveUt4dUtOMEVhcHc5YUFvaW93SEd3elNpRG1PNjdhT2lreTBWcE4yLWVRY3N6bWlvNXdJbEFWWFY3ZkVpQ21hNGRacUhyTVFKMzFKdDdSZk5vX0p3REh3Sm1PRXFwdnZGMDE3TUZ4M0VIdzI5Q3lzWDZaS2xsSHpYbnkwTk8wUjJiaVNXVG03MndiRnVCWlNWWQ?oc=5",
-     "source": "Rediff MoneyWiz",
-     "published": "2026-12-10T16:55:35+00:00",
-     "summary": "",
-     "tags": [
-      "Finance",
-      "AI"
-     ],
-     "countries": [
-      "India"
-     ],
      "also": [],
      "closes": null
     },
@@ -262,6 +246,21 @@
    "name": "Thailand",
    "stories": [
     {
+     "title": "Thailand’s AI Strategy, Quantum Plans, and Cryptography Risks",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PWlgtNGNlZGE3ZmtpaXdOYmFGZUFwQVlIMC1OUnNUNWlBSlRteUpvLVNwODRrTWdEcGhHMmZMWFRFOHhaLXRDaVU3aFlzNi1nZkkySm5kRjY1U3pVanNwVEt0eTkyMUU?oc=5",
+     "source": "Chiang Rai Times",
+     "published": "2026-12-16T21:42:58+00:00",
+     "summary": "",
+     "tags": [
+      "AI"
+     ],
+     "countries": [
+      "Thailand"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
      "title": "Thailand’s DE Ministry moves to tighten e-commerce fee transparency under new platform bill",
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdlJwMEp5c3UydlpTVnM2Nzk0TmtiWVlqY3d3VnQxWjBxRHhKX0ZzN1BXRGhZbFE5dzNlemNsRDBGMXBST3FYYUZ5cDUzZUFLQW9BM1BQd3Q5dmdrLVFxWEdxWnI0dGs1N2xPTW1tY2xWMWRXRDV4WFRHTDdVcFk3SXRBXzEwLW5iS3kwc0g3NXNnYXlnTi1VRGNzTDljdF9odThJNC1uY1o2SHJWeXEwNWdNTmNyQ0RGTkE?oc=5",
      "source": "marketech apac",
@@ -363,6 +362,25 @@
      "closes": null
     },
     {
+     "title": "DW News. . One year ago, Australia was the first country to ban social media use for under-16s. But the prohibition has proven hard to enforce. Sydney-based digital wellness expert Jo Orlando spoke to DW about why the ban is so difficult to implement and what governments should take into account when considering social media bans for teens. #dwnews",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORDc3LVd5Qkc1YWNHaWV6OXlnVkd1R1pfS1J0XzdKQXFOVlZlZV92d2Fra3R1Mm5SUU1oV29yU2xLZExGaXlYOEcwX3RmdGM1WkhFX3hkYWt4MDdydXZvNnQtbEtFa2hDLVBGV2VJenpjeXhOaWNaQnd4U1ZtX01EYkNSWUxibnJsZTJSaEsxX05LRHJuV2x6MENRbS0wd192elJHLUZlVTc2SGs?oc=5",
+     "source": "Facebook",
+     "published": "2026-12-11T18:45:09+00:00",
+     "summary": "",
+     "tags": [
+      "Enforcement"
+     ],
+     "countries": [
+      "Australia"
+     ],
+     "also": [
+      "ABC News & Headlines – Australian Broadcasting Corporation",
+      "Anadolu Ajansı",
+      "news.sbs.co.kr"
+     ],
+     "closes": null
+    },
+    {
      "title": "eSafety issues TikTok infringement notice under social media minimum age law",
      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNN3lKejdxYUtxYXlMaWV2a2lDNnJCcXhia3ZpN0UtdkxacFAzOUJ4SVdYYk5SYnZSLUNqN0JfbW52MU5sckpTUGlRUDBMcTJadVpzTTk2SHB4cUNjZW5KNVBmRlBiZTJqbGcxV0JHNzN2NWN2dEljRGdLbGQ2SkpBXzBBSFBJSVM2YmJQSWREeXRZTVBKMmZHTmVjdnFyS1lPV1RNUjVJeGFsb21QWnpFODg3ekpiUWEyNnJibEJ6THl3UQ?oc=5",
      "source": "Australian Cyber Security Magazine",
@@ -375,26 +393,7 @@
      "also": [
       "KarloBag.eu",
       "Quartz",
-      "Connected to India",
-      "BBC",
-      "毎日新聞",
-      "Mumbrella",
-      "iTnews"
-     ],
-     "closes": null
-    },
-    {
-     "title": "Outgoing eSafety Commissioner reflects on social media ban, one year on",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTVY2UDlWWlEtT0NNNU1SZVZ6OFFPNld3MkZlSHFwV0huMHN5QnczSUdOLUprZTN2VjRCRTVOUUc2VXludWViSnRsbzRwQmplZ3B0b0Y4M0hpN2FCSXhqNEhEQUVPUnhMWm1nYk91VWF4WUQzNzZOLV80QVg1SUtldUYzLVpKZzZncS1fX0ZjbnMzU3JVNDd5ZDA0X1JuV0NyUS1HWkRYRXVYRDYwMjFnb0VyZ0o5Y3Vud3Noa0twWjF6dURPcHlVMkp5V0c3Zw?oc=5",
-     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-     "published": "2026-12-10T20:30:00+00:00",
-     "summary": "",
-     "tags": [],
-     "countries": [
-      "Australia"
-     ],
-     "also": [
-      "Anadolu Ajansı"
+      "Connected to India"
      ],
      "closes": null
     },
@@ -414,23 +413,8 @@
     {
      "title": "More Australian Kids on Instagram, Tiktok After Social Media Ban",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVVZvUHFQSDJSX2hqNEZ5NkpDNWU5OF80Yzd4TzR6R0daOHBnc194d1RRMnUzUGFQYmo5QUFYRG5JZlp0N2FpbEFUa1p5V3BacE8yUG8yUzBuRGtYVWxjcG5DY3V6MzhxczNDQlNnbjhVdXI5LXJQbWkxMjlLd0x6SzlVWWpuUHh6MHdkSFIxUjdLU2xjdHhRaU1ZUE9femcxYWlIN251dmJYYU1WOXdRWk0xLWU?oc=5",
-     "source": "Bloomberg",
+     "source": "Bloomberg.com",
      "published": "2026-12-10T06:28:00+00:00",
-     "summary": "",
-     "tags": [],
-     "countries": [
-      "Australia"
-     ],
-     "also": [
-      "news.sbs.co.kr"
-     ],
-     "closes": null
-    },
-    {
-     "title": "'Constant' cyber attacks now a part of life, home affairs minister says",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQV3o5TE1zam5PV2xHLWZ4OUt4OS1oQzBHNUZ0U3Y4YTNYTlAzMGlyN1NuMzcydVF0Wk5aaVZsUkhzZ25YeGl6NzgxaU1oQS1rV0E1engxWkFoc0hnYkJhSV8tMFdOYi12MUI4WnNKQnNkQi1TdWtZdVcyb1htNm9sNnhn?oc=5",
-     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-     "published": "2026-12-10T00:17:57+00:00",
      "summary": "",
      "tags": [],
      "countries": [
@@ -444,6 +428,37 @@
   {
    "name": "India",
    "stories": [
+    {
+     "title": "Companies need to overhaul privacy policies, data systems ahead of DPDP rollout, say experts",
+     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOSHJvZFNidlVXaV9nSnVUVnNKZEI1aFBxRXZTRlNOVXdGNmtHMS13Tkx5UkhWNkFuYi02cUxzTllvVEg4cVc0c2VteFdEem9kOUZWbWVMZUR6UWh2NzJTYjl5dDY4bGwxX2tjMFhfeGcyNE9WeURjWnM2VmJBeHREYUJpSEdOVERfUXJzZVh0NW5fc2RwZFZXZHdWVFZxVC1YaWhJUjMwa3lNcWthczk0cUg3M2d6Nm5RWHRrVTdYYjduZWpsZHd4Q3JpUC15MUg3bTRhQUQwZGFvYkhsQ3NkWU4xMms3cDgwT0dMTjdveDB3enpYSHlVRHY1UdIBgAJBVV95cUxNejAydUpkN3JxMEtrVDJVYWpCTk11c3JUc3ZBdXNaR3YxLV94dDR6Y2hpc1NhQURvcmZhTXg5MXVYaHBJZ2s0Tlh6WnFsZjZaNUFXeml4UTVGODNmVUY3TUs1bVRpZE90eHp3NVVpNGh6S3NES0hIUVkycm1XS19sVzY3MTVhQXNfRWEyUmR2djQ4WXkyUnZOU2JfY2hadUZadEFGUVdpbjdxb2VXS2NpUURwWmI5QldIMG5TQjk5dzFCR0xOVTN4X3U3MFpRclhfd3B4aEpCS0lsWWxIX1NSREZoNU50YXBQdnF2azRkdVI0YWRxaGNGM0NjY3NaazNT?oc=5",
+     "source": "ETLegalWorld",
+     "published": "2026-12-16T21:13:19+00:00",
+     "summary": "",
+     "tags": [
+      "Data protection"
+     ],
+     "countries": [
+      "India"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
+     "title": "Clarity on fraud prevention, sectoral consistency to enable effective compliance with DPDP Act: TransUnion I..",
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOVEpzNWI4cHhIalh6LXEyV1oyV3FDMm9ZOE1fTl9HNkJ2RDN3OHlNYnJ3MHFDY0NRM01BU1RRV1dYMTRueHhvTHhKY09kVHlRY2dZZU9vSFJCOThjanNmZUd0Um42NEV0Vlh1V1JnVVJoWHZ4dHRfc3BjWERLQ0xWbkNOZlFNY3NRbmNDcUJPS3NmZjlVVEtOM016QUdLUm4wdkpMTUNqR2hrVGlZNnFEZnNDSzk5emQ3c3U1b25ZQzBDWndEMXVMcG1LNDBDd0YtS3VpVWlkUWRDZm9JUi05UHhLQVM4TmtheThrWtIB8gFBVV95cUxNeUsybXR0OGgyd2dPWGQ3dkZUMVZ0aFdLOHN0bUNENmVRS0h0MERrX3NROWptN0hwOEZ2MXpSZGxXSnRuSXhGV2cwc2RUc2FUSFhDNXJaMTVzSkszT3BMUjd3LVJ0ZTNCcDhUcXdPNXRZV3lQa1k1ci1RVldWVktLLUdNYXE3RzVXS1FpRW85ck5BWEYxc0E2VlFYclJEWkgwdDZtajFGRXpkMFF0dGRCVEFFTVJrU3BmTHhSU1BkR0dYUXVHVGZVdXZpWVFHZzV3OWdtenQzUmV3N1I5OUhPaDNBcFNOLXZ5X3kyMXgzZGkydw?oc=5",
+     "source": "TechGig",
+     "published": "2026-12-16T13:28:20+00:00",
+     "summary": "",
+     "tags": [
+      "Data protection",
+      "Scams & fraud"
+     ],
+     "countries": [
+      "India"
+     ],
+     "also": [],
+     "closes": null
+    },
     {
      "title": "Acronis Urges Faster DPDP Act Implementation Amid Rising Cyber Threats",
      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQjJBcWZBTkhGMWRxdlpWczlkM0ZRdC1uZURhXzMxVXFUM0dLczRuZU9ZU0ZOV3NOUDltOEY5bGoxVllhX2xhSFZuUWNGLUlMMFJzOFpWUjVkLS0yZmF3SDRlSTdfMDNQLUU5Ml9PLXVtbVplQXBFMmtDYnp2UDZYU1N5VmpMLUJUeHdpUldLcTFWZERZTy1zRGJfaGw4VGcyWlZ2cjR2OU5OMFVWLTVXMEJzMXlSdC1CeVIyV09UONIBxAFBVV95cUxPZUFPbDJVQUgxOC13dzBwVXpsRDBfS3Z6RFFQb1hodkRQeWFpRGY4aDdaOURNVld0UnRoLWpsbjN2MFVmVHNLQ2F0RlY2RnRWeld6S29oVkg2cGRkTjdDc2VITWZCdlRNemtBMDdMMjczbnMwdGxNNU5hMlM4YXB5bzdfWThESUk0czhCOE1ucVRINDl1LWM2aDhoNVlVeUszeE83aUh1M0w0ZjlyaTBINE1JNlpVc2xHOUVCYkdqT0licWR0?oc=5",
@@ -459,21 +474,6 @@
      "also": [
       "Livemint"
      ],
-     "closes": null
-    },
-    {
-     "title": "Companies need to overhaul privacy policies, data systems ahead of DPDP rollout, say experts",
-     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOSHJvZFNidlVXaV9nSnVUVnNKZEI1aFBxRXZTRlNOVXdGNmtHMS13Tkx5UkhWNkFuYi02cUxzTllvVEg4cVc0c2VteFdEem9kOUZWbWVMZUR6UWh2NzJTYjl5dDY4bGwxX2tjMFhfeGcyNE9WeURjWnM2VmJBeHREYUJpSEdOVERfUXJzZVh0NW5fc2RwZFZXZHdWVFZxVC1YaWhJUjMwa3lNcWthczk0cUg3M2d6Nm5RWHRrVTdYYjduZWpsZHd4Q3JpUC15MUg3bTRhQUQwZGFvYkhsQ3NkWU4xMms3cDgwT0dMTjdveDB3enpYSHlVRHY1UdIBgAJBVV95cUxNejAydUpkN3JxMEtrVDJVYWpCTk11c3JUc3ZBdXNaR3YxLV94dDR6Y2hpc1NhQURvcmZhTXg5MXVYaHBJZ2s0Tlh6WnFsZjZaNUFXeml4UTVGODNmVUY3TUs1bVRpZE90eHp3NVVpNGh6S3NES0hIUVkycm1XS19sVzY3MTVhQXNfRWEyUmR2djQ4WXkyUnZOU2JfY2hadUZadEFGUVdpbjdxb2VXS2NpUURwWmI5QldIMG5TQjk5dzFCR0xOVTN4X3U3MFpRclhfd3B4aEpCS0lsWWxIX1NSREZoNU50YXBQdnF2azRkdVI0YWRxaGNGM0NjY3NaazNT?oc=5",
-     "source": "ETLegalWorld",
-     "published": "2026-12-16T08:24:30+00:00",
-     "summary": "",
-     "tags": [
-      "Data protection"
-     ],
-     "countries": [
-      "India"
-     ],
-     "also": [],
      "closes": null
     },
     {
@@ -522,14 +522,12 @@
      "closes": null
     },
     {
-     "title": "DPDP Act: Why Indian companies face an uphill task to meet even basic data protection requirements",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMm85a3BFVTRQbFJEanNYNkFhUTlNQ0hoNVhjQ29ib21IcS1ZcW83ZjFSX0hSY0hsYXlUd2VFcWdJT2E2YXF5Zzl5M2R3Q3pRc0I1dk1SN3lzQWxCQmh3alp1UWZ4dl9mMTFyVi12VXVQMDIzbW5sRk11azJuYUtmR0lZSUxnZ3dLSzRGeXU2M2FnNFpOZDRlaldrQ05KTFdKbFRWY2FuTGpQQ01zZ0RzaTBfd19icU9vakFkUndtdnZwNzQxZnZiT2hXdjk4Vnp3WEpPbNIB2gFBVV95cUxNa2xHZndtWVYxXzJ2NEZWaG5QUlZHcVNYYm5oLWh5ZmtjMEVURzdPSVRaVHhnTnhLZVEtVlZOX1RFT3JuU1JhR1R1ZHR6cmNZeGJFUmJFUHJqbDNwVWdLNnlrMHlrYzl5RWkyUTExN0dGVDFPcm54US1GVl82ZGRlRlFNZFB3U2RhaUFMM183TzFGVUpvc05rWEZjMUg5am03czF3a3NVZjNtcnNnWW5FUlNLTE1oamxPU1cwbnRuS1gybHN3ZmVyZVA5RlZwa0RCc3UzcllFbkUxQQ?oc=5",
-     "source": "CNBC TV18",
-     "published": "2026-12-15T09:40:04+00:00",
+     "title": "New MeitY Rules May Make Laptop, Desktop and Server Procurement Costlier from May 2027",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNLWxGLXg2UFlZcWhXVzVjVFo1SERVZUtXbl84OE94VlBTdTdJV0ZiakdubHZjdzdVVE9FR2NDcC1kakN0dGFsMW12cHlVVW4yLWRKUHBPZkNsUUE1aVNydTFkbUota0NaTGwtOThoR3ZMZ042ZHVzdkZONS1vMkJpWEFTelYyS2hvcWNwX09jXzh1NFZud2RuQ29wZnRQc3M2NjdfVFZUQlIxWXU4R0RuY3hWaUlWeGpPcnJILV9nUUnSAc4BQVVfeXFMTVpoVllFZ2dKWlI1d2E3bENHcEpFNGhBVm5DQnBNdWljOXVhQy13M1haQkZBa2ZuckpNX1VPS0F5bmVReTluVkVvbHRaNWd4emZzZ3hacDBnNXlvcmg5cDAwQ2kwc2lwOVFISUhCUURETXlrZF9hYkV6LUNadGJqUHJyTXBZXzRBZUFKZEtFMXNEY1NXSTIya2xPWnFDWnEtb211eXJmaW15dUlJX1h1ci03aUo2bzhUZmRvYkJ2TFQyWWk4ckpXVTZGS3lDX1E?oc=5",
+     "source": "digital terminal",
+     "published": "2026-12-15T06:50:53+00:00",
      "summary": "",
-     "tags": [
-      "Data protection"
-     ],
+     "tags": [],
      "countries": [
       "India"
      ],
@@ -553,12 +551,14 @@
      "closes": null
     },
     {
-     "title": "Prolonged global outages raise cyber terror concerns, India needs dedicated cyber laws: Expert",
-     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQjE0Ykl6a3FvdWo5OWN6NjBIVjNsS0NZbUdXRnZkWnJJSWhaLVBjckZTM3FGT3I0VUF4Qm9EQUFGOHNaaFExWXJYS2dJcEFEZWxGSVFmNFpOQ0JhUk4xWWthVGhGRi15YWJxRkRUZVlJQ05kRTNvc1YwT19SU0RFUnZqcjg3SEdqOUxPM19UaTQ0T0ZEb18ySnZab0FMc21LTVNpVmRhZV83U1hfS0xjV0plU3RGNU1ZN1lDWmNia2RWOTdINGRySHREai1zN1I5a2trUTJqVUxnM0RMNEJwM0Rn0gHnAUFVX3lxTE9sdUQ4cUpESVVTMVQtdW9GUjNxZHNGR1lpU3FTTFdZVWJ1R0tQazk2ZVFfTGRrQWs3QWV6NDY2N0ZZcnF4N0FvdlE4LUxiNm5hVVR1WXZjbVV1OWlLRlgzMTJpSVpQRDlVd0RKbnlUMG13blVieUtPM3R5NG5CbVZvZERDY3BRdV85bHh5b25NSUtpaklZYmUtUnhpR3hjUkxBcEZhZkVrQVBiakpTZWpVbkcwYTR4ZzAxSjZ3RVdQeW1XWm5yMEVlbjVzRmpzY3llWjEzTUU2WjR4MmRpYnhsWjM1TkY3UQ?oc=5",
-     "source": "Livemint",
-     "published": "2026-12-14T12:40:05+00:00",
+     "title": "India EXIM Bank floats backing for Sri Lanka CERT and Cybersecurity Policy",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQc1JTX1VTdXRvOVJwR1BDMGhkTnJ0VHpMNGdvUTlDX3FuSnhQNUdkYWlnNWRNSzBtNnhvaDlhVTllbG5NUU5wTk85SjlzaVgtVEQyS01uUnBWN2c4MExVMGp0OFh3RnZOUXhvMUlrQ2J6OXlJXzZpbUpFSzZGVzU5OVIwZ25IWFB4Y1ZJYXZ2eHpSSGw0dkJWQ1diQ2pqMFBldE1XdUFMdGlqdEs5cG1aU2lBTHBKenJOTmpCak5ldXV3aVZ6Z3d3QQ?oc=5",
+     "source": "Ceylon Daily News",
+     "published": "2026-12-14T19:45:21+00:00",
      "summary": "",
-     "tags": [],
+     "tags": [
+      "Finance"
+     ],
      "countries": [
       "India"
      ],
@@ -612,28 +612,13 @@
      "closes": null
     },
     {
-     "title": "Beyond enforcement: What it will take to make India's data protection laws work",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeEYwVnhaTmo0b1dDU054QmUyUzVxWHdrNjl3M3oxVXBnNmVwTDdxdDdRZ19fQWRRRnVyRFk3S3hSQlhhWlFLcGswYmdIS2FzZjVUOXdWYmllNFM0eE5tbU1BWHBFaUxBVURHTzB0dGZjdG91YmduX1d1bGRtdjQtQ1JLbWpURlgwQWR2VU1jZ0RWMU1MczZFTE9mU1Y4Vmo0SjQxVA?oc=5",
-     "source": "IAPP",
-     "published": "2026-12-10T17:10:46+00:00",
+     "title": "DNLU Jabalpur, IALA launch 3rd batch of live course on Data Privacy Law, DPDP implementation and AI: Register now!",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUUxTU2pMQmRfRXBRdkJzWktXOFFQekNTdmV4VklJVlJXWXRMSHRZRUl1TVFxeEpMUjhqZHk3YXdkLWtZWnhnY1V4cEo1U1hwZDk0b2dPU2Izc0xqZ1NsQ0UyemUxVms5QVRVWkxhQlpEWlFOanR2N3RiN29PaG9VZlRqRDZjRVp6NTg3aV90T1JKZXoxeEFta0JCX0l6R3lKem5nSlBiV0dzNWxJWnBmNFE4cDl6SF9pR19WWkV6S3VneUhXbVBLSS1iSVFOdVBVMER1VDJSNk1UTlJoc0RVZE1ZWdIB8AFBVV95cUxOUEtKWl8xdHhsb0tiUWExS0lvUG5HMmV4UmVTdmpuWm5VRjlZdXN6U2doSVRVQXQ3eTVmUUJnSXFCNFctRE5BYTNjSGdqN0s4dWhVd1IxeVNsTEVyWUJCX1VVUU9YVFVZZWJ0OGEyVnY4b05BRThuVWwwSklvZnhQRnliSFV2VkhXTlRIaWxIMnZ3ZnNIby1OXzhOYU1uaWxVdWM2ZnV6c2pXQWRuZ2tVa2pmN29waVY1eHZ2MDZfZno3NkV1RFVickJLMHBmdU1xVGphWXFfdU4zdVoxWXJKbDFlWmdQZkJMWlJoamowa2U?oc=5",
+     "source": "Bar and Bench",
+     "published": "2026-12-10T10:30:00+00:00",
      "summary": "",
      "tags": [
-      "Data protection",
-      "Enforcement"
-     ],
-     "countries": [
-      "India"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "The DPDP Act: Are Indian businesses prepared for the biggest shift in data privacy?",
-     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNTkN3Y25ob1ZPOWRqa2tKV2lqeVpna2tXMDI3M18wQ2NDdktoVlItNUVIdUZ1NHZvYVRybGNSWHBzWUROSU16NnpvVEh4eUo5WF80N3hUYlBYZmxjRlg1dzNVYWY0c1hhaldYRmprYWR3NnJGTGN0YXYtQzhmMWV4VHNhdDhnOXRpZjFRdzZiZ0hXOXI4UWh3ZTZod19vYmphT3BJVVczTlBoX01uMjNpaHJ0aGlsUFd2S0NHeUYxcXlMcWt0X3NPVmlGR3M5bmtBWDBxSDNyVGc5NDFtUFNIRlgzU21NbjU5TjIwWHQ0NzNhNEZu0gH6AUFVX3lxTFBnMkNfQms0LTVITXBUaWhPS2dmcndjSGMxU2VYZkRxVDR4bC1FMDh1YklxTlhhWTRibDZSTWVRQ0tBRjJURlZsbGVIR3JwNU1LZk5vRXY3dldkQnVZbXNlSXEwaVNxRTNrYnM2dXZDWm5FQXMtSkhIbVhPd2xXNmcwaEI1d0h2SzJ6WHBuX1paUXBfOExwOC1xM1dBWHlQZkM4alBDWWU1YU44MzRWbU1ibFA1QkxkSHJzMmdlMkZNTENhXzBxb3J2RE94MkN2X2I1eDVoQVN6TG5VZGVRUFFIWDJoZlpxaEhGd2lISG1WSnBJd3R2djV0eEE?oc=5",
-     "source": "The Week",
-     "published": "2026-12-10T11:51:48+00:00",
-     "summary": "",
-     "tags": [
+      "AI",
       "Data protection"
      ],
      "countries": [
@@ -648,23 +633,26 @@
    "name": "Regional & Global Bodies",
    "stories": [
     {
-     "title": "PH gains bigger role in regional data privacy policy under APEC",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb1RXQ1JYVjJKZVJXaExPLURiSDBQem04bHRFMUFTSWxUSUgyWHdCYW5lYlJRLUFIUE5nekk3bmZ5NjJnTHp0WVUwN0tvUk5HRjFqSVkwMENDOGZJSzlIbnEtVEd0TzFjRm9BeFByRUNoQjdjRFdlU09ob1FVbmlUWHB4MXBmZ295YmktWDR3Q2tjaWVBbk4wMDFB?oc=5",
-     "source": "Philippine News Agency",
-     "published": "2026-12-16T14:16:00+00:00",
+     "title": "Indonesia urges concrete ASEAN cooperation to combat online scams",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRXFzeHVsemxwa3VGOUZ1ZHctMU5pdXJYYU5mSFZhZTJtdURaVE5jeEp2alhlNmtkanRaZUZOeDhFblFLeXk2MnpoOVFKSGpDWXdZa2gxUF9UN1R5aFlfT1BweUE3a1RPSkY1ZDhTUGdDRVBnNUE4LTZnb0RNY1BGV0t0VXF4c0lxNjg4WlI5bHJjcXFCNVlzSFJWb0o4YzBOOW8tTEZ30gGrAUFVX3lxTE5Kd2JXcXhXck9ycjRuNWhHWkpiUlVLdFQ5N1hGbERBYnJ1WnpDYURDb21DLVJyd0ppM2twalpVWS11RUs0SmRqTDVqanhwUlo2SDI1NDdFWS1tdnZLSWRuU0tqN2NQS2EyVEhuaDlVdExSX2xhcXo4aEJTdnluZEhocVMtcjh1bDFmeENvOTRUWEZCRWVaRWdXTHZrSEZmTEc1a1BiM3VHS3NjOA?oc=5",
+     "source": "ANTARA News",
+     "published": "2026-12-16T22:10:31+00:00",
      "summary": "",
      "tags": [
-      "Data protection"
+      "Scams & fraud"
      ],
-     "countries": [],
+     "countries": [
+      "Indonesia",
+      "ASEAN"
+     ],
      "also": [],
      "closes": null
     },
     {
-     "title": "PHL pushing for Asia-Pacific cooperation on data privacy",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQlpZZWVVS21ZNUNXdWJPUkJ3TDM4Z2Z2Y29MbWpYOGNCTDdiZHE3dHptN3hzS2ZMa0xjME9xb0JQbnZDa2ZXSXBIMXRKX3VibzUxLTVxQTFrNTU3blZodTNtU1UzdXc1WGxZenc4dTZWZ0JzZUFnUHZlOW5MRHVqbVZHZkxrQy1CRnl5eGtod2xsakp4amJzNUdDVEE0c3FTUVFDTFl2V3BTMmpx?oc=5",
-     "source": "BusinessWorld",
-     "published": "2026-12-16T13:01:20+00:00",
+     "title": "PH gains bigger role in regional data privacy policy under APEC",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb1RXQ1JYVjJKZVJXaExPLURiSDBQem04bHRFMUFTSWxUSUgyWHdCYW5lYlJRLUFIUE5nekk3bmZ5NjJnTHp0WVUwN0tvUk5HRjFqSVkwMENDOGZJSzlIbnEtVEd0TzFjRm9BeFByRUNoQjdjRFdlU09ob1FVbmlUWHB4MXBmZ295YmktWDR3Q2tjaWVBbk4wMDFB?oc=5",
+     "source": "Philippine News Agency",
+     "published": "2026-12-16T14:16:00+00:00",
      "summary": "",
      "tags": [
       "Data protection"
@@ -684,6 +672,24 @@
      ],
      "countries": [],
      "also": [],
+     "closes": null
+    },
+    {
+     "title": "Australia probes criminal links to cyberattacks as Albanese urges AI safeguards",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1bnIzTjNiVGJzUmp5bmxqNEpNUlJTMW5lZ3R6MmxHdWhDbWg5TEhETmN6QzR0WHhmOFNfRVlLOGU4WURBX3RFelVyMHU5d0dSc2NXYWZNelp3VWowSXJIQ3JDdUVPSkkzWDItZkcxcWtGamczQ3FHVldwT0NXVTA?oc=5",
+     "source": "Rock Hill Herald",
+     "published": "2026-12-16T00:15:00+00:00",
+     "summary": "",
+     "tags": [
+      "AI",
+      "Enforcement"
+     ],
+     "countries": [
+      "Australia"
+     ],
+     "also": [
+      "Kansas City Star"
+     ],
      "closes": null
     },
     {
