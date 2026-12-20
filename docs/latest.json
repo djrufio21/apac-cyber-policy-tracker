@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T01:51:08+00:00",
+ "generated": "2026-12-20T15:12:30+00:00",
  "sections": [
   {
    "name": "Financial Sector",
@@ -54,7 +54,7 @@
      "title": "RBI Fines 14 Banks ₹6.62 Cr Over Digital Fraud, KYC Lapses",
      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xaklsRmdsMTQ5Ymt0NzR3SkFidnZkOFRTb1lsd3NadjBSdDRlWFhlcFJmRDlUUDY3bF9rRXdCc09MNjhfRDFWS202c213bTg3Zk0xMmpFMUtLTVlvUHJzbE9jbUxKWFVPV2oxQ2Fkcw?oc=5",
      "source": "Elets BFSI",
-     "published": "2026-12-16T17:03:32+00:00",
+     "published": "2026-12-17T17:03:32+00:00",
      "summary": "",
      "tags": [
       "Finance",
@@ -64,6 +64,20 @@
      "countries": [
       "India"
      ],
+     "also": [],
+     "closes": null
+    },
+    {
+     "title": "Fake loan scam losses rise as regulator issues holiday warning",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMXlKLTJleVRVMjRRSjJQN3lkajVZV016dG9CSmZaV1Zmek9jS3F2U2xxcGs4WTVOb2t2cHA2aVVHQVI0UVU1ZEFuY01Na3BYZVAwUnVJMXU0SktFRnR1T1pYZkpaZW5OV2JaU2lkWTZrUk0wREZFT0hkSVUxZG5LSVQ3WTgxb2V5eEFpSDRaNzdKckNxdFE0eVJ1S1ZBTGVuM09jNGhJVlBGVUVl?oc=5",
+     "source": "mpamag.com",
+     "published": "2026-12-14T23:16:40+00:00",
+     "summary": "",
+     "tags": [
+      "Finance",
+      "Scams & fraud"
+     ],
+     "countries": [],
      "also": [],
      "closes": null
     },
@@ -98,28 +112,27 @@
      ],
      "also": [],
      "closes": null
-    },
-    {
-     "title": "RBI Issues Guidance on Responsible Adoption of Artificial Intelligence in Financial Sector",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVE1tN3lxcFJmb2d3ZVdsb0t1X044RDZZQkR5eWEycVlSQk4tdGw4YjNVakxFa0RpOHNudV9oQjdSNUxoZmNrdENRSmN2RzF4RmtVQkFwUHZMMVMzcVpkdEZ5cUNrUktQTWxsWHcwUnJoeE9QUGQ4QkJZaF81ZnJnc3FaV3RsRUpDLVlqR1NNWVcxUWNrNXJvaE40SU8tMUNEVVZyUjVBSVBlbTBnNGdGX3dwVHNLYW1KalVPNjVCSjJaWU5QQzBzZ0t3?oc=5",
-     "source": "Thekanal",
-     "published": "2026-12-14T09:40:26+00:00",
-     "summary": "",
-     "tags": [
-      "Finance",
-      "AI"
-     ],
-     "countries": [
-      "India"
-     ],
-     "also": [],
-     "closes": null
     }
    ]
   },
   {
    "name": "Malaysia",
    "stories": [
+    {
+     "title": "No bank deposits stolen in cyberattacks in Malaysia, says communications minister",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeXU0U1NCNnFSY25RWFVKQ0R6RzFqOVhVaFVMcXNLNWJUaTBPVEN1RHpNREFUXzl2WVBYdWltRUZLLVdDdW4zUTBWZjlrdkdrS3dIekdleEpwamxYazd0aEYxS3dKVnhYeEU5bEpvenNiT3h0T2d0R3o5YXZxZVluUHBFQVJNdVVoek9pM29qMnVRMXpJRGZnTjBCYXM3Nms3TWk3czQtX1NhQ3Vja3lFWUZB?oc=5",
+     "source": "联合早报",
+     "published": "2026-12-20T08:15:19+00:00",
+     "summary": "",
+     "tags": [
+      "Finance"
+     ],
+     "countries": [
+      "Malaysia"
+     ],
+     "also": [],
+     "closes": null
+    },
     {
      "title": "Malaysia tightens online safety rules as MCMC prepares social media age-verification audits",
      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRVdCNmx6MEhFcVBFdEtJY1pqd3VmZXBGRk9DaTFZd0l0RGFJWVk4UTM5VzNtZUd3SDUzM0o4N2Q4bVNlNDJmdUd2dlctazBxYWd4WF9BX3dfTjRyZjRCSlhUMmlqSW5NTTVLR3RhQVhocHV6MEJQZUw3bjBoSFdpbm9hVW9ZeG1JUk8zOWhwQXpNNGZ4QVozY180MHZzN2ZCWnhTMmhtQmh0TThYZG4xdmRMS3BBdDBIU1pJ?oc=5",
@@ -178,7 +191,10 @@
      "countries": [
       "Singapore"
      ],
-     "also": [],
+     "also": [
+      "INDiplomacy",
+      "CRN Asia"
+     ],
      "closes": null
     },
     {
@@ -195,19 +211,6 @@
       "联合早报",
       "The Star"
      ],
-     "closes": null
-    },
-    {
-     "title": "Singapore's Digital Infrastructure Strategy",
-     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPb0FIU0JDQ3hQbXJvcC1RamVYdk1jaE5jS2ZJU3dHZ0xkSDlCazA2ZmdENWZrQl9yVTJDVUIyT0JQbHN6WjM2cTJ6bjVjRjg0dHBYM1I0UDh6ZFZJbTlQUGdmLW15cjdPWC05SnA3UlFPcTdXa2FuREJHRFU0N0p3bHFzWkJITmtOUExGUG9RaTcwNzdGbU8yZ21uVFhxOE91ZGh1UW95WExYZXNsU210MmRMbE1HRndUNlpmNUJuMWstTDkwcTZGdU9wTjltZEtqQjNzU3Y1R0Q2Ul92RVc5NmZCNXYxdw?oc=5",
-     "source": "Business News This Week",
-     "published": "2026-12-16T09:16:49+00:00",
-     "summary": "",
-     "tags": [],
-     "countries": [
-      "Singapore"
-     ],
-     "also": [],
      "closes": null
     },
     {
@@ -264,41 +267,10 @@
    "name": "Thailand",
    "stories": [
     {
-     "title": "Thailand Holds Public Hearings On Draft Of Artificial Intelligence Act",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPR3JzRWNOV0lSamtKYmF4S0pGTUFJVUZaVDFiU1c4YnRUc1M0N0VNMTFrb3BHVm5OaXd2bHI3bmtCNVB4OG5LNmc4U2U1STRvSGFtUFdXcTVKT19NTkRpTDZpZEx1bS1MRVlBNWhFSDNoRmhEMXBNSmdOd0xmS0NDYk5WZGwteWUxdkhGeDdmdjl2UE1CYXE2R1NHLTBhckVkQm9MYUxDckFaZm84bkJHaTFFUnlaOGo5cjVhTV9Rc0xSMVpvbXlfbm1rcVd1R1RMaGpTaG1XcENEX1FzTHVMdDNJYw?oc=5",
-     "source": "Legal 500",
-     "published": "2026-12-17T22:17:20+00:00",
-     "summary": "",
-     "tags": [
-      "Consultation",
-      "AI"
-     ],
-     "countries": [
-      "Thailand"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
      "title": "Thailand Military Unveils 11 Social Media Rules and AI Security Ban - thailandai.news",
      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1Md1pkUU9nM0NLQUE1dEZ2YTFySHNya0p6VnVvM3ljX2J6M1ZCVTNneXVqa2lTWVI0NVFR?oc=5",
      "source": "Howl.Link",
      "published": "2026-12-17T12:50:47+00:00",
-     "summary": "",
-     "tags": [
-      "AI"
-     ],
-     "countries": [
-      "Thailand"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "Thailand’s AI Strategy, Quantum Plans, and Cryptography Risks",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PWlgtNGNlZGE3ZmtpaXdOYmFGZUFwQVlIMC1OUnNUNWlBSlRteUpvLVNwODRrTWdEcGhHMmZMWFRFOHhaLXRDaVU3aFlzNi1nZkkySm5kRjY1U3pVanNwVEt0eTkyMUU?oc=5",
-     "source": "Chiang Rai Times",
-     "published": "2026-12-16T21:42:58+00:00",
      "summary": "",
      "tags": [
       "AI"
@@ -344,6 +316,19 @@
   {
    "name": "Philippines",
    "stories": [
+    {
+     "title": "Philippines strengthens cyber defense cooperation with European partners",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRnoybFZOb0ZvUWlKcWtjR2k1SWpxZnhJRjJGOENwOWJTSTRXWHA3YmJoR054MWZBU2ZZdWxfUVotbDZfaWZnbm9ld3hyc0ZaYXZTcElCLWVBZC1xcl90Q200VzFmdWhGZk9qTjBnTXI2cGJkWGdYa196RE4xb1dCTms1Nl9lMTByc0pidHFqV3F3V1FMaWVyXzRvNkNMZEFySVpV?oc=5",
+     "source": "thechronicle.com.ph",
+     "published": "2026-12-20T07:19:42+00:00",
+     "summary": "",
+     "tags": [],
+     "countries": [
+      "Philippines"
+     ],
+     "also": [],
+     "closes": null
+    },
     {
      "title": "Philippine privacy regulator eyes wider review to ease compliance burdens",
      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQnpQR3NCZUtlYTBubW0zOTVzejdiVTFic0t4eDhTU2RCU2lMYWE1UGJlNzFXU3VLLWYwcktfYVBNejZsRUU0QXptZ0l2Z3hORjRCUEpvUDBreFh2R2dUWk1iZnRtRHhGY0VTM2VYYTcxNENpMlIwVlk1S29VOXlVazduZUtvUzlsZS04eThXenNUMThnVE9CZ0ZOTEVpX0JDM01jdGF2LUdFek1JbHVBdkpaX2t4Rk1CaVphZTJBX2JsM3dub1pBeTcxVWJVMXA4VWk1TtIBWkFVX3lxTFBHTlJGX0NGUFlHSGp1aTRrN0Y4dTQ4bkNxOXhPLUpmOVJKSTJNVDB5MVc4UV9ZWGxEX0JsUktHeVhZMU5PVWpuV2FXbUJkd2xqVGFvT29la1dqZw?oc=5",
@@ -411,6 +396,41 @@
   {
    "name": "Australia",
    "stories": [
+    {
+     "title": "Australia's Home Affairs probes cyber incident amid nationwide cyberattack surge",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWEdaMGNnLXMwV3BNUVdJMUNMb0MyODBxUUNsc2lDeE9TMi10UTJxalJrSGRMMklhekMyNFBCOXR0M2FNX2tNNm52d1RhRlJCWHJrck5iZmtueUdUa0VGTEdEYmlabEtKdzhhZk9QTjU4Y29NbnVFblJ3cnhQSVlHZTEzQlBSaDFPd0dKN3htdUZHSXZDWmNnUTVtQy1qNDhPdnRrVzhEWWN3Y3ozQlJ3S0hIOW1vZmMtTWhPYlF3aw?oc=5",
+     "source": "The Business Standard",
+     "published": "2026-12-20T11:50:00+00:00",
+     "summary": "",
+     "tags": [
+      "Enforcement"
+     ],
+     "countries": [
+      "Australia"
+     ],
+     "also": [
+      "Türkiye Today",
+      "News of Bahrain"
+     ],
+     "closes": null
+    },
+    {
+     "title": "Australia Investigates Home Affairs Cyberattack Amid National Breaches",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaTHFfcnFIVnhKQ0dLa3BpVDg3UE1BM3dMMllaZGdLdjZqelZ3QWJjU0ZWMTJjQzBKd0p5d1pCV251bnJibVpsamppMTN6NUZtWGZlb3ZXZUZJZUgxcjF4SW9BYTVZajNM?oc=5",
+     "source": "cwibc.co.id",
+     "published": "2026-12-20T11:10:03+00:00",
+     "summary": "",
+     "tags": [
+      "Enforcement"
+     ],
+     "countries": [
+      "Australia"
+     ],
+     "also": [
+      "en.bd-pratidin.com"
+     ],
+     "closes": null
+    },
     {
      "title": "Big Tech failing to tackle AI-generated child sexual abuse material: Australian regulator",
      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdUMxYlNzeGFvRlNyMk9Ub1lMSjl1UFRZQ01VZlBWRXRUNFc3dW1MbFBzYnJ3Ty16UURacDRXSU9LSFVqbVVRN1otU1JTQ3VzS25wcjktUXJMVzQ0dnM2czVNR1poT1E3VXRYYVFKRUpTVW9YeUxWelU5OUJGV2pDVUtPZXA4X1gzcEtGdDlUYlI0Y29lWkNlVzlmYU1wSXRqczBDOTd4WFpWSk9TOVZ1OXU4TlhSWkZMbjZYM1NJYUZlZXl0LXg5SGVCWXhYVzQ?oc=5",
@@ -481,21 +501,6 @@
      "published": "2026-12-17T05:01:32+00:00",
      "summary": "",
      "tags": [],
-     "countries": [
-      "India"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "Companies need to overhaul privacy policies, data systems ahead of DPDP rollout, say experts",
-     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOSHJvZFNidlVXaV9nSnVUVnNKZEI1aFBxRXZTRlNOVXdGNmtHMS13Tkx5UkhWNkFuYi02cUxzTllvVEg4cVc0c2VteFdEem9kOUZWbWVMZUR6UWh2NzJTYjl5dDY4bGwxX2tjMFhfeGcyNE9WeURjWnM2VmJBeHREYUJpSEdOVERfUXJzZVh0NW5fc2RwZFZXZHdWVFZxVC1YaWhJUjMwa3lNcWthczk0cUg3M2d6Nm5RWHRrVTdYYjduZWpsZHd4Q3JpUC15MUg3bTRhQUQwZGFvYkhsQ3NkWU4xMms3cDgwT0dMTjdveDB3enpYSHlVRHY1UdIBgAJBVV95cUxNejAydUpkN3JxMEtrVDJVYWpCTk11c3JUc3ZBdXNaR3YxLV94dDR6Y2hpc1NhQURvcmZhTXg5MXVYaHBJZ2s0Tlh6WnFsZjZaNUFXeml4UTVGODNmVUY3TUs1bVRpZE90eHp3NVVpNGh6S3NES0hIUVkycm1XS19sVzY3MTVhQXNfRWEyUmR2djQ4WXkyUnZOU2JfY2hadUZadEFGUVdpbjdxb2VXS2NpUURwWmI5QldIMG5TQjk5dzFCR0xOVTN4X3U3MFpRclhfd3B4aEpCS0lsWWxIX1NSREZoNU50YXBQdnF2azRkdVI0YWRxaGNGM0NjY3NaazNT?oc=5",
-     "source": "ETLegalWorld",
-     "published": "2026-12-16T15:22:35+00:00",
-     "summary": "",
-     "tags": [
-      "Data protection"
-     ],
      "countries": [
       "India"
      ],
@@ -586,6 +591,32 @@
    "name": "Regional & Global Bodies",
    "stories": [
     {
+     "title": "Malaysia needs a national strategy to counter cyber threats",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaFJMXzF3OWhYZDItazVVSHdfRzBuR1NDZGRDMjAtQzNocXRLWjJURmhLT21QRFRzRkZvRnlqcGdWYmZhS0ZRQS1iWjlUVVRRbENLVEM3cGxSZ2NUdlFSNTNvbEtmbXp3eXBBNlFyUldpdW4yUTExa19RdGJONjFtQVA0RzYwYWNOZHpUc2pFUmdqMUMxUURMSkZnX2FWVVhjVUFGSmdJNmlJRzJQVklHRkExalFjMmw3VnVEb0p3?oc=5",
+     "source": "Free Malaysia Today",
+     "published": "2026-12-20T05:00:00+00:00",
+     "summary": "",
+     "tags": [],
+     "countries": [
+      "Malaysia"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
+     "title": "Cyber resilience and cyber diplomacy: Malaysia's national strategy in an age of cyber war",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOems5dXlNeDJpdjd5NGdEWHYyd3V2WjJGNnp5QlZTV2c5elpmTHRuYkJoTU5kOFczWDdiczV4Q2tNTWRzSVNWWlRSNldDcGQtTjJSMVdzaDRpYTh3c2xDX29GZ2lIV2hhTk9uTG1DY1ZOdWJTVTExWEV1ZHFua1QwaFdTeGFOYTBjQTE1bmVqQTFTQUtZb0NuNGFYakJIdWVUTjlYdG8wODV0QXhNNVJXbjNuTGhUMzBWMkhHNDB5VdIBxAFBVV95cUxQVUNweDk3c0JPRHF6ZU9sTU40cEh3OTFMcTVBVk85R25oU1ozNm9DN0RVVWltYU40cHVCdjJOOWZsUXlnV01PYmZ0V3ZNS215QTRpcUw2Q2pnX05CdDNKZmJhOWsyWHIzS0ZNQkJxNE5XZUlteWg4LTBkT0tLNjQ3dEhOamtwSEFkTHludVZIcEdwN0dWYktCV0xwdGt5UmVfZ2pZaHRFaXRhYnRFMlhRekNXMlQ0b051MlV3VEUtSzhadXpO?oc=5",
+     "source": "NST Online",
+     "published": "2026-12-20T02:31:23+00:00",
+     "summary": "",
+     "tags": [],
+     "countries": [
+      "Malaysia"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
      "title": "Thailand and Myanmar strengthen cooperation against scams and river pollution",
      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVmVJWTdqN3BLWkE3b2JvNkt5NGVJU0tjUHRuSzBUY0Q5dnRWcGpydDVfVjJxeXEyeDByNERfTjNHT1NtTm5VRExRQXRtbW84dllfbGw4eUxaUmhnVEVwbmlQMktYMnBBblgtQ3B2YXdFbG02TXlFZGNvLXJaLUhwMjVhZko1NjZOZ0d0NnJnNzFCTzAzRXp5b1c0d1F0SHJFNEtDMzQ1bFNPaDUwMHJvZ0o1bGc3T0VpYUFoR0ZWam1XMDFhSHM5OFlPTzdCTEQ5dnlZZUJKbw?oc=5",
      "source": "The Star",
@@ -596,6 +627,22 @@
      ],
      "countries": [
       "Thailand"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
+     "title": "Indonesia urges concrete ASEAN cooperation to combat online scams",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRXFzeHVsemxwa3VGOUZ1ZHctMU5pdXJYYU5mSFZhZTJtdURaVE5jeEp2alhlNmtkanRaZUZOeDhFblFLeXk2MnpoOVFKSGpDWXdZa2gxUF9UN1R5aFlfT1BweUE3a1RPSkY1ZDhTUGdDRVBnNUE4LTZnb0RNY1BGV0t0VXF4c0lxNjg4WlI5bHJjcXFCNVlzSFJWb0o4YzBOOW8tTEZ30gGrAUFVX3lxTE5Kd2JXcXhXck9ycjRuNWhHWkpiUlVLdFQ5N1hGbERBYnJ1WnpDYURDb21DLVJyd0ppM2twalpVWS11RUs0SmRqTDVqanhwUlo2SDI1NDdFWS1tdnZLSWRuU0tqN2NQS2EyVEhuaDlVdExSX2xhcXo4aEJTdnluZEhocVMtcjh1bDFmeENvOTRUWEZCRWVaRWdXTHZrSEZmTEc1a1BiM3VHS3NjOA?oc=5",
+     "source": "ANTARA News",
+     "published": "2026-12-16T22:10:31+00:00",
+     "summary": "",
+     "tags": [
+      "Scams & fraud"
+     ],
+     "countries": [
+      "Indonesia",
+      "ASEAN"
      ],
      "also": [],
      "closes": null
@@ -623,22 +670,6 @@
       "AI"
      ],
      "countries": [],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "Australia probes criminal links to cyberattacks as Albanese urges AI safeguards",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1bnIzTjNiVGJzUmp5bmxqNEpNUlJTMW5lZ3R6MmxHdWhDbWg5TEhETmN6QzR0WHhmOFNfRVlLOGU4WURBX3RFelVyMHU5d0dSc2NXYWZNelp3VWowSXJIQ3JDdUVPSkkzWDItZkcxcWtGamczQ3FHVldwT0NXVTA?oc=5",
-     "source": "Rock Hill Herald",
-     "published": "2026-12-16T00:15:00+00:00",
-     "summary": "",
-     "tags": [
-      "AI",
-      "Enforcement"
-     ],
-     "countries": [
-      "Australia"
-     ],
      "also": [],
      "closes": null
     },
