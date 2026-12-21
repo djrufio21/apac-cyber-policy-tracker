@@ -1,14 +1,30 @@
 {
- "generated": "2026-12-21T04:54:12+00:00",
+ "generated": "2026-12-21T18:52:03+00:00",
  "sections": [
   {
    "name": "Financial Sector",
    "stories": [
     {
-     "title": "HKMA Orders Banks to Review Cybersecurity Defenses, Says Report",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZXN2YVFXUTlRSTZ0Tm9LUTVHdlBEcXdQVGhMNVhlaF9mR29kTDlJdDhwM1J4d0diR1pWaDI5LVpXb2tCbE9Cb1ducVk4WG02V2N4UkRYTlp0SDVMblllVFpXV0tBWWZ2RUdfS0ctTU9SNHBkMnd0Q1MweWt1T1F3UWpmY0VSODdDUGVLZ3NlV3U0M1MyeFFJMncwSVZXcUpsMmdqbEliejRkRTdHVXJyMU5zTQ?oc=5",
-     "source": "Bloomberg.com",
-     "published": "2026-12-21T03:33:00+00:00",
+     "title": "Cyber Fraud Complaints: RBI Governor Wants Banks To Act Faster, Coordinate With Police",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTndoUUMwN2VQTUV2djJubzVWbEtvRzYtU0ltM29fUnhBZDNOMjh2MUxaUEJ2bjRKeVdJVi1pR3BGbWFuTXFQOEY4bmYzS2xpWTR6SUI4NmFUZWNZVGhvV1BmYXZ0b2NQM0Jmd1NrSjNXWThla3dzcjV1SzdDZG8wV3pNbFUyYjJrMVVkN1ZYdXduYi1PeTh3d09KbmFtM05wWnFUVmhuSGRoRDhMVFQ3OWFJejFwSDdWS19ZODd30gHLAUFVX3lxTE5KWGFqN2xWZVZucG5BOXo4ZmZtTEVFc2hHMmx1Nm02STlnOTBwbnRlUW5BNFpuNFl1MDFablhUV2l0TGJTSWtULXhjWVF0YnMzSy1RZlFWd2dsY1c5SHNoSlRfSjZuNFQwMkdEU2dzOG0wOFVBNnNnYlJUdU9aVlBVX2tZckJkMzA4VWNrTTRYZHRYR1NTMlN6SEZrNTZFLXg1U0I0ZWlfTUZydENxM1BEOHZIeUVxRU1MVk5QNW5JRHZYc1RkSElzNE1F?oc=5",
+     "source": "Outlook Money",
+     "published": "2026-12-21T12:03:33+00:00",
+     "summary": "",
+     "tags": [
+      "Finance",
+      "Scams & fraud"
+     ],
+     "countries": [
+      "India"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
+     "title": "HKMA orders banks to review cybersecurity defences — report",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9HazBlUWJnWjY0d3BvSGlxbDRqN3E2U2tWeGZsamtJQlN3RUZIT08wajNnS1U2UjB5NUpVZjZyNEFlcnlhbmcyZ3hGeUlQODhI?oc=5",
+     "source": "The Edge Malaysia",
+     "published": "2026-12-21T07:22:13+00:00",
      "summary": "",
      "tags": [
       "Finance"
@@ -16,7 +32,27 @@
      "countries": [
       "Hong Kong"
      ],
-     "also": [],
+     "also": [
+      "Investing.com"
+     ],
+     "closes": null
+    },
+    {
+     "title": "Bank of Maharashtra cyber fraud: refund rights, RBI customer liability rules from 1 January 2027",
+     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZlF1UVk4cEp1U0V0QllWa3p2UzVrZXUzNmE5M2Nhd3JCM0dxbUFoLVJaM2JBN2ExWXdSczVmc2Y1eS1uWXRWaHNlOEtfUVBEaWh2aktsSXNiX3N5dnF3WW9pZ1dSaTBFTkVjYko3Tzk3ZEJVcS1JZFlYTnlzblFEaVNoYkhZUHF4UlBUYVZpaEJRRnVHVldZUkNxUlozNUJLLUc4T281eEFrdUhXbmpLeHd1VHlDZHNPeFBqS2Q3QV9JUE82c1NDYWkwRU9zV2VLVFJ5SlJfVmJGaE9PR0JkbFlLV0RxT0tqOHZxeDFWWGpscmxRcHc?oc=5",
+     "source": "Business Upturn",
+     "published": "2026-12-21T06:25:35+00:00",
+     "summary": "",
+     "tags": [
+      "Finance",
+      "Scams & fraud"
+     ],
+     "countries": [
+      "India"
+     ],
+     "also": [
+      "ET Now"
+     ],
      "closes": null
     },
     {
@@ -83,34 +119,16 @@
      "closes": null
     },
     {
-     "title": "RBI's AI guidance puts banks' oversight and customer protection in focus",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcXRHclB0b1V0WFdzZmRRYVktU3ZzaHpOZVJHcS1ZZWlSZVBPU244Q18zVkhEUGpoZEpFa3pRajJsN2MxaW5ucjV4Y05YemN5Rmg2YzhhdFp1YUs2Wjk1VVVfLWdtWDhBTkFXT20zQkRLSEZZakxLNHNvdTgwU2ozVnU0SFRPM0x2alhMUk5jXzZvdjQ0aHVscENBQkpqTlFQLThGVUpqTnZiM1MydDlzQkdqMmxKUi10c0RWaGFpTWJBTWk3NW40bE5RQl9yMVBvNDB0eVVWM1NJUWPSAeABQVVfeXFMTktuY05URFFaU1h3dkZQajFpNk1zejJJeWxCMmZqNFdXMEQtcVYyWDJsbWNQdktXNHkzOV9VWkc1aUt1U0dNWkNtWG0zaU14UkNGUlQ2RGtNWjlvd3hRUnRjVHUyX3l2Y3NHaFRWZDFZdnlmUVlpdWN4YzA3TllkZEdCMS05MUlSOXYwMzhmSmhGa3lab3IzblZXRUhsbWZscEFwRjJVaGMtODFSRVdwMkdQLUVxMjBmcHc3X1JkUzB6SjFiVmg0TEN3RHZISFZ1V0taejd6OFlCUktqd2d0VXc?oc=5",
-     "source": "Business Standard",
-     "published": "2026-12-14T16:15:29+00:00",
-     "summary": "",
-     "tags": [
-      "Finance",
-      "AI"
-     ],
-     "countries": [
-      "India"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "FIG Paper No. 63: Preventing Cyber-enabled Financial Frauds: RBI’s Standard Operating Procedure on Suspected Money Mule Accounts",
-     "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPeDVCZlVoeFcyQ1BxVk5ac1Jhc1lmb0xxVEw5aERCWGhuSnZNRmtHM0JmWEhlVzNranhKclRuUFpUR1dydHdIdFg2eXJPU2ZNMzNuR1o1ZXJoMnpOcm9GeGRKYVJBQWxYZHlmYUtWZTNxWGNIQ3EtZUlkOXZRQUlLRVpBZm44TGdWQk9FSVpSSy1RUHRWQmVpanNlRDFRVVoyb2U0REgybjNZNmJUMFdCa3RjV1p6MThRa3c1VG5hWVBqXzlxUlhhYkI3b3RnQjZ4aUViS3p4R0JrRkJBUk5aak9DRkRBZjUyU01pakJVVThaNDlEZzBFbFNzM3piY3dWWFBXUVFR?oc=5",
-     "source": "Cyril Amarchand Mangaldas",
-     "published": "2026-12-14T13:11:06+00:00",
+     "title": "Fake loan scam losses rise as regulator issues holiday warning",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMXlKLTJleVRVMjRRSjJQN3lkajVZV016dG9CSmZaV1Zmek9jS3F2U2xxcGs4WTVOb2t2cHA2aVVHQVI0UVU1ZEFuY01Na3BYZVAwUnVJMXU0SktFRnR1T1pYZkpaZW5OV2JaU2lkWTZrUk0wREZFT0hkSVUxZG5LSVQ3WTgxb2V5eEFpSDRaNzdKckNxdFE0eVJ1S1ZBTGVuM09jNGhJVlBGVUVl?oc=5",
+     "source": "mpamag.com",
+     "published": "2026-12-14T23:16:40+00:00",
      "summary": "",
      "tags": [
       "Finance",
       "Scams & fraud"
      ],
-     "countries": [
-      "India"
-     ],
+     "countries": [],
      "also": [],
      "closes": null
     }
@@ -119,6 +137,47 @@
   {
    "name": "Malaysia",
    "stories": [
+    {
+     "title": "Teo: MCMC ready to give technical aid in SPM leak probe",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPV2lrdjI0NE1MSXZsZm1kY0xSTkNOT1NtWmdFZ2FhNTQ1WXJzZGJMWmVHU0JMNU01ZUFrekltZkJjaGtsQ0syeGRHRURVRFluV0ZHOVVVeGV6M2padXdmM3htS3lNMC1CTFlockcwMEZaLUFuWkdVR2wzaW9jdkNGMA?oc=5",
+     "source": "The Sun Malaysia",
+     "published": "2026-12-21T12:24:45+00:00",
+     "summary": "",
+     "tags": [
+      "Enforcement"
+     ],
+     "countries": [
+      "Malaysia"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
+     "title": "MCMC to audit social media platforms ahead of under-16 access ban",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbGxRaGZZWDBhc040VDNRcDh1eDJJUUFnQy1sMGJOTFFPM1NDQ1dKdGVtaWFaVU1yRkhuMllsQ0hnYmp3ZVQwcXBvV3VKUEJaWlZJM3RWN3ZSUzRja0lHYVdzTHVCYU1Jd2x5UUZ0cGF2X0NDajBQczFkdWlFN2FCRTJlN3JFbHlrUjNkcmRpRGhTdHM?oc=5",
+     "source": "The Sun Malaysia",
+     "published": "2026-12-21T12:03:55+00:00",
+     "summary": "",
+     "tags": [],
+     "countries": [
+      "Malaysia"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
+     "title": "NACSA orders 12 preparedness measures amid rising cyber threats",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYVJhTVREQXBaZi1jSnJwWkk0ekZvck04MGxjN1AxZWJsY1R3NU1VRzRnV3RiU3phOTFYYVR2T0lzVm5iT3FMYlZpRGhzWW9zZWJuZGdaS29ya1ZYZFhFZ19hX1RDTndjbDltRVkzb25rUVA3ZlBwYi04TWtOajNwUnlqbHN1SWd5Ti1IUWw3bDh6MlMwdTNLRlhoajJhYUk0TVNr?oc=5",
+     "source": "The Sun Malaysia",
+     "published": "2026-12-21T11:38:03+00:00",
+     "summary": "",
+     "tags": [],
+     "countries": [
+      "Malaysia"
+     ],
+     "also": [],
+     "closes": null
+    },
     {
      "title": "No bank deposits stolen in cyberattacks in Malaysia, says communications minister",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeXU0U1NCNnFSY25RWFVKQ0R6RzFqOVhVaFVMcXNLNWJUaTBPVEN1RHpNREFUXzl2WVBYdWltRUZLLVdDdW4zUTBWZjlrdkdrS3dIekdleEpwamxYazd0aEYxS3dKVnhYeEU5bEpvenNiT3h0T2d0R3o5YXZxZVluUHBFQVJNdVVoek9pM29qMnVRMXpJRGZnTjBCYXM3Nms3TWk3czQtX1NhQ3Vja3lFWUZB?oc=5",
@@ -161,19 +220,6 @@
      ],
      "also": [],
      "closes": null
-    },
-    {
-     "title": "MCMC to audit social media platforms ahead of under-16 access ban",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbGxRaGZZWDBhc040VDNRcDh1eDJJUUFnQy1sMGJOTFFPM1NDQ1dKdGVtaWFaVU1yRkhuMllsQ0hnYmp3ZVQwcXBvV3VKUEJaWlZJM3RWN3ZSUzRja0lHYVdzTHVCYU1Jd2x5UUZ0cGF2X0NDajBQczFkdWlFN2FCRTJlN3JFbHlrUjNkcmRpRGhTdHM?oc=5",
-     "source": "The Sun Malaysia",
-     "published": "2026-12-16T07:13:17+00:00",
-     "summary": "",
-     "tags": [],
-     "countries": [
-      "Malaysia"
-     ],
-     "also": [],
-     "closes": null
     }
    ]
   },
@@ -199,27 +245,27 @@
     },
     {
      "title": "Indonesia, Malaysia and Singapore strengthen cooperation on child online safety",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQOGh4dnlwZzJrZGpFaW1zVmVmMlc3ajNQQzJ0YkY4cW1pWjFxcHJwTm5TTjFVMGYtX081M2JqTEpnVWtITVhvMDdHb1dVcG1PdHlWb1pDdzZxZUd1M2xPRmpSRHNWQm1ZOWV5S2Nxa09mU0lKNVpkN1JJSVNkRTRUcFZfNlVoTjJsQWFNZ1U1VUJMMGFhYXB4SmV0Y0tTN1kwU3dQZUt2Y2xvMDJ1SmhJZHlmbTJUN3lqVFcyZUpNUzBnTnhGWDhyd2dkOGVkUW1RYzJ6MU85Rmg4WVHSAVpBVV95cUxOekgzM0pZSlNVN09nbFh1dV94aUZvTEc5a1NHcWw5MU1adGhUcEN4THV5UjZwdzdBNnQtZVBxOFlzdGp6X1gtbkpCT293NTFpR3YxVnN6RDRKb3c?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56SDMzSllKU1U3T2dsWHV1X3hpRm9MRzlrU0dxbDkxTVp0aFRwQ3hMdXlSNnB3N0E2dC1lUHE4WXN0anpfWC1uSkJPb3c1MWlHdjFWc3pENEpvd9IBWkFVX3lxTE56SDMzSllKU1U3T2dsWHV1X3hpRm9MRzlrU0dxbDkxTVp0aFRwQ3hMdXlSNnB3N0E2dC1lUHE4WXN0anpfWC1uSkJPb3c1MWlHdjFWc3pENEpvdw?oc=5",
      "source": "MLex",
-     "published": "2026-12-17T04:35:12+00:00",
+     "published": "2026-12-17T04:35:00+00:00",
      "summary": "",
      "tags": [],
      "countries": [
       "Singapore"
      ],
-     "also": [
-      "联合早报",
-      "The Star"
-     ],
+     "also": [],
      "closes": null
     },
     {
-     "title": "Singapore and Malaysian ministers discuss online safety",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUWFHYUxZODRBempOdHVGd2VodHo1VGxJZWk2WmNZOWtZanpiRHlOOENraW1seXBWcFN2RnNsQjh4WndDYnN3cVNLQmFfRGRrZmJ1eWx6ZGxaYjJHSndrTTJrNEV0Z3pZdWN1Vm5kZm5EYWMybkc4b3RNQUxOUVFvODZ4UEJ0UTJmdlB3UTJQOFVLWDdJUlctN2o4QjlReGQ4?oc=5",
-     "source": "联合早报",
-     "published": "2026-12-14T11:52:43+00:00",
+     "title": "Data breaches: Stronger enforcement if organisations do not protect personal data, says PDPC",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPanZxWEtKMjViTVFyWnlaTlFLajJ5MW9GNmM2TVZkWGJfNXZoZTN5STFFWVpYLTRfaUJSYVJmTFNCeU1ZUk1wSTRiVlpDZ0RFZ3ZDcXJSQ191aElxMXRla1FEekw3ZndLVTUxYjV0NEN4dHZjZG4ycXhWQ0VBd2UxNkkxVUNpY3otWm00QzVETzhZUF9qOVgzT3ktWHNqS3RnVEsyNTViM2o2YjZWU05Udy1xbUNwT0tRVy1RVy1tM2tlYTRJMkVCcUhnLXZsQlRtakE?oc=5",
+     "source": "CNA",
+     "published": "2026-12-16T15:06:16+00:00",
      "summary": "",
-     "tags": [],
+     "tags": [
+      "Data protection",
+      "Enforcement"
+     ],
      "countries": [
       "Singapore"
      ],
@@ -231,6 +277,34 @@
   {
    "name": "Indonesia",
    "stories": [
+    {
+     "title": "Indonesia seeks stronger cyber defenses through Palo Alto Networks cooperation",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVGRRQWxLQkN5SVZCaldpd3lBakNrWDZ2WFcxMVdZWE9SYThLdDVFdGcwNEZ3Z3RnOWcwRnNkXzVzNU5kNGRVenNlVnp4dmFVMG9kRnJVRkxXdzNhOHV1OXFwR1NuWElOZGlxVTk1V3ljcHk4c000d3p4M0ZabHhTRElfQk4yNDVIa3ZBcEQ1M1dZbTVTaEdxWE5Xc29uV1FBb19SNVF5aDR1RWNTenJqWExBQVpkMlJWVE9NYTVSVXdyeEpWMmRhYjFIYnJUeWdQVUNwM1pjb3M5U1nSAVpBVV95cUxNeEJHYUJzYTdzUHZZbl9yTXRmMUd4VXVHOXo4YmNKQ0pXZ2VBVXFaWURDYjZnaXlIMTd5bk1MdEluLVdTX0hJUk1jVmJDNUlEVXd2cUM0ZUtxWFE?oc=5",
+     "source": "MLex",
+     "published": "2026-12-21T04:59:55+00:00",
+     "summary": "",
+     "tags": [],
+     "countries": [
+      "Indonesia"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
+     "title": "Artificial intelligence: Indonesia and the US strengthen cooperation to ensure cybersecurity.",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ1k0VkxZQjdudmZZbDhySGQ3SENDcGpNbkU5a29LbjMtOHl1X0ROdnA5OFQ4cm85TGRUbFpfUjZtR2RoWnNpcGN6UG5aSWZOM2VYSWg0eXd2TVoyN1dNY3c2MUo0amxGVHdULW1ScG82RDVndUxYOVdnZGVsZW1vTG5qT1hBQmpaVE9MbGZObUJoUmFXY2k1TVhCTTk?oc=5",
+     "source": "Vietnam.vn",
+     "published": "2026-12-20T08:45:53+00:00",
+     "summary": "",
+     "tags": [
+      "AI"
+     ],
+     "countries": [
+      "Indonesia"
+     ],
+     "also": [],
+     "closes": null
+    },
     {
      "title": "Best Online Casinos in Indonesia 2026 – Rated for Payments, Licensing and Games",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBDUTkwYVdPcmlEczRtekZPV2ZXWldHYjdVSWE0dzZ0TWlhZUUxRk1tcndVZHM4T0RqRFVsUWcweldROHF4ZWdvSE9WREc4X2w4Vnh4QmZaQm5FOTdmY01ndnFFbw?oc=5",
@@ -283,36 +357,6 @@
      "closes": null
     },
     {
-     "title": "Thailand Military Unveils 11 Social Media Rules and AI Security Ban - thailandai.news",
-     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1Md1pkUU9nM0NLQUE1dEZ2YTFySHNya0p6VnVvM3ljX2J6M1ZCVTNneXVqa2lTWVI0NVFR?oc=5",
-     "source": "Howl.Link",
-     "published": "2026-12-17T12:50:47+00:00",
-     "summary": "",
-     "tags": [
-      "AI"
-     ],
-     "countries": [
-      "Thailand"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "Thailand’s AI Strategy, Quantum Plans, and Cryptography Risks",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PWlgtNGNlZGE3ZmtpaXdOYmFGZUFwQVlIMC1OUnNUNWlBSlRteUpvLVNwODRrTWdEcGhHMmZMWFRFOHhaLXRDaVU3aFlzNi1nZkkySm5kRjY1U3pVanNwVEt0eTkyMUU?oc=5",
-     "source": "Chiang Rai Times",
-     "published": "2026-12-16T21:42:58+00:00",
-     "summary": "",
-     "tags": [
-      "AI"
-     ],
-     "countries": [
-      "Thailand"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
      "title": "Thailand’s DE Ministry moves to tighten e-commerce fee transparency under new platform bill",
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdlJwMEp5c3UydlpTVnM2Nzk0TmtiWVlqY3d3VnQxWjBxRHhKX0ZzN1BXRGhZbFE5dzNlemNsRDBGMXBST3FYYUZ5cDUzZUFLQW9BM1BQd3Q5dmdrLVFxWEdxWnI0dGs1N2xPTW1tY2xWMWRXRDV4WFRHTDdVcFk3SXRBXzEwLW5iS3kwc0g3NXNnYXlnTi1VRGNzTDljdF9odThJNC1uY1o2SHJWeXEwNWdNTmNyQ0RGTkE?oc=5",
      "source": "marketech apac",
@@ -347,19 +391,6 @@
   {
    "name": "Philippines",
    "stories": [
-    {
-     "title": "Philippines strengthens cyber defense cooperation with European partners",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRnoybFZOb0ZvUWlKcWtjR2k1SWpxZnhJRjJGOENwOWJTSTRXWHA3YmJoR054MWZBU2ZZdWxfUVotbDZfaWZnbm9ld3hyc0ZaYXZTcElCLWVBZC1xcl90Q200VzFmdWhGZk9qTjBnTXI2cGJkWGdYa196RE4xb1dCTms1Nl9lMTByc0pidHFqV3F3V1FMaWVyXzRvNkNMZEFySVpV?oc=5",
-     "source": "thechronicle.com.ph",
-     "published": "2026-12-20T07:19:42+00:00",
-     "summary": "",
-     "tags": [],
-     "countries": [
-      "Philippines"
-     ],
-     "also": [],
-     "closes": null
-    },
     {
      "title": "How Filipino internet users pushed back against the Discord platform ban",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOemkxTzRyV1BDZWk5ZC1jSjd4RWs4bjhTdlVBRHg4WW5WVGNjUGkwMmN0OHk5TXNWa2ZxX3JxQWNSVkxVUGI3YW5Qa3NCUWdjdHpwSExMZlFCWWtFUy15QWdQd2lvcG1Pc29CR29nVUVMZDlPUDBHZEFCX3dVY0d6STVSMTBtRGU5WDIyX1dXWGRaamZJbXdzMXVjZ3hyS3hydFZRb3hDUEl6SUxRVUE?oc=5",
@@ -470,6 +501,34 @@
    "name": "India",
    "stories": [
     {
+     "title": "MeitY issues Semicon 2.0 guidelines for chip design incentives",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNajYtUC1ZNFRaanFoV2g5N01teHB4SFdLZUp6Q1NVa21qRFRrejI3bktIdDV0ZXNKZFI5SngyUGFnRWx0T1FGdGJkX2ZHUTFIb0ZNbENva2JhajJ3Q2ZXMVZiUmJPSWxucGlHRThOcEJHRkx0ZEJyMk5VanNUeDNvdTJzdGh3RTliSlY5Nzk0cU1FMEZMRkJ6UF9VRUFOcWVKdzN0TWV5a3dUQdIBrwFBVV95cUxNSFFGaHBaTEo3V09kZmhKd0lGTE8zMWlzc0ZVd2NxdVFBWlpJaDBZYk9kTjVNdm5CTkc5UU5ubXVJWEQ5czktUzk3N1ZtMmhkYTBkTk45UFdadkp4a2RicW1QN1d6OE9mRjM1UXFhUEg5bVY5UE1TVmtHWjk5V1RVYmJZVEtPRHpMX0pfRnJZSlNYUXU4MzBvc3FTaXFQalczRE5LSUx3aFhoQlBqT3ow?oc=5",
+     "source": "TechGig",
+     "published": "2026-12-21T03:09:11+00:00",
+     "summary": "",
+     "tags": [],
+     "countries": [
+      "India"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
+     "title": "AI chatbots, algorithms and age checks: What India's proposed child-safety framework means for digital platforms",
+     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOVU5CZ2psRmxER1M2NktXQkwtU2pnWTBhSmhQU3RTNzM4MTg2MVFQRXc5WktoWlRSVnM0d3hRUEF3SlhMTnpXa3VVendzNTlRZUZEakNyMlZjN0liTjVaNlRDSWU2V2VqdDZRTThIVEFHX1B2Vkg0RVRpdHdsMXA5endQM0FFblRHTWxaMTZvT3UtTXpLam53aEt5RFdPUnFDY0hMU3paSUVmMUZJOHVvaDFZYTV5YU9BYnljUmRaenA1Q1lnUDI5eGFGUl8zX3NYMDR6VU1sNEYzWENEUEVDMHBvcmJ5VkMtaGNoUHZsMGkyXzFt0gH6AUFVX3lxTFBtdWxvdlBQbnhoeFpwOXlKcTB0NVJYQUxGc0MwaFRxRVNJSE0wNlRKaldNV1BFc29lWnFQZ29fUElwUlp1YW82UWZGZXVDbEtCWFZ2UFU3TmRuZFZQWUZkOXRHVVVwemdwcVBHTzR4QXlDZ0JWb3JMUDVVLXN1el8yaFFBV3FBS3JWbVhQQXloeDh4WFBnM2VvR2pqUXFvVHBIcElPWXNBMEhZbjJQRFVqN054M1pDVmd5dnFLZW56bERBdTBGVV9mUzRhLUZtNnc1dDZCTUhEYk9SVzlaM1hudklYOHJEYk1LVmxoalkxVk91NkszaksyUnc?oc=5",
+     "source": "Storyboard18",
+     "published": "2026-12-21T03:06:46+00:00",
+     "summary": "",
+     "tags": [
+      "AI"
+     ],
+     "countries": [
+      "India"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
      "title": "MeitY To Summon Meta Over WhatsApp Ban On Rival AI Assistants: What Is The Dispute?",
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNU1FNndxZHU0UFVSQkF3Yl9tX3lDd19od1JoTEdvVGtRNDlKZGVISWE2WGt6M0NsUENVODBFd3MzaEp3Ym1PWUN4RzVRNUdNS1QtbEd2SEdoR2xvYTdocXhFdlNOWmZzMVFCeWdyYU5ObEc3Y2E2QXlRZ1BEQWZteVNGZGNtSHNWUnFQdlRqal9sX2p3RmRSdWlNcGZPYzF4ZDlTWDZ1MkQ5NkFwUlE5ONIBvgFBVV95cUxQSUxFUW94NVJUeFVDUkNaQUI3N3ZyOHZNZ2w4eUY1bjIxXzUyRjhZU2x3RUZOQ2tsMzhIejJsMGxtaE5FYlpvMi1kZjc0ZElKR0podm84V1g3bDZFTndGb3ZlTXhkMWFyNDFVQkJMbERVMFo1X1NTazdnOEJBZkdjTFFfNjRTNklmdHdkQTl1ZGRQTzNGNmpJQ0NvNnJncGU1SGNlc3M5SkZ5anZvT1otZHlvdUZma3lUMGM5R1VR?oc=5",
      "source": "Outlook India",
@@ -485,12 +544,57 @@
      "closes": null
     },
     {
+     "title": "DPDP 2027: Is Your Cybersecurity Ready to Stand Up to Regulatory Scrutiny?",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRlJhTEcwYTRsT1NvRm0tdThDakRDNElIc25zMlRKSTBRTldvdE9IZ2Y2Q1JtR3R5aEZhSndnRVg4dVNEVzRmMU5NaE5hTlYyLVZYanJ2OTJoZDBSYUQ5VEotbFNvLTBPVlBmOXFveGdNYmUycDhSUHFISnE0T2FEd0hTWUJPdjBNWUpJX1l2N1FkbFNTdEFYVThtb2szNzNxRkdYbjc0Y1dqbXdGV0HSAbMBQVVfeXFMT1dHQ0hRSEQ5Xzg4S1JzVWE1TDNoOEl2MFhza0ZHYVkxZE8zTzV5cWdwRlJrSlphVXhPdlhUZEFYRDI3WXQwdTBhWkx0eVZwWkQ2Q3VkeFAzY1M4S1dIdE5tbEZTckQ2UWRnek94dHlqMGVPTWFGX3A3RnJBYWhjVHNlUGI0bHdxeThFNkI2dFFRX2t5S3RpcjVyVWoxX1lQMU9ETnlKZ0djd09fSVB5d3FYTEk?oc=5",
+     "source": "ThePrint",
+     "published": "2026-12-18T12:52:30+00:00",
+     "summary": "",
+     "tags": [
+      "Data protection"
+     ],
+     "countries": [
+      "India"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
      "title": "Cyber Security Innovation Challenge (CSIC) 2.0 Launched by Ministry of Electronics and Information Technology (MeitY)",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9lc0dBUXR6UW16LTBLTUF6cG9fX25QclQ0QUk4WU5pRUhLZmJYSXJRaWFKX0tvRS1ER1BFcWZaOTdYdGlhU0d6c2RpQlNtWFpxUlVwc2hjbExoSHZxWXJFd3MxNnBwbnVp?oc=5",
      "source": "Press Information Bureau",
      "published": "2026-12-18T08:05:00+00:00",
      "summary": "",
      "tags": [],
+     "countries": [
+      "India"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
+     "title": "DPDP compliance deadline will not be extended beyond May 2027, MeitY Secretary S. Krishnan says",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWmZsbVFRbmNGYXdDNV9CV3hiMkNKVktXYmNZTVBYeGpZcnJPd0djaGtaYmIxNEFnZV9JZnJGenl6cWhyTGExY21OQkFOYlRkZjUxbWtobmpIRWJwdE9fank2SjRBYVIzbnZUYkZUb2JGNDc3bFFFVGJ3QkN5NzFxcDUwTEFha1lHSXN3emJydFl0NmlmNFUwZk81aUUxMkpDWXlocEMyYkFxMDdrb3p6ckNsZFRaMXR4Q0lJWlo5RG13YnM00gHKAUFVX3lxTE9xQUUtMTFnSG1iVW5OdmxmMXlWSDJnVTdPVUVETm1SYTA5ckJGWXQzWG8zLUEwMUk4eU01WHZxZmlReG55QWhJZFBpTjdHaGd1dGhPYXVWV1VLLU1EcEpFcE5CNk1FbHBaSzRySFZsSWYtcHZ1eVpseWk3bzlMd2U3V1FtbzVqTkhKcGotRWxIV3NDdUxGSWNkdDdIRWYwSFFoX2k5NzJRc0dCNGJrVElpaDg3cEJEa2VVTGNmd1lFUGZrenBHdnNLcFE?oc=5",
+     "source": "Storyboard18",
+     "published": "2026-12-18T06:31:28+00:00",
+     "summary": "",
+     "tags": [
+      "Data protection"
+     ],
+     "countries": [
+      "India"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
+     "title": "No extension beyond May 2027 for Digital Personal Data Protection compliance: IT secretary | India News",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxON0VfZGtHaEV0Yzh3aXdEVFp0UHlWLWxrNkhnUDhtRGFNcHlFcGZGczgzb1prY29uanpTZjFaSUNRYkdWMndTUzI2NEQ5cUZuaDlpYmRZOGJNN0xVX1VQbFp6SXFWcHhGNjBSdEM0NGVUOXBEZGJzODJHLUpkdUhlM2Rna1hMU2QxcTBDSGlucFJuT2tBeHJwdkNxX3ZqVUZ6RE9QcGpUUHY0NTcwNFo2VWpRblA5MVdoWTBOdjlKaGZvWV9pdFRVbdIBzgFBVV95cUxOM2FsODFCOFR6bEJaLTZQWW5wRDRsQkx0TXFSVWNLMDVCaWpiVWozQXZOcHhfYm1YOWR1Wk9wQXQxbXJYcUZkdXFrVkt3cUsweXZvaW55SGFnR0o3RHlOeFJlODY0eDk1YW93NENQckdyR2dmY3ZOeGlBd3FSSHJ1eXpYYjlhLW9rcXFHZlM0QW1VSmpHZWNrd2p6aHlnYUVnbmtzWUF0aU5tbGNCNG5keHhiWTdNRDh1eVpkck1ETVpXR240b0hmRmFwU2ZJQQ?oc=5",
+     "source": "Hindustan Times",
+     "published": "2026-12-18T02:38:57+00:00",
+     "summary": "",
+     "tags": [
+      "Data protection"
+     ],
      "countries": [
       "India"
      ],
@@ -515,23 +619,10 @@
      "closes": null
     },
     {
-     "title": "MeitY flags gaps in online safety framework, says laws must keep pace with emerging digital harms",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcmI2ejhLb3cyQUFrRkxjZFBrU204NnpyTGNuaEYwSjhkQzEzMzdKbnNFRnRlNk1DRW9wRHVlcnhKQUZhTFRWS0xoRmwtQ00yTzVQOGZudXJnZzZibEZNRHFKQzFHM3g0SmppazktbGFmbmpNTk5tWTBuSjJxVDB4ZHA0ZTZ4OUE1c0h2LVh2eWJuMnoyY0tseVV0X09vdkpFUEFoMHpfeHNiRndLR0lWdXY0QVpSOXhEV2ZoWkdIUTN5QVVDN2k4OHRfc203MURXNEZvOW5xbmstQUlycWMyajVQb9IB6AFBVV95cUxOSThNRVFORFZMbkJjbGpDeHh5clBuZGxxMWl4NWtEWE1nU2oxYlpUdkZPbl9HUER0czZvdWFOWmNUdnAtRGM4RHpSalE1NXVKQ3UzdWVhUFVHcmdYYXRmdUEzTHdsZl9xUlhsT0Z0UjFOZjl4RUMzVDFRMFBKM0ZJbGt5YlZpYkdPODU1SjFOOXVKRkxXSTlGNEIwZWRvaFViYXRqWnUwbUItNUlvSS1lbjhqZm5qT2VOeUdGLTJkcDI1alBzbkY2RDMtRHczMDl2Rk5XR0FmUmlqb0Z2OUpyVjc4dHFyc1VV?oc=5",
-     "source": "Storyboard18",
-     "published": "2026-12-17T05:01:32+00:00",
-     "summary": "",
-     "tags": [],
-     "countries": [
-      "India"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "DPDP kids' ad ban from 13 May 2027: Data Protection Board still has no members",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRW1aejVNckZjTElicE1TUW1QdVB5cS1xMllFRGV1eldXRUV3TlVtT2owczdhOF96Rk1ma1VVdDZjb0xQRndETXVlOWJRNzNwODQ5OFdYbGE1dXE2VDhjQnREYnVmRVhQZ0diTlFrUFJ0TU5EZWFxTTR2SUF5d1A5cmZUQUxvU3k4N0xxMEhFQjZRTXRpdHhZRWc4Zlc1TGtXUFRqcl9RVUF4RmYxc0lVQmtlZkswUklBYlpybdIBvAFBVV95cUxQRW1aejVNckZjTElicE1TUW1QdVB5cS1xMllFRGV1eldXRUV3TlVtT2owczdhOF96Rk1ma1VVdDZjb0xQRndETXVlOWJRNzNwODQ5OFdYbGE1dXE2VDhjQnREYnVmRVhQZ0diTlFrUFJ0TU5EZWFxTTR2SUF5d1A5cmZUQUxvU3k4N0xxMEhFQjZRTXRpdHhZRWc4Zlc1TGtXUFRqcl9RVUF4RmYxc0lVQmtlZkswUklBYlpybQ?oc=5",
-     "source": "BMI",
-     "published": "2026-12-17T03:20:50+00:00",
+     "title": "Companies need to overhaul privacy policies, data systems ahead of DPDP rollout, say experts",
+     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOSHJvZFNidlVXaV9nSnVUVnNKZEI1aFBxRXZTRlNOVXdGNmtHMS13Tkx5UkhWNkFuYi02cUxzTllvVEg4cVc0c2VteFdEem9kOUZWbWVMZUR6UWh2NzJTYjl5dDY4bGwxX2tjMFhfeGcyNE9WeURjWnM2VmJBeHREYUJpSEdOVERfUXJzZVh0NW5fc2RwZFZXZHdWVFZxVC1YaWhJUjMwa3lNcWthczk0cUg3M2d6Nm5RWHRrVTdYYjduZWpsZHd4Q3JpUC15MUg3bTRhQUQwZGFvYkhsQ3NkWU4xMms3cDgwT0dMTjdveDB3enpYSHlVRHY1UdIBgAJBVV95cUxNejAydUpkN3JxMEtrVDJVYWpCTk11c3JUc3ZBdXNaR3YxLV94dDR6Y2hpc1NhQURvcmZhTXg5MXVYaHBJZ2s0Tlh6WnFsZjZaNUFXeml4UTVGODNmVUY3TUs1bVRpZE90eHp3NVVpNGh6S3NES0hIUVkycm1XS19sVzY3MTVhQXNfRWEyUmR2djQ4WXkyUnZOU2JfY2hadUZadEFGUVdpbjdxb2VXS2NpUURwWmI5QldIMG5TQjk5dzFCR0xOVTN4X3U3MFpRclhfd3B4aEpCS0lsWWxIX1NSREZoNU50YXBQdnF2azRkdVI0YWRxaGNGM0NjY3NaazNT?oc=5",
+     "source": "ETLegalWorld",
+     "published": "2026-12-16T15:22:35+00:00",
      "summary": "",
      "tags": [
       "Data protection"
@@ -545,7 +636,7 @@
     {
      "title": "Acronis Urges Faster DPDP Act Implementation Amid Rising Cyber Threats",
      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQjJBcWZBTkhGMWRxdlpWczlkM0ZRdC1uZURhXzMxVXFUM0dLczRuZU9ZU0ZOV3NOUDltOEY5bGoxVllhX2xhSFZuUWNGLUlMMFJzOFpWUjVkLS0yZmF3SDRlSTdfMDNQLUU5Ml9PLXVtbVplQXBFMmtDYnp2UDZYU1N5VmpMLUJUeHdpUldLcTFWZERZTy1zRGJfaGw4VGcyWlZ2cjR2OU5OMFVWLTVXMEJzMXlSdC1CeVIyV09UONIBxAFBVV95cUxPZUFPbDJVQUgxOC13dzBwVXpsRDBfS3Z6RFFQb1hodkRQeWFpRGY4aDdaOURNVld0UnRoLWpsbjN2MFVmVHNLQ2F0RlY2RnRWeld6S29oVkg2cGRkTjdDc2VITWZCdlRNemtBMDdMMjczbnMwdGxNNU5hMlM4YXB5bzdfWThESUk0czhCOE1ucVRINDl1LWM2aDhoNVlVeUszeE83aUh1M0w0ZjlyaTBINE1JNlpVc2xHOUVCYkdqT0licWR0?oc=5",
-     "source": "Rediff Money",
+     "source": "Rediff MoneyWiz",
      "published": "2026-12-16T12:15:53+00:00",
      "summary": "",
      "tags": [
@@ -574,57 +665,26 @@
      ],
      "also": [],
      "closes": null
-    },
-    {
-     "title": "Cross-Border Data Transfers From India To The US: DPDP Act, CLOUD Act And Compliance Considerations For American Businesses",
-     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNWjlJdncwcWRHakZ6SWZMbGZCZ1dqTWNpVFpRdGFHdC0zVnZRdkVDMU1Sdng5VjV0aXA1aUxHcmxiR09idUljc2ZQckRTNVpkazR0VmRtUTVXcjFVZENVZnl2eTF6OHJObWEzcThhaVBHNnRHa0xOZTlmbHNPZEdDS1MyWVdIOWw0bFh4UXhaRklVaFlaVjRBaUFGZWJialRCUy1FSktUQkVsdmZnVFFKQWxPM0RYZldPVjJrcFYxYXhIMkEtU3BsemNwMmpvTm1LWDZxOUpQWTBTbjE1YldiZ3VVcDQ5bVRuemRNRE4wRUlYNFE3eVVCSzE0bHFQYmhVc2FJ?oc=5",
-     "source": "Legal 500",
-     "published": "2026-12-15T15:38:52+00:00",
-     "summary": "",
-     "tags": [
-      "Data protection"
-     ],
-     "countries": [
-      "India"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "How to protect child’s data? 2 papers identify loophole, say MeitY draft departs from consent rule",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPV0tkbV9Ub2ZySktEdi0ycU9sV0Z6aEt1VzE1YUNtRGt5WXNsLU85aDlfUUR6Unl6UFRXZWlhTFFpTVNrQnVzSzdlM3BGSkwzRk5NUVZMYVplMllDdGtLc3Y3OVJEbEY2blYxVF9yZDFkSjF3VXRIejhVWWJkVmRvN3dndVV4S1U2cjd6TU1rU0psOHNfamhlMFZ1OEMwc0JnX2VIQXF3V1ZyRlY1SU0yTzc3ekJtUzRjN29tcG1XQWxzQWpUeHh1VNIBzgFBVV95cUxPZGRhU0NSQ0Zfc3QzLWN0NGkybUdLT0NNb3phTXRTS2pvc2FxNWNxZWFRLU9qcnNGdldETzlxRmdhc1ZCT2N3eFMxWWN6b05nNEU3cW1wRmFsZ0RJdTNYa0tBSmNuQlh0a1JIZEdGSHlENy1oSUQ5OUR3Y19WazdxTnZDS004clpVZDhKMXlkSzhXTWxCZTEwTTd5clBjcWNsMHl6enRXZFJtRDJTM3QwU0xkUmN1b29VcklwUlpLc1pTYWNTWVZiME1HZzBiZw?oc=5",
-     "source": "ThePrint",
-     "published": "2026-12-15T11:57:00+00:00",
-     "summary": "",
-     "tags": [
-      "Consultation"
-     ],
-     "countries": [
-      "India"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "DPDP Act: Why Indian companies face an uphill task to meet even basic data protection requirements",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMm85a3BFVTRQbFJEanNYNkFhUTlNQ0hoNVhjQ29ib21IcS1ZcW83ZjFSX0hSY0hsYXlUd2VFcWdJT2E2YXF5Zzl5M2R3Q3pRc0I1dk1SN3lzQWxCQmh3alp1UWZ4dl9mMTFyVi12VXVQMDIzbW5sRk11azJuYUtmR0lZSUxnZ3dLSzRGeXU2M2FnNFpOZDRlaldrQ05KTFdKbFRWY2FuTGpQQ01zZ0RzaTBfd19icU9vakFkUndtdnZwNzQxZnZiT2hXdjk4Vnp3WEpPbNIB2gFBVV95cUxNa2xHZndtWVYxXzJ2NEZWaG5QUlZHcVNYYm5oLWh5ZmtjMEVURzdPSVRaVHhnTnhLZVEtVlZOX1RFT3JuU1JhR1R1ZHR6cmNZeGJFUmJFUHJqbDNwVWdLNnlrMHlrYzl5RWkyUTExN0dGVDFPcm54US1GVl82ZGRlRlFNZFB3U2RhaUFMM183TzFGVUpvc05rWEZjMUg5am03czF3a3NVZjNtcnNnWW5FUlNLTE1oamxPU1cwbnRuS1gybHN3ZmVyZVA5RlZwa0RCc3UzcllFbkUxQQ?oc=5",
-     "source": "CNBC TV18",
-     "published": "2026-12-15T09:40:04+00:00",
-     "summary": "",
-     "tags": [
-      "Data protection"
-     ],
-     "countries": [
-      "India"
-     ],
-     "also": [],
-     "closes": null
     }
    ]
   },
   {
    "name": "Regional & Global Bodies",
    "stories": [
+    {
+     "title": "ITU sees potential for expanded AI cooperation with Azerbaijan",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUmFDeVBLbUR4UVFPdGdsQXBaV2NiMi1pRko2NmJpWUFTNkQ2Nk15TnNlVXVJZ0J5OG91RVFXU19GUXlSM01SVkgwV3RiSWJmZlRhU1Z3NGYyWEh4bXRfWm41Rld4dzJha2J1ZXJmWlYyZENjTGxWLW1lVElvRS1DMGpURGE3MzQ5bDM5TG5ERW8?oc=5",
+     "source": "Report.az",
+     "published": "2026-12-21T09:25:58+00:00",
+     "summary": "",
+     "tags": [
+      "Telecom",
+      "AI"
+     ],
+     "countries": [],
+     "also": [],
+     "closes": null
+    },
     {
      "title": "Former Senator Calls For Two-pillar National Cyber Strategy",
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWHlFWVFONXNwZGU0NDJvRnI5R2J6elZoMnhaRUZ2ampVSUN0MFBBOHA2TG5fbjVnRURNMV8wRzRYNU43VGwzVjlGV0Robm5Idk5IQUxSaGc0d0JnTV9NWDQwYXN6ZUptRkZBeGpOcUFHM0hndTI4SnR0N21mRWs4T2ZDOXpnSUFaY0ZxbWRLaFQta1dDTFVqUDl3?oc=5",
@@ -691,17 +751,29 @@
      "closes": null
     },
     {
-     "title": "Indonesia urges concrete ASEAN cooperation to combat online scams",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRXFzeHVsemxwa3VGOUZ1ZHctMU5pdXJYYU5mSFZhZTJtdURaVE5jeEp2alhlNmtkanRaZUZOeDhFblFLeXk2MnpoOVFKSGpDWXdZa2gxUF9UN1R5aFlfT1BweUE3a1RPSkY1ZDhTUGdDRVBnNUE4LTZnb0RNY1BGV0t0VXF4c0lxNjg4WlI5bHJjcXFCNVlzSFJWb0o4YzBOOW8tTEZ30gGrAUFVX3lxTE5Kd2JXcXhXck9ycjRuNWhHWkpiUlVLdFQ5N1hGbERBYnJ1WnpDYURDb21DLVJyd0ppM2twalpVWS11RUs0SmRqTDVqanhwUlo2SDI1NDdFWS1tdnZLSWRuU0tqN2NQS2EyVEhuaDlVdExSX2xhcXo4aEJTdnluZEhocVMtcjh1bDFmeENvOTRUWEZCRWVaRWdXTHZrSEZmTEc1a1BiM3VHS3NjOA?oc=5",
-     "source": "ANTARA News",
-     "published": "2026-12-16T22:10:31+00:00",
+     "title": "Thailand and Myanmar strengthen cooperation against scams and river pollution",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVmVJWTdqN3BLWkE3b2JvNkt5NGVJU0tjUHRuSzBUY0Q5dnRWcGpydDVfVjJxeXEyeDByNERfTjNHT1NtTm5VRExRQXRtbW84dllfbGw4eUxaUmhnVEVwbmlQMktYMnBBblgtQ3B2YXdFbG02TXlFZGNvLXJaLUhwMjVhZko1NjZOZ0d0NnJnNzFCTzAzRXp5b1c0d1F0SHJFNEtDMzQ1bFNPaDUwMHJvZ0o1bGc3T0VpYUFoR0ZWam1XMDFhSHM5OFlPTzdCTEQ5dnlZZUJKbw?oc=5",
+     "source": "The Star",
+     "published": "2026-12-18T04:47:00+00:00",
      "summary": "",
      "tags": [
       "Scams & fraud"
      ],
      "countries": [
-      "Indonesia",
-      "ASEAN"
+      "Thailand"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
+     "title": "Anwar, Carney discuss expanding cooperation in energy, digital economy and technology",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZXFrMnN6OGdiamF2WlZ3NVFtLS1uR0xtNmo4cmZXeGI3NW5OS3Q3dkVPa1E3c3VBbHU1T0Z1dVBIcUhyaVJnQUpETC1GeGM3eHhYTEhnSlNMZWRvXzFsS0dfdnhpVl91NGJ5ZEF5VVdoRzNCMjN6LVdLSnFnSEh4R1FiVnNnOHBWaVJaVjUtUG5xY0JUMU55dW5BaXZpamdLN1NfUVl3SjRWVExaR01LSkphbVlNUS00WUZvOGdR?oc=5",
+     "source": "The Sun Malaysia",
+     "published": "2026-12-18T00:50:50+00:00",
+     "summary": "",
+     "tags": [],
+     "countries": [
+      "Malaysia"
      ],
      "also": [],
      "closes": null
