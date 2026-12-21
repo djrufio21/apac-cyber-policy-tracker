@@ -1,9 +1,24 @@
 {
- "generated": "2026-12-21T01:58:54+00:00",
+ "generated": "2026-12-21T04:54:12+00:00",
  "sections": [
   {
    "name": "Financial Sector",
    "stories": [
+    {
+     "title": "HKMA Orders Banks to Review Cybersecurity Defenses, Says Report",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZXN2YVFXUTlRSTZ0Tm9LUTVHdlBEcXdQVGhMNVhlaF9mR29kTDlJdDhwM1J4d0diR1pWaDI5LVpXb2tCbE9Cb1ducVk4WG02V2N4UkRYTlp0SDVMblllVFpXV0tBWWZ2RUdfS0ctTU9SNHBkMnd0Q1MweWt1T1F3UWpmY0VSODdDUGVLZ3NlV3U0M1MyeFFJMncwSVZXcUpsMmdqbEliejRkRTdHVXJyMU5zTQ?oc=5",
+     "source": "Bloomberg.com",
+     "published": "2026-12-21T03:33:00+00:00",
+     "summary": "",
+     "tags": [
+      "Finance"
+     ],
+     "countries": [
+      "Hong Kong"
+     ],
+     "also": [],
+     "closes": null
+    },
     {
      "title": "BNM orders banks to strengthen cyber defences as threat level rises",
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNd0lkOW9GM21RTTI1eDNBWklWaElfTVVaZVhfcDNGUnZFR2NoeVB4TTNHcnVMd3ctbWJwaUI4Nkk3Z3djclRMRGZCSjVHOTRIQ3hjMU8zNG1jU1M5U3FGZmtwQ0kxTWVzdHVuUXRDbmlPcTBmV0I5SWQ5NlhhVVYxYWh5NlRNc1RmQklISU5sMkNtVVYydlV3am9taWZiZXZfYV9CVkRxZ1hJSGhrMk5PNG5hOA?oc=5",
@@ -15,6 +30,23 @@
      ],
      "countries": [
       "Malaysia"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
+     "title": "RBI Fines 14 Banks ₹6.62 Cr Over Digital Fraud, KYC Lapses",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xaklsRmdsMTQ5Ymt0NzR3SkFidnZkOFRTb1lsd3NadjBSdDRlWFhlcFJmRDlUUDY3bF9rRXdCc09MNjhfRDFWS202c213bTg3Zk0xMmpFMUtLTVlvUHJzbE9jbUxKWFVPV2oxQ2Fkcw?oc=5",
+     "source": "Elets BFSI",
+     "published": "2026-12-19T05:03:07+00:00",
+     "summary": "",
+     "tags": [
+      "Finance",
+      "Scams & fraud",
+      "Enforcement"
+     ],
+     "countries": [
+      "India"
      ],
      "also": [],
      "closes": null
@@ -43,23 +75,6 @@
      "summary": "",
      "tags": [
       "Finance"
-     ],
-     "countries": [
-      "India"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "RBI Fines 14 Banks ₹6.62 Cr Over Digital Fraud, KYC Lapses",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xaklsRmdsMTQ5Ymt0NzR3SkFidnZkOFRTb1lsd3NadjBSdDRlWFhlcFJmRDlUUDY3bF9rRXdCc09MNjhfRDFWS202c213bTg3Zk0xMmpFMUtLTVlvUHJzbE9jbUxKWFVPV2oxQ2Fkcw?oc=5",
-     "source": "Elets BFSI",
-     "published": "2026-12-17T17:03:32+00:00",
-     "summary": "",
-     "tags": [
-      "Finance",
-      "Scams & fraud",
-      "Enforcement"
      ],
      "countries": [
       "India"
@@ -385,10 +400,25 @@
    "name": "Australia",
    "stories": [
     {
-     "title": "Australia investigates cyberattack on Home Affairs dept",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5FcGRuUHZyZC0wd1A0dTdha0pHTENGSzUwWGdTUlNOcmNzbVpIOEIzZGRHWk10ODFkUE5zRjRfTmFnSS1VbTdoX0JmaXRGQzVJMG5YeGxhV3BxYnkz?oc=5",
-     "source": "en.bd-pratidin.com",
-     "published": "2026-12-20T19:05:36+00:00",
+     "title": "Australia's cyber policy agency pulls online services offline after cyberattack as officials investigate what happened",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYkx4d2RGcXZtT0t3dWVreWEzVlVFTnM4UjdPTURDaklRMGFCbnhMZ2c4R0xlenRZSEMzQVBISFluazk2MFV2THFJNF9QVUJEMVBVQUpnMHhTQ2ZMSXduelE3cEtDeFB6VmJ1aVd3SERkWXAxcG56SG82QThNQkFuS1lIdHY5cERTY0F6MQ?oc=5",
+     "source": "Latin Times",
+     "published": "2026-12-21T03:31:28+00:00",
+     "summary": "",
+     "tags": [
+      "Enforcement"
+     ],
+     "countries": [
+      "Australia"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
+     "title": "Australia Investigates Cyberattack on Home Affairs Department, Shuts Down Online Services",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVm1XeGdnTDhWOEVoYTJBZnJhNm95OUxtZHU4MlBEaEN1RlhpMGRnZFNwa0ZwMUxZY0lRU3BLRjVUaU1vbjMwd0l2Q1JMZ2lfclI5YnZSYVB0Rm1qMGRqNXl5NkpoeDNCem1LRWRZV3JPR1ZJaUIycW5yb3ozN3BCRTJEUDA1LUdRaGRFRWFtaUx3YlMwdXBQQi1McE9fYnVHSFEyNjVQYWFkWUxRYXhIeTBldFFPcFk0bnJtR013WDMtN2g5ejBtZWZIQzNFRlV5ZVVr?oc=5",
+     "source": "Morocco World News",
+     "published": "2026-12-20T18:05:47+00:00",
      "summary": "",
      "tags": [
       "Enforcement"
@@ -397,7 +427,7 @@
       "Australia"
      ],
      "also": [
-      "Morocco World News",
+      "News of Bahrain",
       "CGTN"
      ],
      "closes": null
@@ -415,8 +445,7 @@
       "Australia"
      ],
      "also": [
-      "Türkiye Today",
-      "News of Bahrain"
+      "Türkiye Today"
      ],
      "closes": null
     },
@@ -597,6 +626,17 @@
    "name": "Regional & Global Bodies",
    "stories": [
     {
+     "title": "Former Senator Calls For Two-pillar National Cyber Strategy",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWHlFWVFONXNwZGU0NDJvRnI5R2J6elZoMnhaRUZ2ampVSUN0MFBBOHA2TG5fbjVnRURNMV8wRzRYNU43VGwzVjlGV0Robm5Idk5IQUxSaGc0d0JnTV9NWDQwYXN6ZUptRkZBeGpOcUFHM0hndTI4SnR0N21mRWs4T2ZDOXpnSUFaY0ZxbWRLaFQta1dDTFVqUDl3?oc=5",
+     "source": "PenangToday",
+     "published": "2026-12-21T00:58:21+00:00",
+     "summary": "",
+     "tags": [],
+     "countries": [],
+     "also": [],
+     "closes": null
+    },
+    {
      "title": "Defa has been signed. Now Asean must make its digital rules work together",
      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOS2ZIVzRnZHVJUkYzMHB4UnpzTHNpb3lTN0xyeExLRG9rQ1d3Mzl2eWR4d1NCR09xakhTOXZyY2x4TXYxMGp5bndCTW9lSFVZeTIxVXF5UlhUbV96N3NPNUM1Z2ZFeGw3a0pUbFF0bFRoVVRjbnBtUXdIaDFMemFza0N1cDdhUk13aEtOWkxFaVhIeWNCM0pYOEhLU0p6Mk9yY0ZtZjVoR1dtcHFvYTF3Tm9OcTF6dkdXbjRjUDd3QQ?oc=5",
      "source": "The Business Times",
@@ -646,21 +686,6 @@
      "tags": [],
      "countries": [
       "Malaysia"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "Thailand and Myanmar strengthen cooperation against scams and river pollution",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVmVJWTdqN3BLWkE3b2JvNkt5NGVJU0tjUHRuSzBUY0Q5dnRWcGpydDVfVjJxeXEyeDByNERfTjNHT1NtTm5VRExRQXRtbW84dllfbGw4eUxaUmhnVEVwbmlQMktYMnBBblgtQ3B2YXdFbG02TXlFZGNvLXJaLUhwMjVhZko1NjZOZ0d0NnJnNzFCTzAzRXp5b1c0d1F0SHJFNEtDMzQ1bFNPaDUwMHJvZ0o1bGc3T0VpYUFoR0ZWam1XMDFhSHM5OFlPTzdCTEQ5dnlZZUJKbw?oc=5",
-     "source": "The Star",
-     "published": "2026-12-18T04:47:00+00:00",
-     "summary": "",
-     "tags": [
-      "Scams & fraud"
-     ],
-     "countries": [
-      "Thailand"
      ],
      "also": [],
      "closes": null
