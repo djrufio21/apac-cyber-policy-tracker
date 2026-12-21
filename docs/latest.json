@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T15:12:30+00:00",
+ "generated": "2026-12-21T01:58:54+00:00",
  "sections": [
   {
    "name": "Financial Sector",
@@ -64,20 +64,6 @@
      "countries": [
       "India"
      ],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "Fake loan scam losses rise as regulator issues holiday warning",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMXlKLTJleVRVMjRRSjJQN3lkajVZV016dG9CSmZaV1Zmek9jS3F2U2xxcGs4WTVOb2t2cHA2aVVHQVI0UVU1ZEFuY01Na3BYZVAwUnVJMXU0SktFRnR1T1pYZkpaZW5OV2JaU2lkWTZrUk0wREZFT0hkSVUxZG5LSVQ3WTgxb2V5eEFpSDRaNzdKckNxdFE0eVJ1S1ZBTGVuM09jNGhJVlBGVUVl?oc=5",
-     "source": "mpamag.com",
-     "published": "2026-12-14T23:16:40+00:00",
-     "summary": "",
-     "tags": [
-      "Finance",
-      "Scams & fraud"
-     ],
-     "countries": [],
      "also": [],
      "closes": null
     },
@@ -192,8 +178,7 @@
       "Singapore"
      ],
      "also": [
-      "INDiplomacy",
-      "CRN Asia"
+      "INDiplomacy"
      ],
      "closes": null
     },
@@ -267,10 +252,41 @@
    "name": "Thailand",
    "stories": [
     {
+     "title": "Thailand Holds Public Hearings On Draft Of Artificial Intelligence Act",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPR3JzRWNOV0lSamtKYmF4S0pGTUFJVUZaVDFiU1c4YnRUc1M0N0VNMTFrb3BHVm5OaXd2bHI3bmtCNVB4OG5LNmc4U2U1STRvSGFtUFdXcTVKT19NTkRpTDZpZEx1bS1MRVlBNWhFSDNoRmhEMXBNSmdOd0xmS0NDYk5WZGwteWUxdkhGeDdmdjl2UE1CYXE2R1NHLTBhckVkQm9MYUxDckFaZm84bkJHaTFFUnlaOGo5cjVhTV9Rc0xSMVpvbXlfbm1rcVd1R1RMaGpTaG1XcENEX1FzTHVMdDNJYw?oc=5",
+     "source": "Legal 500",
+     "published": "2026-12-17T22:17:20+00:00",
+     "summary": "",
+     "tags": [
+      "Consultation",
+      "AI"
+     ],
+     "countries": [
+      "Thailand"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
      "title": "Thailand Military Unveils 11 Social Media Rules and AI Security Ban - thailandai.news",
      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1Md1pkUU9nM0NLQUE1dEZ2YTFySHNya0p6VnVvM3ljX2J6M1ZCVTNneXVqa2lTWVI0NVFR?oc=5",
      "source": "Howl.Link",
      "published": "2026-12-17T12:50:47+00:00",
+     "summary": "",
+     "tags": [
+      "AI"
+     ],
+     "countries": [
+      "Thailand"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
+     "title": "Thailand’s AI Strategy, Quantum Plans, and Cryptography Risks",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PWlgtNGNlZGE3ZmtpaXdOYmFGZUFwQVlIMC1OUnNUNWlBSlRteUpvLVNwODRrTWdEcGhHMmZMWFRFOHhaLXRDaVU3aFlzNi1nZkkySm5kRjY1U3pVanNwVEt0eTkyMUU?oc=5",
+     "source": "Chiang Rai Times",
+     "published": "2026-12-16T21:42:58+00:00",
      "summary": "",
      "tags": [
       "AI"
@@ -330,21 +346,6 @@
      "closes": null
     },
     {
-     "title": "Philippine privacy regulator eyes wider review to ease compliance burdens",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQnpQR3NCZUtlYTBubW0zOTVzejdiVTFic0t4eDhTU2RCU2lMYWE1UGJlNzFXU3VLLWYwcktfYVBNejZsRUU0QXptZ0l2Z3hORjRCUEpvUDBreFh2R2dUWk1iZnRtRHhGY0VTM2VYYTcxNENpMlIwVlk1S29VOXlVazduZUtvUzlsZS04eThXenNUMThnVE9CZ0ZOTEVpX0JDM01jdGF2LUdFek1JbHVBdkpaX2t4Rk1CaVphZTJBX2JsM3dub1pBeTcxVWJVMXA4VWk1TtIBWkFVX3lxTFBHTlJGX0NGUFlHSGp1aTRrN0Y4dTQ4bkNxOXhPLUpmOVJKSTJNVDB5MVc4UV9ZWGxEX0JsUktHeVhZMU5PVWpuV2FXbUJkd2xqVGFvT29la1dqZw?oc=5",
-     "source": "MLex",
-     "published": "2026-12-18T04:05:01+00:00",
-     "summary": "",
-     "tags": [
-      "Data protection"
-     ],
-     "countries": [
-      "Philippines"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
      "title": "How Filipino internet users pushed back against the Discord platform ban",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOemkxTzRyV1BDZWk5ZC1jSjd4RWs4bjhTdlVBRHg4WW5WVGNjUGkwMmN0OHk5TXNWa2ZxX3JxQWNSVkxVUGI3YW5Qa3NCUWdjdHpwSExMZlFCWWtFUy15QWdQd2lvcG1Pc29CR29nVUVMZDlPUDBHZEFCX3dVY0d6STVSMTBtRGU5WDIyX1dXWGRaamZJbXdzMXVjZ3hyS3hydFZRb3hDUEl6SUxRVUE?oc=5",
      "source": "Global Voices",
@@ -377,25 +378,30 @@
      ],
      "also": [],
      "closes": null
-    },
-    {
-     "title": "Hanoi Law University works with French experts on the legal framework for digital government.",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMmROa1Z5TlFReWlteEVaZW9sSEktc0lDYWhBdHFLZnpSeU5NOEhzWG5kR3E0a2VJYW53R0tVQ1gtem5SbENVVWRhZTZvRE9KQmVEdjNKSEVIQjZmbEtBbXZTaHJYY3FVRXpFLUhGbmVMMXQ3XzVNOUtVam5WUjJVUWh4YzVzODJ1V0VPLUlmczlidDdjUUtvOTZKOWtSRTJPVVlyNGl3MUo1blh5YXI1UGNfSGkyUDJ5RXgw?oc=5",
-     "source": "Vietnam.vn",
-     "published": "2026-12-16T10:55:34+00:00",
-     "summary": "",
-     "tags": [],
-     "countries": [
-      "Vietnam"
-     ],
-     "also": [],
-     "closes": null
     }
    ]
   },
   {
    "name": "Australia",
    "stories": [
+    {
+     "title": "Australia investigates cyberattack on Home Affairs dept",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5FcGRuUHZyZC0wd1A0dTdha0pHTENGSzUwWGdTUlNOcmNzbVpIOEIzZGRHWk10ODFkUE5zRjRfTmFnSS1VbTdoX0JmaXRGQzVJMG5YeGxhV3BxYnkz?oc=5",
+     "source": "en.bd-pratidin.com",
+     "published": "2026-12-20T19:05:36+00:00",
+     "summary": "",
+     "tags": [
+      "Enforcement"
+     ],
+     "countries": [
+      "Australia"
+     ],
+     "also": [
+      "Morocco World News",
+      "CGTN"
+     ],
+     "closes": null
+    },
     {
      "title": "Australia's Home Affairs probes cyber incident amid nationwide cyberattack surge",
      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWEdaMGNnLXMwV3BNUVdJMUNMb0MyODBxUUNsc2lDeE9TMi10UTJxalJrSGRMMklhekMyNFBCOXR0M2FNX2tNNm52d1RhRlJCWHJrck5iZmtueUdUa0VGTEdEYmlabEtKdzhhZk9QTjU4Y29NbnVFblJ3cnhQSVlHZTEzQlBSaDFPd0dKN3htdUZHSXZDWmNnUTVtQy1qNDhPdnRrVzhEWWN3Y3ozQlJ3S0hIOW1vZmMtTWhPYlF3aw?oc=5",
@@ -411,23 +417,6 @@
      "also": [
       "Türkiye Today",
       "News of Bahrain"
-     ],
-     "closes": null
-    },
-    {
-     "title": "Australia Investigates Home Affairs Cyberattack Amid National Breaches",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaTHFfcnFIVnhKQ0dLa3BpVDg3UE1BM3dMMllaZGdLdjZqelZ3QWJjU0ZWMTJjQzBKd0p5d1pCV251bnJibVpsamppMTN6NUZtWGZlb3ZXZUZJZUgxcjF4SW9BYTVZajNM?oc=5",
-     "source": "cwibc.co.id",
-     "published": "2026-12-20T11:10:03+00:00",
-     "summary": "",
-     "tags": [
-      "Enforcement"
-     ],
-     "countries": [
-      "Australia"
-     ],
-     "also": [
-      "en.bd-pratidin.com"
      ],
      "closes": null
     },
@@ -481,9 +470,9 @@
     },
     {
      "title": "CA Ranu Gupta Leads DPDP Act Masterclass at WOFA 2026; SARC & DataSurity Highlight Practical Roadmap for Data Protection Compliance",
-     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPOTJPdmxHVTdEZ3F2T2JURDVkRlYxWHJxVGRYYU9aY0xQYW5ZdmJDSnVWR21zOVdHdnZYZXdfaWNvYnJrTmxFY1JmcW45Q2hPYUNyTF9SRlllYTg3dXpSZ2pYMjQzeHY2aW1NeDREUWRvQUJlSUkyMTRPbVU2SXZBMFNtcE5PcWVzN1E0LVZUdHZRMHFCajFaREd0X3pxUU9KNjNCVWg1R2EzTUpOYUdOVzVtTnBPQm44Mkc2VXB2VnlJaFQtVXpPWkZ0bk5FZGJqOGpkaDRxc1lyTXhNUk1EcEhpMDJBTmdoN2Q2N2Q2YWx5eEZwcl9LaW95b9IBgAJBVV95cUxOV1VoNGVtRGhxeEE4cDhDd3BJYjBtVG1Dd2hvMktmZWYxdzBobGgzRWJqZEdYa05mX3dkN0tzQ3dOeEttc1pnTzRXQU5leGE4aW9uSnUxYWwzWWhqS1JfQWEwVC1yQXp6NnpPeDlTUUM0bTBfSEpFdGpoQnNTSi0yckZMSkV5dEtfQXR0d3BvLXdPLTVoVE15Qnc3R1Jmd0Vwd1VaRVZIUU1EX1U3dUt3T3gzTzhhUndZSWpGQ09BeXRONXBYajJCejNqd0pKQlY2RkIzMFdEaHR3NHlZYi1BdDJiQmtUSUlqNVlSZlFhTnNwZk1iUVdORkYyQVpXc3Y3?oc=5",
-     "source": "TheWire.in",
-     "published": "2026-12-17T11:13:58+00:00",
+     "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPZGtvOFY2d20tQUtmbWVvYkJGU2xjMXV3N0RVSWR4RVBQeTlSUHU1emhYYTB2Nkw4UzJQeWRySEJvTmlCVVNNVGdWRno1Yk1BOFdXaHA1Ql9VVTFtSjRpVXlBWlBlQ3JtZVZoWU84dllNLTZhcUI3b3hUcXhEMVNQdnc1UXRqcXNEb2Z4V0hVejBZVlFiRklrWDVtUzhnOHRmWGhQRS1HSTc3LXR1aF9MdmdCb19wMlFfWU5aelRWRW5nNjNlMFZqTkViZVZDa25ZMXg2R01pVFVUTG9DbUNOMkhWa3BXYm9WTGE2LW9rLWxKU1ptV2czNXVrSDF3Q3hPYlN6Yl8zbw?oc=5",
+     "source": "Press Trust of India",
+     "published": "2026-12-17T14:22:47+00:00",
      "summary": "",
      "tags": [
       "Data protection"
@@ -491,7 +480,9 @@
      "countries": [
       "India"
      ],
-     "also": [],
+     "also": [
+      "TheWire.in"
+     ],
      "closes": null
     },
     {
@@ -508,10 +499,25 @@
      "closes": null
     },
     {
-     "title": "Indian govt should accelerate DPDP Act implementation as data threats to biz grow globally Acronis chief",
-     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPVzQ2aHRNRVlPajFaRTRfY2FqeVBWQlNJS1N2OHhEZG9FS2hFQlRJaDgyMmhzV1ZuRXZ3Mld2aERCa1ozREZXM3g2emN1cTQxVHVzUEpoR0xkY1FsYXBmcDItNGZVTU9oeHhOZXd3OGFLVWlONXotRDVYckNnZEVDaG9mdVg0WEpMSGNtWG1wZUw4d0MyS0RIY2lnRG1oNGtBUllmcW5fLUlHZkUzU01nQWdFVlJXLWhISkptNDJKMWtrM3RfdzJXZWZqMURieU5vSGdDNnJDdmFwN0I0Q3Z5Q2JEWTljZlJTaHF1R1pOdkV0QmpYQnRFdmFFN2hjQdIB_gFBVV95cUxPVzQ2aHRNRVlPajFaRTRfY2FqeVBWQlNJS1N2OHhEZG9FS2hFQlRJaDgyMmhzV1ZuRXZ3Mld2aERCa1ozREZXM3g2emN1cTQxVHVzUEpoR0xkY1FsYXBmcDItNGZVTU9oeHhOZXd3OGFLVWlONXotRDVYckNnZEVDaG9mdVg0WEpMSGNtWG1wZUw4d0MyS0RIY2lnRG1oNGtBUllmcW5fLUlHZkUzU01nQWdFVlJXLWhISkptNDJKMWtrM3RfdzJXZWZqMURieU5vSGdDNnJDdmFwN0I0Q3Z5Q2JEWTljZlJTaHF1R1pOdkV0QmpYQnRFdmFFN2hjQQ?oc=5",
-     "source": "The Week",
-     "published": "2026-12-16T12:15:10+00:00",
+     "title": "DPDP kids' ad ban from 13 May 2027: Data Protection Board still has no members",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRW1aejVNckZjTElicE1TUW1QdVB5cS1xMllFRGV1eldXRUV3TlVtT2owczdhOF96Rk1ma1VVdDZjb0xQRndETXVlOWJRNzNwODQ5OFdYbGE1dXE2VDhjQnREYnVmRVhQZ0diTlFrUFJ0TU5EZWFxTTR2SUF5d1A5cmZUQUxvU3k4N0xxMEhFQjZRTXRpdHhZRWc4Zlc1TGtXUFRqcl9RVUF4RmYxc0lVQmtlZkswUklBYlpybdIBvAFBVV95cUxQRW1aejVNckZjTElicE1TUW1QdVB5cS1xMllFRGV1eldXRUV3TlVtT2owczdhOF96Rk1ma1VVdDZjb0xQRndETXVlOWJRNzNwODQ5OFdYbGE1dXE2VDhjQnREYnVmRVhQZ0diTlFrUFJ0TU5EZWFxTTR2SUF5d1A5cmZUQUxvU3k4N0xxMEhFQjZRTXRpdHhZRWc4Zlc1TGtXUFRqcl9RVUF4RmYxc0lVQmtlZkswUklBYlpybQ?oc=5",
+     "source": "BMI",
+     "published": "2026-12-17T03:20:50+00:00",
+     "summary": "",
+     "tags": [
+      "Data protection"
+     ],
+     "countries": [
+      "India"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
+     "title": "Acronis Urges Faster DPDP Act Implementation Amid Rising Cyber Threats",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQjJBcWZBTkhGMWRxdlpWczlkM0ZRdC1uZURhXzMxVXFUM0dLczRuZU9ZU0ZOV3NOUDltOEY5bGoxVllhX2xhSFZuUWNGLUlMMFJzOFpWUjVkLS0yZmF3SDRlSTdfMDNQLUU5Ml9PLXVtbVplQXBFMmtDYnp2UDZYU1N5VmpMLUJUeHdpUldLcTFWZERZTy1zRGJfaGw4VGcyWlZ2cjR2OU5OMFVWLTVXMEJzMXlSdC1CeVIyV09UONIBxAFBVV95cUxPZUFPbDJVQUgxOC13dzBwVXpsRDBfS3Z6RFFQb1hodkRQeWFpRGY4aDdaOURNVld0UnRoLWpsbjN2MFVmVHNLQ2F0RlY2RnRWeld6S29oVkg2cGRkTjdDc2VITWZCdlRNemtBMDdMMjczbnMwdGxNNU5hMlM4YXB5bzdfWThESUk0czhCOE1ucVRINDl1LWM2aDhoNVlVeUszeE83aUh1M0w0ZjlyaTBINE1JNlpVc2xHOUVCYkdqT0licWR0?oc=5",
+     "source": "Rediff Money",
+     "published": "2026-12-16T12:15:53+00:00",
      "summary": "",
      "tags": [
       "Data protection"
@@ -520,7 +526,7 @@
       "India"
      ],
      "also": [
-      "Rediff MoneyWiz",
+      "The Week",
       "Livemint"
      ],
      "closes": null
@@ -590,6 +596,34 @@
   {
    "name": "Regional & Global Bodies",
    "stories": [
+    {
+     "title": "Defa has been signed. Now Asean must make its digital rules work together",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOS2ZIVzRnZHVJUkYzMHB4UnpzTHNpb3lTN0xyeExLRG9rQ1d3Mzl2eWR4d1NCR09xakhTOXZyY2x4TXYxMGp5bndCTW9lSFVZeTIxVXF5UlhUbV96N3NPNUM1Z2ZFeGw3a0pUbFF0bFRoVVRjbnBtUXdIaDFMemFza0N1cDdhUk13aEtOWkxFaVhIeWNCM0pYOEhLU0p6Mk9yY0ZtZjVoR1dtcHFvYTF3Tm9OcTF6dkdXbjRjUDd3QQ?oc=5",
+     "source": "The Business Times",
+     "published": "2026-12-20T23:00:00+00:00",
+     "summary": "",
+     "tags": [],
+     "countries": [
+      "ASEAN"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
+     "title": "Indonesia urges inclusive AI cooperation among WAICO members",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUmRidThONm1WZlpDeVJKTHlqUGZKWEZrZG1WTVdmZkZCTlNlX3I3WEwydGRhYnkwZ0t1T3ZPOXQyT00teWVTcHdmRlMwSzhCa1FpS19rMnRreTRSbUFTal9palVHenU1TEV3VGYxTTVhZ2c4RkxUenpIYlVndGtONlJxaFQtX2lQV0lsZmltNGM0MVU0NWNVdW8tSnNKdVnSAaQBQVVfeXFMTlhOVHRSTm14WjlEWVBnZmVKYlBwSWZzWWFackdLYXRyS2d1R3FQYWJNZWNJbXRuLUdLeW9wLXNpczZqU1pMd2xQUVRWVWc5dWc5MlJfQXY3RGxWNWVlTV9OcFJyR2dZaE5aSGR4bllidk1ucFV0dDA0b3dvbEU4N3htN0lUT3V3TFhKYTFmNTUzdGxTZ3JTQTZ1MjBXOFdCS0F3U3I?oc=5",
+     "source": "ANTARA News",
+     "published": "2026-12-20T16:08:11+00:00",
+     "summary": "",
+     "tags": [
+      "AI"
+     ],
+     "countries": [
+      "Indonesia"
+     ],
+     "also": [],
+     "closes": null
+    },
     {
      "title": "Malaysia needs a national strategy to counter cyber threats",
      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaFJMXzF3OWhYZDItazVVSHdfRzBuR1NDZGRDMjAtQzNocXRLWjJURmhLT21QRFRzRkZvRnlqcGdWYmZhS0ZRQS1iWjlUVVRRbENLVEM3cGxSZ2NUdlFSNTNvbEtmbXp3eXBBNlFyUldpdW4yUTExa19RdGJONjFtQVA0RzYwYWNOZHpUc2pFUmdqMUMxUURMSkZnX2FWVVhjVUFGSmdJNmlJRzJQVklHRkExalFjMmw3VnVEb0p3?oc=5",
@@ -670,21 +704,6 @@
       "AI"
      ],
      "countries": [],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "Australian prime minister urges human control of AI amid wave of cyberattacks",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUlJlRjVGMTJfVVdyT2g4UnQ0X0JVRTJKLWgzLWFDSjA2Y0hEZU1UZzBNekNvX0w1VVpYdXQxbEp2Yzh2dERJMl8zd18xRThoNUJ4elh3RDZ4RzBIQWd4MEdWbUt6SnN0WEJHYWpTanVFSzBENFlMWkZsaHF2dHpnSkNuWlFiUWtZWjlfdF9FQnNZekVCRnFGcFpBU1I1RG0yNzB2RFVTSmY3N1JoZ3pHMmgxV2plVVhXVjZ2YWF2aGZzZk5P?oc=5",
-     "source": "Reuters",
-     "published": "2026-12-13T23:29:00+00:00",
-     "summary": "",
-     "tags": [
-      "AI"
-     ],
-     "countries": [
-      "Australia"
-     ],
      "also": [],
      "closes": null
     }
