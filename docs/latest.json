@@ -1,9 +1,55 @@
 {
- "generated": "2026-12-22T16:39:51+00:00",
+ "generated": "2026-12-23T03:16:37+00:00",
  "sections": [
   {
    "name": "Financial Sector",
    "stories": [
+    {
+     "title": "RBI, banks discuss standard SMS alerts and OTPs against fraud",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMHZwVTE4Q0RMc3pSSTY0VXNTb3ZiNTBINWtnVnVPNFd3SjgwNzNPVXFLRVB0U1gzbE1WRjhaZnZVb2c2Uklra2VMUVNSV0haMmxXSS0tN3JwY05rTlloWDFZZFNHQ0VteHhNckc3OXRvYnVLc2kzVnI0NUstSGFlVVVzUnNCTkVfaEFyQjI4eTdJQU90bmhyUXVmUzdJdmlFdFEyRmFLSHlKQ0Yy?oc=5",
+     "source": "NewsBytes",
+     "published": "2026-12-22T19:49:11+00:00",
+     "summary": "",
+     "tags": [
+      "Finance",
+      "Scams & fraud"
+     ],
+     "countries": [
+      "India"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
+     "title": "Top business stories: Markets under pressure, SEBI's regulatory reset and cyber risks",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLXdEUk1hRGJORm1TVGJfbmVMQVZWcEFKQkVlQmNzRnpPU09mMUlzYjdKTXhNTWJVMTJCNElscE9PX3RkUmpoQkc5VlgzeGgyWEFNNURQVWhRamhCbzFNajNvVm91T2NvLUwyMThSb0tFMW84TlU4MFZJbHlBU1A3S2wzSDUtZG5xbVBYN2M2ZHdYVHVjZVQ4UUdJTnZvZUIzMkk3U1NBcWRuRnRlRGdfOGxYSGhjWnPSAbwBQVVfeXFMTnlQOWZEXzdYS0U4OHFWVUJZd2VUNXlJTmVLbkI0c3BVSWNuc0JqT0RjcGNZWDlZQl9JVWh0UFA3Vm9CVjVucnVFVDZXQnJRNUs4Nm8yeFdnQ1djdURxSTZBMEdDQ0YwY20xaEVnNFZ0bm1WVjNtS1YzQUd0SjJaZ2trWDMzYnV2NjM3Sjc4X2Q5RTIzZVQ1T01hdHdtamVlTWpHRkIwZmJTeW1SUzlLWXUtRnZkcDRzUS1fUFg?oc=5",
+     "source": "CNBC TV18",
+     "published": "2026-12-22T18:03:50+00:00",
+     "summary": "",
+     "tags": [
+      "Finance"
+     ],
+     "countries": [
+      "India"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
+     "title": "Sebi Prioritizes Cybersecurity, Reviews Disclosure Rules",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSDFvRTNaakdFZGI3SV8yR1VMMEpRa042ZXB0UDREUmdSX0VQcXV0djQ1MnYtX2xuSHZkRVFsOVl0aGd0Zk4tbGUzelY4MzV4UjN0R1dZLXZlOUI1TUd0UmpBeG1Cb3hXenFnN3ZfWHJDUVlHa3lLOXBSdU5QM2RlVjYySEZLUFpYSjR2Z2hna1JaR05VeVdsM3FLSENxbzl6OGJISnNWZVJzcFHSAbABQVVfeXFMTThLZmdpTlRDZ0t6ZTZPaEdiRlhwelIxSkNnTXRqS0UwUzFIVG5LbG5PaGVLcU9sa2wtZmMxQzl1TjgwaE5URE9NX0hEaFJlYVJ5d0tjYVB3NEYtN1ZyS1VXVUxGTHI5YXZWeElURE1kMFg1RVlucHVHdmJydEFWdUliSHZXRV90bmk2bnBQUkJyaU13RV9kdDlPdlRiQXRsQlV3cHFHaFY5emxsX0RnWkM?oc=5",
+     "source": "Rediff Money",
+     "published": "2026-12-22T15:50:28+00:00",
+     "summary": "",
+     "tags": [
+      "Finance"
+     ],
+     "countries": [
+      "India"
+     ],
+     "also": [],
+     "closes": null
+    },
     {
      "title": "Delhi HC Aadhaar Fraud Case: UIDAI notice, RBI meeting and next hearing",
      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOVhjcG0wb0NVZksyczBMVERrQlJ1cURlMjJ5TWNtVFF6RGtSSkhlWUVKcEJyYW96LXVzRTZVaHYyMW1jOUJRY0RldzVPOHlVd1lFT1U2TlJJbzNRM1duU2hwaXRndW1uam9UNnFkSG5MZFZucDZUVTJZREpoTW5ZSGpBS3QzTjJoUDloTE5qcElfWDFIUDdXb3ZWLXhJZ3ktTEkwWl9pNUY3bXJjUS1j?oc=5",
@@ -106,6 +152,21 @@
      "closes": null
     },
     {
+     "title": "HKMA Reportedly Orders Renewed Cyber Checks Across Hong Kong Banks",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeVR4eTF6VUdtbG9TOVlTSEdTbmlQdDZ1VG1VNm5ONVoxLXJXQUZyRVgwRmZMWlh6NjE5S01UaEhHTG5UcmtBR1BqQ1dla3R4UXNiX1hUR1dLdVVnTHBLVWdUcDBfRzFORkc3ZUhFQ2g5WlpsNzJ1bnEwUklCWl9MeGxLbjY2YkU?oc=5",
+     "source": "Fintech News Hong Kong",
+     "published": "2026-12-21T02:52:12+00:00",
+     "summary": "",
+     "tags": [
+      "Finance"
+     ],
+     "countries": [
+      "Hong Kong"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
      "title": "RBI Fines 14 Banks ₹6.62 Cr Over Digital Fraud, KYC Lapses",
      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xaklsRmdsMTQ5Ymt0NzR3SkFidnZkOFRTb1lsd3NadjBSdDRlWFhlcFJmRDlUUDY3bF9rRXdCc09MNjhfRDFWS202c213bTg3Zk0xMmpFMUtLTVlvUHJzbE9jbUxKWFVPV2oxQ2Fkcw?oc=5",
      "source": "Elets BFSI",
@@ -152,27 +213,27 @@
      ],
      "also": [],
      "closes": null
-    },
-    {
-     "title": "​SEBI tightens rules for gold and silver vault managers, mandates cyberattack insurance",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPY1JTNGhmOF9vQUFTUzlOZ2RRYW9RMnhWcFhPRWQ5azl3ZDBQb0pFRUk5aXBoME9jRVN4RkZUQkRzM3F4SWxKVFMwbGJDaHlFeFlaY19GRk82MUhFN2FaOFdsVzB2cFlRY3BuX0tRWjZncmg2dTQ1d0ZRakRhYUgyQjFPT285bXdPSlFvWlViRWJWQXFtbDh6SVhrWE5jLWlFaXZ6M1EwOA?oc=5",
-     "source": "The 420.in",
-     "published": "2026-12-18T02:17:29+00:00",
-     "summary": "",
-     "tags": [
-      "Finance"
-     ],
-     "countries": [
-      "India"
-     ],
-     "also": [],
-     "closes": null
     }
    ]
   },
   {
    "name": "Malaysia",
    "stories": [
+    {
+     "title": "Malaysia mandates 12 cybersecurity measures as national threat level rises",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNb0Z3dTIzNTg3dHAyRXQwc0I0aEQ4ZjhoUjRIdkZYMVBiOEJLRFZ3SGhHT0hiRzdtbmhtWTJ6MHhOaHhEbS1XR2U1Z2xPcG9LMGl0Q1dsNHVCTlFrdk45UURCa2JOY1dUT1BScVZyQVFKdGNJOWJxOUNfYXlnNEVxampiNTNTWUc3bTdzRUZXcFdRZ0pkdy10eFhlYm5FdHJqRGtuc3lsMGdhQ0lIa19zbGJCRk1lNWRaT18wRTdhZ0hqMDhzRHluYl9FallUeU5pVWEzT3NWcmNrQQ?oc=5",
+     "source": "ET CIO SEA",
+     "published": "2026-12-22T16:16:41+00:00",
+     "summary": "",
+     "tags": [],
+     "countries": [
+      "Malaysia"
+     ],
+     "also": [
+      "Malay Mail"
+     ],
+     "closes": null
+    },
     {
      "title": "Nacsa orders 12 measures as Malaysia prepares to raise cyber threat alert",
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOWQydkJOSC00djA0YmxiQlYtdGJrYlJMY3paZUNKd1h6RDIyUk42YzY3OTZUbW1mTzZZQVZOZHVLRHFMTFhMWTY1WGt3YkpJc1lnMGc5aGhzLVdRSWktZUw1Q3JRT2w0SEdrckhEdFMtc2ViMnBqUzdaLWpBN2JGdWNKY1ExR2xPRE51WEVqN3lVcWlDMWVuYVNvdk83RFBYSEU4T08zcW1DLTZpUmhLZWZMTDJQSFRxS1HSAb8BQVVfeXFMTnVOcDJkaHhzVXVVTXJiRUduRGd3dGFTeTlqMUR6aXNBVnhUNGM0a3M3OFFTT2ZtYmtrVmVHb2RMeG1ZRENXbHFSSzE2Z05GTnl1bV84VkhNQ1hUT2tCQWV1X19mZXJ4b19kZW5RSVBmTnFlbS1UNWI2WU90YjhBZnJPbENpMm5oOUFOVUVfbWRQaHEydkJUQzR5dlJkU2xvWFY2MFc5a01Jc2RNREQzVEdkeDhFMWZGRHdwTllNQTA?oc=5",
@@ -184,7 +245,6 @@
       "Malaysia"
      ],
      "also": [
-      "Malay Mail",
       "The Sun Malaysia",
       "Newswav"
      ],
@@ -237,21 +297,6 @@
      "closes": null
     },
     {
-     "title": "Australian journalist seeks Thai rights probe over detention in MCMC case",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaWFoeGlQZWQwUW9XTVZpVV9mMjlueVpqWFBacWVIeDJvYlMzQm5hbzY5Q3U1eFduWlpPUnpFZkdBZElyZWJqYUEyeElQT1pEMnI0aUtWNDRfXzBiUmVra255b0dJMDF6dml0Q0FhQ3dLM0xnWDN6X1JEQ2ZGRWhCbE0tMFJnanpIaVU2Mlp2VXFicGwwcGRneXp0VkJQZ2dValJrWFIxZk44LXIzTlVWd01OVURYdDdoQlBOMg?oc=5",
-     "source": "The Vibes",
-     "published": "2026-12-18T08:00:00+00:00",
-     "summary": "",
-     "tags": [
-      "Enforcement"
-     ],
-     "countries": [
-      "Malaysia"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
      "title": "Malaysia tightens online safety rules as MCMC prepares social media age-verification audits",
      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRVdCNmx6MEhFcVBFdEtJY1pqd3VmZXBGRk9DaTFZd0l0RGFJWVk4UTM5VzNtZUd3SDUzM0o4N2Q4bVNlNDJmdUd2dlctazBxYWd4WF9BX3dfTjRyZjRCSlhUMmlqSW5NTTVLR3RhQVhocHV6MEJQZUw3bjBoSFdpbm9hVW9ZeG1JUk8zOWhwQXpNNGZ4QVozY180MHZzN2ZCWnhTMmhtQmh0TThYZG4xdmRMS3BBdDBIU1pJ?oc=5",
      "source": "marketech apac",
@@ -284,19 +329,6 @@
   {
    "name": "Singapore",
    "stories": [
-    {
-     "title": "Indonesia, Malaysia and Singapore strengthen cooperation on child online safety",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56SDMzSllKU1U3T2dsWHV1X3hpRm9MRzlrU0dxbDkxTVp0aFRwQ3hMdXlSNnB3N0E2dC1lUHE4WXN0anpfWC1uSkJPb3c1MWlHdjFWc3pENEpvd9IBWkFVX3lxTE56SDMzSllKU1U3T2dsWHV1X3hpRm9MRzlrU0dxbDkxTVp0aFRwQ3hMdXlSNnB3N0E2dC1lUHE4WXN0anpfWC1uSkJPb3c1MWlHdjFWc3pENEpvdw?oc=5",
-     "source": "MLex",
-     "published": "2026-12-17T04:35:00+00:00",
-     "summary": "",
-     "tags": [],
-     "countries": [
-      "Singapore"
-     ],
-     "also": [],
-     "closes": null
-    },
     {
      "title": "Data breaches: Stronger enforcement if organisations do not protect personal data, says PDPC",
      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPanZxWEtKMjViTVFyWnlaTlFLajJ5MW9GNmM2TVZkWGJfNXZoZTN5STFFWVpYLTRfaUJSYVJmTFNCeU1ZUk1wSTRiVlpDZ0RFZ3ZDcXJSQ191aElxMXRla1FEekw3ZndLVTUxYjV0NEN4dHZjZG4ycXhWQ0VBd2UxNkkxVUNpY3otWm00QzVETzhZUF9qOVgzT3ktWHNqS3RnVEsyNTViM2o2YjZWU05Udy1xbUNwT0tRVy1RVy1tM2tlYTRJMkVCcUhnLXZsQlRtakE?oc=5",
@@ -345,18 +377,23 @@
      ],
      "also": [],
      "closes": null
-    },
+    }
+   ]
+  },
+  {
+   "name": "Thailand",
+   "stories": [
     {
-     "title": "Komdigi calls for strict AI regulation in Islamic finance",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ0VBdkp1ZEZQZzNwXzdjT0JZODNVWGV4Y090VkhKYmVSNjBJWkt2cExnZlBHc05NODNrYVVKMmZDNU5LRzZvdnlMYUhPWm14MXl4NXpJdm5ycEgtTEM5S2xSZHUzREJtTVFpS1J1cTg0VUp0VHJXMVRRNDBjdXNGUGVQaldZNXFXQWJpOXMwQXQwVTBxckROUGtsQUd4bW8?oc=5",
-     "source": "IDNFinancials",
-     "published": "2026-12-16T05:50:00+00:00",
+     "title": "Thailand’s DE Ministry moves to tighten e-commerce fee transparency under new platform bill",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdlJwMEp5c3UydlpTVnM2Nzk0TmtiWVlqY3d3VnQxWjBxRHhKX0ZzN1BXRGhZbFE5dzNlemNsRDBGMXBST3FYYUZ5cDUzZUFLQW9BM1BQd3Q5dmdrLVFxWEdxWnI0dGs1N2xPTW1tY2xWMWRXRDV4WFRHTDdVcFk3SXRBXzEwLW5iS3kwc0g3NXNnYXlnTi1VRGNzTDljdF9odThJNC1uY1o2SHJWeXEwNWdNTmNyQ0RGTkE?oc=5",
+     "source": "marketech apac",
+     "published": "2026-12-16T12:02:28+00:00",
      "summary": "",
      "tags": [
-      "AI"
+      "New law"
      ],
      "countries": [
-      "Indonesia"
+      "Thailand"
      ],
      "also": [],
      "closes": null
@@ -364,12 +401,22 @@
    ]
   },
   {
-   "name": "Thailand",
-   "stories": []
-  },
-  {
    "name": "Philippines",
-   "stories": []
+   "stories": [
+    {
+     "title": "Philippines strengthens cyber defense cooperation with European partners",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRnoybFZOb0ZvUWlKcWtjR2k1SWpxZnhJRjJGOENwOWJTSTRXWHA3YmJoR054MWZBU2ZZdWxfUVotbDZfaWZnbm9ld3hyc0ZaYXZTcElCLWVBZC1xcl90Q200VzFmdWhGZk9qTjBnTXI2cGJkWGdYa196RE4xb1dCTms1Nl9lMTByc0pidHFqV3F3V1FMaWVyXzRvNkNMZEFySVpV?oc=5",
+     "source": "thechronicle.com.ph",
+     "published": "2026-12-20T07:19:42+00:00",
+     "summary": "",
+     "tags": [],
+     "countries": [
+      "Philippines"
+     ],
+     "also": [],
+     "closes": null
+    }
+   ]
   },
   {
    "name": "Vietnam",
@@ -424,6 +471,7 @@
      ],
      "also": [
       "News of Bahrain",
+      "Agenzia Nova",
       "CGTN"
      ],
      "closes": null
@@ -507,14 +555,12 @@
      "closes": null
     },
     {
-     "title": "DPDP 2027: Is Your Cybersecurity Ready to Stand Up to Regulatory Scrutiny?",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRlJhTEcwYTRsT1NvRm0tdThDakRDNElIc25zMlRKSTBRTldvdE9IZ2Y2Q1JtR3R5aEZhSndnRVg4dVNEVzRmMU5NaE5hTlYyLVZYanJ2OTJoZDBSYUQ5VEotbFNvLTBPVlBmOXFveGdNYmUycDhSUHFISnE0T2FEd0hTWUJPdjBNWUpJX1l2N1FkbFNTdEFYVThtb2szNzNxRkdYbjc0Y1dqbXdGV0HSAbMBQVVfeXFMT1dHQ0hRSEQ5Xzg4S1JzVWE1TDNoOEl2MFhza0ZHYVkxZE8zTzV5cWdwRlJrSlphVXhPdlhUZEFYRDI3WXQwdTBhWkx0eVZwWkQ2Q3VkeFAzY1M4S1dIdE5tbEZTckQ2UWRnek94dHlqMGVPTWFGX3A3RnJBYWhjVHNlUGI0bHdxeThFNkI2dFFRX2t5S3RpcjVyVWoxX1lQMU9ETnlKZ0djd09fSVB5d3FYTEk?oc=5",
-     "source": "ThePrint",
-     "published": "2026-12-18T12:52:30+00:00",
+     "title": "Cyber Security Innovation Challenge (CSIC) 2.0 Launched by Ministry of Electronics and Information Technology (MeitY)",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9lc0dBUXR6UW16LTBLTUF6cG9fX25QclQ0QUk4WU5pRUhLZmJYSXJRaWFKX0tvRS1ER1BFcWZaOTdYdGlhU0d6c2RpQlNtWFpxUlVwc2hjbExoSHZxWXJFd3MxNnBwbnVp?oc=5",
+     "source": "Press Information Bureau",
+     "published": "2026-12-18T08:05:00+00:00",
      "summary": "",
-     "tags": [
-      "Data protection"
-     ],
+     "tags": [],
      "countries": [
       "India"
      ],
@@ -522,12 +568,14 @@
      "closes": null
     },
     {
-     "title": "Cyber Security Innovation Challenge (CSIC) 2.0 Launched by Ministry of Electronics and Information Technology (MeitY)",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9lc0dBUXR6UW16LTBLTUF6cG9fX25QclQ0QUk4WU5pRUhLZmJYSXJRaWFKX0tvRS1ER1BFcWZaOTdYdGlhU0d6c2RpQlNtWFpxUlVwc2hjbExoSHZxWXJFd3MxNnBwbnVp?oc=5",
-     "source": "Press Information Bureau",
-     "published": "2026-12-18T08:05:00+00:00",
+     "title": "No extension beyond May 2027 for Digital Personal Data Protection compliance: IT secretary | India News",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxON0VfZGtHaEV0Yzh3aXdEVFp0UHlWLWxrNkhnUDhtRGFNcHlFcGZGczgzb1prY29uanpTZjFaSUNRYkdWMndTUzI2NEQ5cUZuaDlpYmRZOGJNN0xVX1VQbFp6SXFWcHhGNjBSdEM0NGVUOXBEZGJzODJHLUpkdUhlM2Rna1hMU2QxcTBDSGlucFJuT2tBeHJwdkNxX3ZqVUZ6RE9QcGpUUHY0NTcwNFo2VWpRblA5MVdoWTBOdjlKaGZvWV9pdFRVbdIBzgFBVV95cUxOM2FsODFCOFR6bEJaLTZQWW5wRDRsQkx0TXFSVWNLMDVCaWpiVWozQXZOcHhfYm1YOWR1Wk9wQXQxbXJYcUZkdXFrVkt3cUsweXZvaW55SGFnR0o3RHlOeFJlODY0eDk1YW93NENQckdyR2dmY3ZOeGlBd3FSSHJ1eXpYYjlhLW9rcXFHZlM0QW1VSmpHZWNrd2p6aHlnYUVnbmtzWUF0aU5tbGNCNG5keHhiWTdNRDh1eVpkck1ETVpXR240b0hmRmFwU2ZJQQ?oc=5",
+     "source": "Hindustan Times",
+     "published": "2026-12-18T02:38:57+00:00",
      "summary": "",
-     "tags": [],
+     "tags": [
+      "Data protection"
+     ],
      "countries": [
       "India"
      ],
@@ -554,6 +602,19 @@
   {
    "name": "Regional & Global Bodies",
    "stories": [
+    {
+     "title": "Operationalizing Regional AI Cooperation in Southeast Asia",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUkdmOUE1VjZNeGJ3OVliMkgxOEFBeWl6M3lvWTNMS1pnTEY1emtVeWVzcDB4TjFSQzFiZ0ZWcjR5NGtVRVhzTEt1U3NsUUtqVjliRWNyVjQ0NTl4X2lkSnh1bTJ1UDRNSUpPVnVobmVhTmFiU1B4Q0hmak5HM1dmUWQyOXU4TTh2OHVZaUg4MVphUzQ2eURfYndWZ1J4ZFRaNldEMEtsZXJiQQ?oc=5",
+     "source": "Georgetown Journal of International Affairs",
+     "published": "2026-12-22T20:35:31+00:00",
+     "summary": "",
+     "tags": [
+      "AI"
+     ],
+     "countries": [],
+     "also": [],
+     "closes": null
+    },
     {
      "title": "ITU sees potential for expanded AI cooperation with Azerbaijan",
      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUmFDeVBLbUR4UVFPdGdsQXBaV2NiMi1pRko2NmJpWUFTNkQ2Nk15TnNlVXVJZ0J5OG91RVFXU19GUXlSM01SVkgwV3RiSWJmZlRhU1Z3NGYyWEh4bXRfWm41Rld4dzJha2J1ZXJmWlYyZENjTGxWLW1lVElvRS1DMGpURGE3MzQ5bDM5TG5ERW8?oc=5",
@@ -644,6 +705,19 @@
      ],
      "countries": [
       "Thailand"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
+     "title": "Anwar, Carney discuss expanding cooperation in energy, digital economy and technology",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZXFrMnN6OGdiamF2WlZ3NVFtLS1uR0xtNmo4cmZXeGI3NW5OS3Q3dkVPa1E3c3VBbHU1T0Z1dVBIcUhyaVJnQUpETC1GeGM3eHhYTEhnSlNMZWRvXzFsS0dfdnhpVl91NGJ5ZEF5VVdoRzNCMjN6LVdLSnFnSEh4R1FiVnNnOHBWaVJaVjUtUG5xY0JUMU55dW5BaXZpamdLN1NfUVl3SjRWVExaR01LSkphbVlNUS00WUZvOGdR?oc=5",
+     "source": "The Sun Malaysia",
+     "published": "2026-12-18T00:50:50+00:00",
+     "summary": "",
+     "tags": [],
+     "countries": [
+      "Malaysia"
      ],
      "also": [],
      "closes": null
