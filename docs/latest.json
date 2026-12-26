@@ -1,9 +1,40 @@
 {
- "generated": "2026-12-25T16:29:35+00:00",
+ "generated": "2026-12-26T02:55:49+00:00",
  "sections": [
   {
    "name": "Financial Sector",
    "stories": [
+    {
+     "title": "Banks report cyber breaches; RBI rules require reporting within six hours",
+     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNV3AwekxpcnV1b3ZqQ0N1RG54cFRBN0x1bzJPb08yTXZGYzdhU1M3VkRfZTV6eWtfcHN3Ymw2U1FSNTZudHI4RHhaZzRFMGdWNzlyb2daaEhKdS1TdE5BSzk4NEQwSjhiakZYcTAzWEp0aTdteDdpWFAyVGFnVjhzd2FNdmVsTUk0YnAzTk5qUldRWFgxbTVGenNjaHJqSVYzQTM0WVpOZW1Hd0liN1J6Z1UxWU16ZUFnM2ZCcUdBUXlGLUx6TGN6cUw5UW41RlE3aHdMWXNZOHN4eDJwMTRhNlp5NC1EMDRvM0RTZTc2Wnp4ZE5acVZCMQ?oc=5",
+     "source": "Decode Civils",
+     "published": "2026-12-26T01:30:01+00:00",
+     "summary": "",
+     "tags": [
+      "Finance"
+     ],
+     "countries": [
+      "India"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
+     "title": "Fraud prevention: RBI brings 10 digital payment circulars under one regulatory framework; FASTag, UPI, QR codes covered",
+     "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPcGdxTkxHSDZERmhwRGJyR3ZPVTFtWUdja2VsOF9EQXJISGVSbVJfWXVRckI1UU5laUYwcVFGQmNmLXJOeTZucEsycmxtS3dBRmtYaGVFODUtMzVZNjVfSnVyekFvcktTbUlZbXhhTGtLZGpvbF9qNmpsNjFRekRZOXNkR0JLNzBIOTN3Y0EtQ3ZtaU1Dd0REZmxMLXFZZGxsYVpnYzFUWjlwNXlDd0RDYjJpZmdqWGh6ZkJDdmxsd05BdU5pYXRTR0Q3MWtNYzNEYXBQLTBwZ2JvTGJlazNzeXRuUXdpR0Z1eS1UUEVwV0VSNElDTTl2dEhEZXlpNEd5NWt4SGg2X28yd214Z3ZVUtIBlgJBVV95cUxNQ0VZMHhYUmpZMnJmMGVaLWlaTUlYNzhod0tqQ1ZybTNLQVdrM3k3U2lqU0JHM2JOSzc1Q2d0bFE3U0NtSTdSbkhiNjRzQlRfZFZMRDc0V1BVTVI1bmJCWF8yMGF0emRxekVBM1hzdU1jMUtkZWotNzdXcXhiRFZOYzA2UURVODVLQk1fT1BFSmc5RUpsN1NzdDVfQ0dweHVwblZYR19SdC1IUWxmdTd6b2NVd25KT1did0dpZWh1Q2xqMHJpQmJTQ2lnUGpsbjR5cjc0dWNRY0pNVzJjV0xhWEdpdDBFdmtHRV82UVFnRHg5MmhVcGY4dlhNLU9oR0Fka0Q3ZUxxM3gxUC0xLVNoOFczeEF1QQ?oc=5",
+     "source": "Livemint",
+     "published": "2026-12-25T17:17:53+00:00",
+     "summary": "",
+     "tags": [
+      "Finance",
+      "Scams & fraud"
+     ],
+     "countries": [
+      "India"
+     ],
+     "also": [],
+     "closes": null
+    },
     {
      "title": "EXPLAINED | Lose ₹50,000 to Online Fraud? From January 1, RBI’s New Rules Could Get You ₹25,000 Back",
      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcThQbFVuU20tOVZuT1RDWEs3RkMwck0xcmFTUS1sVjdSZG51MVZjRThkRlV2NXdLdFQzVE44NGtHcGthSzJPYWZjaGpQOVJOZm1SdmV6WXNncmVqdXo2U05FQjlFNXk3cE5Lbzc2WG5DU1UyMzhLNGlFOWtPOXdDSDVVbTNpNTQ3R1lGelBOWGxlaUgyME94a1JBT2xKR2QtNzFaSW1zWFBxeWk5azFQcUtzZDJDRjNjSXdZLWQ0YXZBalRBaGlZ?oc=5",
@@ -33,7 +64,9 @@
      "countries": [
       "India"
      ],
-     "also": [],
+     "also": [
+      "Outlook Money"
+     ],
      "closes": null
     },
     {
@@ -214,38 +247,6 @@
       "Enforcement"
      ],
      "countries": [],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "Top business stories: Markets under pressure, SEBI's regulatory reset and cyber risks",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLXdEUk1hRGJORm1TVGJfbmVMQVZWcEFKQkVlQmNzRnpPU09mMUlzYjdKTXhNTWJVMTJCNElscE9PX3RkUmpoQkc5VlgzeGgyWEFNNURQVWhRamhCbzFNajNvVm91T2NvLUwyMThSb0tFMW84TlU4MFZJbHlBU1A3S2wzSDUtZG5xbVBYN2M2ZHdYVHVjZVQ4UUdJTnZvZUIzMkk3U1NBcWRuRnRlRGdfOGxYSGhjWnPSAbwBQVVfeXFMTnlQOWZEXzdYS0U4OHFWVUJZd2VUNXlJTmVLbkI0c3BVSWNuc0JqT0RjcGNZWDlZQl9JVWh0UFA3Vm9CVjVucnVFVDZXQnJRNUs4Nm8yeFdnQ1djdURxSTZBMEdDQ0YwY20xaEVnNFZ0bm1WVjNtS1YzQUd0SjJaZ2trWDMzYnV2NjM3Sjc4X2Q5RTIzZVQ1T01hdHdtamVlTWpHRkIwZmJTeW1SUzlLWXUtRnZkcDRzUS1fUFg?oc=5",
-     "source": "CNBC TV18",
-     "published": "2026-12-22T18:03:50+00:00",
-     "summary": "",
-     "tags": [
-      "Finance"
-     ],
-     "countries": [
-      "India"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "OJK threatens digital finance firms with Rp25 billion fines for reporting fraud",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSzdTOGhOSjdtMVVRLWFRaGV4UG1IbXZHWnItWWROdzVlWGZNUHQzX2FwSjN1bWRURTJCQ3czR2lGa09ienRJNWdDYURWQnhnVnBONnBzQ2E5ODZ5MU1GQkFkbzFXSUVnTlp6dXdUREk5cFZNMGIwRjVKQmVNUVhjeTJuMm1LTHhtVjBPMEU4RDNIb1JNb0hPZi12REh0bG9tMFJJQUFFa3RIMjhuR1JpVWNpcTFHVGs3czhwY2lKRzV5WnlESEpsMEZ5eGtaWlhE?oc=5",
-     "source": "Indonesia Business Post",
-     "published": "2026-12-22T09:40:04+00:00",
-     "summary": "",
-     "tags": [
-      "Finance",
-      "Scams & fraud",
-      "Enforcement"
-     ],
-     "countries": [
-      "Indonesia"
-     ],
      "also": [],
      "closes": null
     }
@@ -449,25 +450,27 @@
   },
   {
    "name": "Indonesia",
+   "stories": []
+  },
+  {
+   "name": "Thailand",
    "stories": [
     {
-     "title": "Indonesia seeks stronger cyber defenses through Palo Alto Networks cooperation",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVGRRQWxLQkN5SVZCaldpd3lBakNrWDZ2WFcxMVdZWE9SYThLdDVFdGcwNEZ3Z3RnOWcwRnNkXzVzNU5kNGRVenNlVnp4dmFVMG9kRnJVRkxXdzNhOHV1OXFwR1NuWElOZGlxVTk1V3ljcHk4c000d3p4M0ZabHhTRElfQk4yNDVIa3ZBcEQ1M1dZbTVTaEdxWE5Xc29uV1FBb19SNVF5aDR1RWNTenJqWExBQVpkMlJWVE9NYTVSVXdyeEpWMmRhYjFIYnJUeWdQVUNwM1pjb3M5U1nSAVpBVV95cUxNeEJHYUJzYTdzUHZZbl9yTXRmMUd4VXVHOXo4YmNKQ0pXZ2VBVXFaWURDYjZnaXlIMTd5bk1MdEluLVdTX0hJUk1jVmJDNUlEVXd2cUM0ZUtxWFE?oc=5",
-     "source": "MLex",
-     "published": "2026-12-21T04:59:55+00:00",
+     "title": "Thailand Advances Digital ID and AI Governance Frameworks",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYWZQUVl1U3pFblFFa2pEcE1RbnJ6YW5lUkdjZWFMdWg3aHZQYzVFTG44dGw1OE5DLWxLQXNBa0dkM21QZlp1Tnl0RXlyblNUN0Z2SWxWaTdJYWVxX2M5US1GOUcycEE4Q2cxdXdDTmhYYS1Zb0d5OTRFZGl4c081ZDA3RHZtZWFyc2c?oc=5",
+     "source": "OpenGov Asia",
+     "published": "2026-12-25T04:44:33+00:00",
      "summary": "",
-     "tags": [],
+     "tags": [
+      "AI"
+     ],
      "countries": [
-      "Indonesia"
+      "Thailand"
      ],
      "also": [],
      "closes": null
     }
    ]
-  },
-  {
-   "name": "Thailand",
-   "stories": []
   },
   {
    "name": "Philippines",
@@ -508,6 +511,7 @@
       "Australia"
      ],
      "also": [
+      "cwibc.co.id",
       "News of Bahrain",
       "CGTN"
      ],
@@ -534,6 +538,22 @@
    "name": "India",
    "stories": [
     {
+     "title": "MeitY releases consultation paper on regulating artificial intelligence in India",
+     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOX25oTTJJeTZsNS1MTUh1bndtMGxCQTAwMzktUnJiMjdSN3VPeEExQ3FMaVJSOXFMaDRZWVFuMVdYcnNKZmpnNWdmTkV0ekpQbW5vem1Bd0NwS21vVWZuUXhndzlBX1h5X1Y2bnAtQ3lMaHJxNXRVaDVqV3dYMmhvZ2ZzQjZ0SE53cEh4RkdBLTFrcXBCTWp2Vi1TajQ1dWlPbnN0MVR3WEZFSi1QLXdzbnAwWldZMkg4ajZZamdtb20yTzMwS2F3cUpORTFyRWlSeGRtLUhPemxKczJHUnpGYUF4RXlmeUhZczNUZUc5MlBzc3lUbU1HZDVuZE1uT1FQa2RF?oc=5",
+     "source": "Decode Civils",
+     "published": "2026-12-26T01:30:00+00:00",
+     "summary": "",
+     "tags": [
+      "Consultation",
+      "AI"
+     ],
+     "countries": [
+      "India"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
      "title": "MeitY proposes AI safety institute, seeks feedback on regulation",
      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWnZBSVJVYlZweTRBbGl0OWZlbE1GSXp2QkZkVmphSmswd2FRSmdiN0xYN09JNXl1WDRneURyVkdMa2NyaEtsMzh2aGNraENub3FQTFg0Z0FaR2luZE1xVGliWDJ4ZFhGa3RfYzQyTThaUldwY3RHWEtwdDRrcjFGbVFjc1gydjdQclZ5S3FtSXNNdmltdWg4UWF6aVBUdTVkNUZOc2pyQWzSAa4BQVVfeXFMTkc2ajM3TFI4OElkR3FsbHk4X2t3WTlIaWI4RElON1doaldIbi1zdkhZSHBHa21WUnd0NmJCaTJ3ay1Pc19TVXRMTTdyOFdiR0Q2aERRWE9EdVdrdVNZakc2Y3VkR0N4WENGcHZPaXdsTU1WelJZV0VhNUJwTkFoMzVfaTRyN1lfTy1uSGtialFtSTdDUWVWS3Nwb2Y4TVdVcjBZbml6cVZPaTRmd05B?oc=5",
      "source": "Free Press Kashmir",
@@ -557,6 +577,21 @@
      "summary": "",
      "tags": [
       "AI"
+     ],
+     "countries": [
+      "India"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
+     "title": "DPDP compliance not dependent on licensed consent managers: privacy tech execs",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNmZiOXpYNkRsbnVucUZ1SzBZNUtMUVJyZzhGbjFyQl95UVQ5cmFQTnJpMjNzajA4UTNRQ2xXalpIUUk1eDNQQlQ2dmJaWVpERHN0d2o1NzZzZkZZd1lGMjdfS0xTdEFwbjA3VEUtc0F2NVJrN2FkbzcyTW5wNjBOekZrVWw5dHMtS192OUxmOVNTUExvLWh2RWMwdEFhRWlfbmw3djV3bGRWN28xNzFNUVd3TXNNYm1pcDk0TE9FLU9KcWltbFRCMFdjY3dPTlVDbGFjMWpCYndxZ0t5OWtJb9IB5gFBVV95cUxPdkF0RE4yS3FCRTduNXlpS3d1Y0VDbTVyeGNvWk9ONWFsZUx5SlljRUUyMTRIcnJ2ZHVuSGpDVHpSbmVic0xwOHJ1TVJ1ejRBdWw4MWRwVkxFRy1jbW9YUFg0UmJPUVhaa2ZBN2pkdVB1NEpFSDFDcTF3aHlWV0NKMnJfb3Z2SnRrV05hLU1WYkw0MlFpa1NyeXRSX3NqMXVNSUtybTluZFhYdXA5bXlyT21IRllDYlV4amRWTkVnTzdvbGxGYkQweEFJeG8tVHFqWDBZLVV0REVycUVpOHFtVGJ3ekhzZw?oc=5",
+     "source": "The Economic Times",
+     "published": "2026-12-25T00:30:00+00:00",
+     "summary": "",
+     "tags": [
+      "Data protection"
      ],
      "countries": [
       "India"
@@ -706,20 +741,6 @@
    "name": "Regional & Global Bodies",
    "stories": [
     {
-     "title": "Philippines Urged to Address Regulatory Gaps to Harness ASEAN Digital Economy Benefits",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd2ktTUwzM1VaMlBsMi1BT0NvMkU4VjIydHM0cWJqR1gtczZ3U2p0eFdsM0thTkZNM2pXQURSYjNBdEotNzdFQmFOYklhN01lZkxNU2pYdkt5dXNRZlJIR1F3dTNOWVEyQ2I2b2hqX1RnNHlYQ0pyQlhhUzItaGJZSmRwa1lqU1RO?oc=5",
-     "source": "Daily Tribune",
-     "published": "2026-12-25T04:36:05+00:00",
-     "summary": "",
-     "tags": [],
-     "countries": [
-      "Philippines",
-      "ASEAN"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
      "title": "Philippines ties India for Asia-Pacific's toughest foreign investment rules affecting digital trade—UNESCAP",
      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVHMtalZSNnhvTTRXbExxYmx3ZGZveGlVMEpCZWNSMnNxNV9KOENkRW1fd3AxcVl0SDBpTHUxdDVKZXJ5bExxZnVCQnljY0JWQ1lYb3FRUGUtQ0RjY2J6enhrZXVDamlzSFc0ajFfMldkaUlOUlhZMkVVaFMtZ1Q5NGswUF9xTTlGUmE2X3hXNU8tc2N0ZERTY2FhUjJ3SEZJTXRMZUJaN1B1aURHSXZIMm1LNjhBbzVYTGRvYVB1dXdLNllKU3hRbHlWdXVrTDA?oc=5",
      "source": "Manila Bulletin",
@@ -758,6 +779,20 @@
      "closes": null
     },
     {
+     "title": "ITU sees potential for expanded AI cooperation with Azerbaijan",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUmFDeVBLbUR4UVFPdGdsQXBaV2NiMi1pRko2NmJpWUFTNkQ2Nk15TnNlVXVJZ0J5OG91RVFXU19GUXlSM01SVkgwV3RiSWJmZlRhU1Z3NGYyWEh4bXRfWm41Rld4dzJha2J1ZXJmWlYyZENjTGxWLW1lVElvRS1DMGpURGE3MzQ5bDM5TG5ERW8?oc=5",
+     "source": "Report.az",
+     "published": "2026-12-21T09:25:58+00:00",
+     "summary": "",
+     "tags": [
+      "Telecom",
+      "AI"
+     ],
+     "countries": [],
+     "also": [],
+     "closes": null
+    },
+    {
      "title": "Defa has been signed. Now Asean must make its digital rules work together",
      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOS2ZIVzRnZHVJUkYzMHB4UnpzTHNpb3lTN0xyeExLRG9rQ1d3Mzl2eWR4d1NCR09xakhTOXZyY2x4TXYxMGp5bndCTW9lSFVZeTIxVXF5UlhUbV96N3NPNUM1Z2ZFeGw3a0pUbFF0bFRoVVRjbnBtUXdIaDFMemFza0N1cDdhUk13aEtOWkxFaVhIeWNCM0pYOEhLU0p6Mk9yY0ZtZjVoR1dtcHFvYTF3Tm9OcTF6dkdXbjRjUDd3QQ?oc=5",
      "source": "The Business Times",
@@ -766,6 +801,21 @@
      "tags": [],
      "countries": [
       "ASEAN"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
+     "title": "Indonesia urges inclusive AI cooperation among WAICO members",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUmRidThONm1WZlpDeVJKTHlqUGZKWEZrZG1WTVdmZkZCTlNlX3I3WEwydGRhYnkwZ0t1T3ZPOXQyT00teWVTcHdmRlMwSzhCa1FpS19rMnRreTRSbUFTal9palVHenU1TEV3VGYxTTVhZ2c4RkxUenpIYlVndGtONlJxaFQtX2lQV0lsZmltNGM0MVU0NWNVdW8tSnNKdVnSAaQBQVVfeXFMTlhOVHRSTm14WjlEWVBnZmVKYlBwSWZzWWFackdLYXRyS2d1R3FQYWJNZWNJbXRuLUdLeW9wLXNpczZqU1pMd2xQUVRWVWc5dWc5MlJfQXY3RGxWNWVlTV9OcFJyR2dZaE5aSGR4bllidk1ucFV0dDA0b3dvbEU4N3htN0lUT3V3TFhKYTFmNTUzdGxTZ3JTQTZ1MjBXOFdCS0F3U3I?oc=5",
+     "source": "ANTARA News",
+     "published": "2026-12-20T16:08:11+00:00",
+     "summary": "",
+     "tags": [
+      "AI"
+     ],
+     "countries": [
+      "Indonesia"
      ],
      "also": [],
      "closes": null
