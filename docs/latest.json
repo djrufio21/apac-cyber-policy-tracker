@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T15:39:02+00:00",
+ "generated": "2026-12-27T02:29:32+00:00",
  "sections": [
   {
    "name": "Financial Sector",
@@ -357,7 +357,9 @@
      "countries": [
       "Malaysia"
      ],
-     "also": [],
+     "also": [
+      "The Sun Malaysia"
+     ],
      "closes": null
     },
     {
@@ -473,21 +475,7 @@
   },
   {
    "name": "Philippines",
-   "stories": [
-    {
-     "title": "Philippines Urged to Address Regulatory Gaps to Harness ASEAN Digital Economy Benefits",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd2ktTUwzM1VaMlBsMi1BT0NvMkU4VjIydHM0cWJqR1gtczZ3U2p0eFdsM0thTkZNM2pXQURSYjNBdEotNzdFQmFOYklhN01lZkxNU2pYdkt5dXNRZlJIR1F3dTNOWVEyQ2I2b2hqX1RnNHlYQ0pyQlhhUzItaGJZSmRwa1lqU1RO?oc=5",
-     "source": "Daily Tribune",
-     "published": "2026-12-25T04:36:05+00:00",
-     "summary": "",
-     "tags": [],
-     "countries": [
-      "Philippines"
-     ],
-     "also": [],
-     "closes": null
-    }
-   ]
+   "stories": []
   },
   {
    "name": "Vietnam",
@@ -496,6 +484,22 @@
   {
    "name": "Australia",
    "stories": [
+    {
+     "title": "Kia Australia pays privacy policy penalty — NBNTV Global",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Ja2lseTJnelhnYnZkMXB2SXdreU9xT1ZOOWxYQzN5ZGg0bTRxWHFwQjMwQTU5MEZCRzZqLVZkNmNqUnd4Uk5YcVkzZ1VxcElvTkhSZjg5ZzJ5RVBEcmVkSDdUUXNwMzA4SUs2dDFNMA?oc=5",
+     "source": "내외경제TV",
+     "published": "2026-12-23T10:11:33+00:00",
+     "summary": "",
+     "tags": [
+      "Data protection",
+      "Enforcement"
+     ],
+     "countries": [
+      "Australia"
+     ],
+     "also": [],
+     "closes": null
+    },
     {
      "title": "Australia's cyber policy agency pulls online services offline after cyberattack as officials investigate what happened",
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYkx4d2RGcXZtT0t3dWVreWEzVlVFTnM4UjdPTURDaklRMGFCbnhMZ2c4R0xlenRZSEMzQVBISFluazk2MFV2THFJNF9QVUJEMVBVQUpnMHhTQ2ZMSXduelE3cEtDeFB6VmJ1aVd3SERkWXAxcG56SG82QThNQkFuS1lIdHY5cERTY0F6MQ?oc=5",
@@ -525,8 +529,8 @@
      ],
      "also": [
       "cwibc.co.id",
-      "News of Bahrain",
-      "CGTN"
+      "www.suaralandak.co.id",
+      "News of Bahrain"
      ],
      "closes": null
     }
@@ -724,19 +728,6 @@
      "closes": null
     },
     {
-     "title": "SMM PV Flash | India's MNRE Proposes ALMM Listing for Solar Inverters, Mandating Origin and Cybersecurity Checks",
-     "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQb2cwaERvTmJqTzY3WVFaOEJlcHd5RjlOT2N5UjR0VVFZMERRckxveTg5Zzc5WEZKVXBKbFF2X3dCMl9oUWZpai1jbGNpTXByV2VPdXhwRmJ1VDFPQ2t5Qm9ROWFqRWM1TS1PaHVDSGY0RjlxQnJma2N0UW1talZlMkUzRENFVUI3b3JnbnctOEQ4YW9tTDlQWmVvNHpxVmRoRk00TW5fTDF5OG1zZTRIUmVvSnFEYmh3c1ZLS3NEQXRJUmo0cmZnZTFYX0dlQk9nQUFoLVprdnNfeUxBcFRETnZyck8xNjlqcTFsRDJGTmppSG8yd0lEWXV2OHU4c1hMVXdzbThFTkJRRHdKeXNYZQ?oc=5",
-     "source": "Shanghai Metals Market",
-     "published": "2026-12-23T02:55:00+00:00",
-     "summary": "",
-     "tags": [],
-     "countries": [
-      "India"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
      "title": "Experts shaping the future of cybersecurity and digital law in India",
      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYkF2ZkNmMnVfNkpXVVRRYi1WZ3BoQ3JPdHVneEZYX3E1Rm9jdTUzaFV3MjJoZVBPQTAydkVsOFFxUzcwX0JPSGc0a2F0bnJibXlkSmZ2SW1ZekpTSVBMUWVkNnhMYWJiZTRnaEJWdFdGZ2VrMU11SFN6OHFkMUt6NzFLdF9BbVNzd1NVcnBNWXk4VXRoZ0h4YkVhbG5kMkJnVEtwU201b05FUi1KNG9Kejc4YkpBVXNpUFRxSUZYTkpsUTBFQlRvNkhyQWtfQWfSAdQBQVVfeXFMTlgzd1JXVk5hMjM5ODEta3VnM1NOc0JYcVJiUTVTMDhyeURBSEZGeTlQS1ZEMTR1c3R5ckZEQ21YelZwWXcza3Jna0drZThGbVBLMHQ2Q09WeTFtVElOQ1pCN1lLVTlrenFMNWFOUk9uNXl6d2hsZ0UwZVpkanAtM25vdHBiSHZaWml2d0o2YW1CcHFyUlJUdER1dmJMcWhsZ2JMaHE0VWtxWDcxVXI3c19lbFlQQXVfdXNqZ3M3anJtd2lPSklCeDMwdzl4ZDB6UHppMXk?oc=5",
      "source": "Forbes India",
@@ -771,10 +762,10 @@
    "name": "Regional & Global Bodies",
    "stories": [
     {
-     "title": "Philippines ties India for Asia-Pacific's toughest foreign investment rules affecting digital trade—UNESCAP",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVHMtalZSNnhvTTRXbExxYmx3ZGZveGlVMEpCZWNSMnNxNV9KOENkRW1fd3AxcVl0SDBpTHUxdDVKZXJ5bExxZnVCQnljY0JWQ1lYb3FRUGUtQ0RjY2J6enhrZXVDamlzSFc0ajFfMldkaUlOUlhZMkVVaFMtZ1Q5NGswUF9xTTlGUmE2X3hXNU8tc2N0ZERTY2FhUjJ3SEZJTXRMZUJaN1B1aURHSXZIMm1LNjhBbzVYTGRvYVB1dXdLNllKU3hRbHlWdXVrTDA?oc=5",
+     "title": "Philippines ties India for Asia-Pacific's toughest foreign investment rules affecting digital trade—UNESCAP report",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPLXc1T0Y3VTNDZnJjNV9NSEpOQlJ3bTJhS1FxbndTdTJZVThmY1FPWThyWGhKSGNWOV8zRVVtcFpjeGRRSi1nQmIybDBrU0FxNmY2UmlNMGN4ekt4OVpQVHV2eGNYcThPMGFjSDRLOFdGak51SjZpR1p0a1JOWXZlRHJiZTJZdGZ6V3pKZ21zWmF1dHQ1NDJRa01MSnVrUlJBMDVseGhrSFlzbVB2dXRCMUx4aUhvbFAxaW5NOW8zQjNkR0otU25hMWxheV9ya0hBMUphOUVKalc?oc=5",
      "source": "Manila Bulletin",
-     "published": "2026-12-25T03:48:58+00:00",
+     "published": "2026-12-25T05:43:05+00:00",
      "summary": "",
      "tags": [],
      "countries": [
@@ -851,7 +842,7 @@
     },
     {
      "title": "Cyber resilience and cyber diplomacy: Malaysia's national strategy in an age of cyber war",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOems5dXlNeDJpdjd5NGdEWHYyd3V2WjJGNnp5QlZTV2c5elpmTHRuYkJoTU5kOFczWDdiczV4Q2tNTWRzSVNWWlRSNldDcGQtTjJSMVdzaDRpYTh3c2xDX29GZ2lIV2hhTk9uTG1DY1ZOdWJTVTExWEV1ZHFua1QwaFdTeGFOYTBjQTE1bmVqQTFTQUtZb0NuNGFYakJIdWVUTjlYdG8wODV0QXhNNVJXbjNuTGhUMzBWMkhHNDB5VdIBxAFBVV95cUxQVUNweDk3c0JPRHF6ZU9sTU40cEh3OTFMcTVBVk85R25oU1ozNm9DN0RVVWltYU40cHVCdjJOOWZsUXlnV01PYmZ0V3ZNS215QTRpcUw2Q2pnX05CdDNKZmJhOWsyWHIzS0ZNQkJxNE5XZUlteWg4LTBkT0tLNjQ3dEhOamtwSEFkTHludVZIcEdwN0dWYktCV0xwdGt5UmVfZ2pZaHRFaXRhYnRFMlhRekNXMlQ0b051MlV3VEUtSzhadXpO?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcVZCM0dsQVJQTDc0R1ZYSFREaDl2ZFRwenYtS05yZ00xbEdPNlBxdWF4QlRtcnFQR08wUlR2OHpCdG4ybXpMbk4td2lTdjMyTFFndFlyZ0hWdWxvWl9IYkItR1ZaenNXSlRlUEhDM2NsYmUwMU1PZjkydjF4TkFPUlBnd3VCbHBQXzdNcHR6TURnQnZlY0xEQmFPcXdZVVlDY00xMzJlY0g4UHl5UUhkbVd5ZW5VSE5vMnU2QXFlZm1tak8yeWRUbWNYbFR4bGhJWFHSAcQBQVVfeXFMUFVDcHg5N3NCT0RxemVPbE1ONHBIdzkxTHE1QVZPOUduaFNaMzZvQzdEVVVpbWFONHB1QnYyTjlmbFF5Z1dNT2JmdFd2TUtteUE0aXFMNkNqZ19OQnQzSmZiYTlrMlhyM0tGTUJCcTROV2VJbXloOC0wZE9LSzY0N3RITmprcEhBZEx5bnVWSHBHcDdHVmJLQldMcHRreVJlX2dqWWh0RWl0YWJ0RTJYUXpDVzJUNG9OdTJVd1RFLUs4WnV6Tg?oc=5",
      "source": "NST Online",
      "published": "2026-12-20T02:31:23+00:00",
      "summary": "",
