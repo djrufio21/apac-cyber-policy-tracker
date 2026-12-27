@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T02:29:32+00:00",
+ "generated": "2026-12-27T16:03:06+00:00",
  "sections": [
   {
    "name": "Financial Sector",
@@ -17,7 +17,8 @@
      "countries": [],
      "also": [
       "The Financial Express",
-      "Business Today"
+      "Business Today",
+      "SoyaCincau"
      ],
      "closes": null
     },
@@ -30,6 +31,21 @@
      "tags": [
       "Finance",
       "Scams & fraud"
+     ],
+     "countries": [
+      "India"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
+     "title": "Government, RBI strengthen fintech regulatory framework to boost consumer protection and cybersecurity",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPb0wxcFJxak9vOHNNTzYyc3BnU010OEEyeFFESG1VOG1fOEFDNTdxTm5pcWJzcWNWcWRZOUt5QzFHWVlPcnZEQ3hFdGlkNWhHd1NyNHd2RmEwaXc5WWw0Q3diTG90MTZqTTlCdm5IUkxYNjcxVmk3Z1pvZTEweEw0dUcxcWZaXzFpb1RNR184cHFOVVdJV0xSVTY2eEN1djVYRDlSRk1FRFMzZWZWakRWZVVzYThPTTdjWXN2SEZuczdfT0pUa0E?oc=5",
+     "source": "DD News",
+     "published": "2026-12-26T03:54:16+00:00",
+     "summary": "",
+     "tags": [
+      "Finance"
      ],
      "countries": [
       "India"
@@ -234,24 +250,6 @@
       "Business Today"
      ],
      "closes": null
-    },
-    {
-     "title": "Australia’s ASIC Takes License Registers Offline Over Cyber Risk",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51ZEUtVzVaWXVfQnBEUzNZNVZmbUhTTHV2cmUzVXhLVU5mTmxtV1ZrWUJscG5xUjRrUjJ5U1ZQNEQ1UDdTNHF5MVZQaGNwdkFod2NDNzI2SFpIQkk?oc=5",
-     "source": "TOKENPOST",
-     "published": "2026-12-23T07:03:27+00:00",
-     "summary": "",
-     "tags": [
-      "Finance"
-     ],
-     "countries": [
-      "Australia"
-     ],
-     "also": [
-      "TradingView",
-      "Finance Magnates"
-     ],
-     "closes": null
     }
    ]
   },
@@ -259,12 +257,27 @@
    "name": "Malaysia",
    "stories": [
     {
-     "title": "Malaysia's regulator urges capital market players, investors to step up cyber vigilance",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMGhMYm1aaUFaYkZaMldPOFh4Z0ZVbnR1cVdYWUU3RGhPXy1lVjluUlNEYlJ1RElFZXIzOExhMTRFd3NPZUZSMjB6UW9McUJLbVgyV1RuT203QkVDMFA4OHh4aUhhd0N3LVQ5SUpteDBZRmI1LXBKZDRuZ0xPTFZnNk50U1VGTVplNklBaF9oN2FUaDdpSnM4UXAzc1c2aWdaMllGaWxWemhVR3JTdE1UMFRQT3hmOXh6QlA5cTF3?oc=5",
-     "source": "TNGlobal",
-     "published": "2026-12-24T11:38:50+00:00",
+     "title": "MCMC to audit social media platforms ahead of under-16 access ban",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbGxRaGZZWDBhc040VDNRcDh1eDJJUUFnQy1sMGJOTFFPM1NDQ1dKdGVtaWFaVU1yRkhuMllsQ0hnYmp3ZVQwcXBvV3VKUEJaWlZJM3RWN3ZSUzRja0lHYVdzTHVCYU1Jd2x5UUZ0cGF2X0NDajBQczFkdWlFN2FCRTJlN3JFbHlrUjNkcmRpRGhTdHM?oc=5",
+     "source": "The Sun Malaysia",
+     "published": "2026-12-26T06:06:24+00:00",
      "summary": "",
      "tags": [],
+     "countries": [
+      "Malaysia"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
+     "title": "Teo: MCMC ready to give technical aid in SPM leak probe",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPV2lrdjI0NE1MSXZsZm1kY0xSTkNOT1NtWmdFZ2FhNTQ1WXJzZGJMWmVHU0JMNU01ZUFrekltZkJjaGtsQ0syeGRHRURVRFluV0ZHOVVVeGV6M2padXdmM3htS3lNMC1CTFlockcwMEZaLUFuWkdVR2wzaW9jdkNGMA?oc=5",
+     "source": "The Sun Malaysia",
+     "published": "2026-12-26T01:13:01+00:00",
+     "summary": "",
+     "tags": [
+      "Enforcement"
+     ],
      "countries": [
       "Malaysia"
      ],
@@ -304,14 +317,13 @@
      "closes": null
     },
     {
-     "title": "Anwar says AI Governance Bill to complement cybersecurity, data laws",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcDhYV0Z5LUxnTm5LUENIUnhjUExYX1E3M1NqY2VLY196VGJ4OHlwc1VVZVQzUFBTdmxRcmxBYnM3N0NWeE9IdjVCUGxJSjJhUENEaHB5WS0teUhib2hXcUFKSE5Va2dtY3NfeHNUVjVBWTQ0R0syZ09DcWJzZmlWZFZpTW1jcy00YTJIUXdVVnFqUER6VUdvYW9aNDAtODVpVnk1SlVtR0ZiR211OUJJZXZxazlvZ9IBuwFBVV95cUxPQ1B5WklsSVZiV1FtbTFFN3BxVzh2a1BqOVU0Ukg1cWxoWDYzbHdmcC1oaUVrZU52UFFScW8zeUszT3VZMHVhbWZ6dUFKVWNJZl9raVNnZ3V5VmVnUlBYM3dUVVVSdjJrZ2lLaldWNjNlWGxHWkNIdDF1S2xSQkNiNnNRNmxUV05OVDNMNzd6bVFGZXFCeVpaeUJWRURSS0FPQVFiYmZkTGROclNwRTM2WmwzNTN0QkE1d2pN?oc=5",
-     "source": "NST Online",
-     "published": "2026-12-23T08:22:29+00:00",
+     "title": "Malaysia To Enforce Minimum Age Of 16 For Social Media Accounts From Jan 1, 2027",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOXhYZUlnQ1k0SFg5Y3VuUzF2cEs4UjdWLVVJcVVFQ0FrV3puSHNzcHFPY19IZWJiUUQwaGd3aUtBUWVkRWJtMnRTdVFWUmd3dWNOQXBXdDJ4cTkwNlVzTUlHYWVPNnRMbWFmckFIYnNQTGlFZ2hyV1pQb2JCWnZjajZMd0xuM0NRajdXRFRxNWl5ZU5WVUFjWkJxWEZLMmFiVmQ1Uk1wWnlvTmpDNjIyeWtZYWw0d1NHVmNJQmF1TVBEUQ?oc=5",
+     "source": "BusinessToday Malaysia",
+     "published": "2026-12-24T04:01:03+00:00",
      "summary": "",
      "tags": [
-      "New law",
-      "AI"
+      "Enforcement"
      ],
      "countries": [
       "Malaysia"
@@ -357,9 +369,7 @@
      "countries": [
       "Malaysia"
      ],
-     "also": [
-      "The Sun Malaysia"
-     ],
+     "also": [],
      "closes": null
     },
     {
@@ -376,27 +386,32 @@
       "Newswav"
      ],
      "closes": null
-    },
-    {
-     "title": "No bank deposits stolen in cyberattacks in Malaysia, says communications minister",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeXU0U1NCNnFSY25RWFVKQ0R6RzFqOVhVaFVMcXNLNWJUaTBPVEN1RHpNREFUXzl2WVBYdWltRUZLLVdDdW4zUTBWZjlrdkdrS3dIekdleEpwamxYazd0aEYxS3dKVnhYeEU5bEpvenNiT3h0T2d0R3o5YXZxZVluUHBFQVJNdVVoek9pM29qMnVRMXpJRGZnTjBCYXM3Nms3TWk3czQtX1NhQ3Vja3lFWUZB?oc=5",
-     "source": "联合早报",
-     "published": "2026-12-20T08:15:19+00:00",
-     "summary": "",
-     "tags": [
-      "Finance"
-     ],
-     "countries": [
-      "Malaysia"
-     ],
-     "also": [],
-     "closes": null
     }
    ]
   },
   {
    "name": "Singapore",
    "stories": [
+    {
+     "title": "Recent data breaches in Singapore involved use of AI-enabled tools including agentic offensive frameworks: SPF, CSA",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1hbHFFZ2k5aVd2Q3pDcjhMaUF1Rm5JZ21RWmVGVHlNc0xHWFRtZ1N6Slh3THNNeGpJNG5ybVh2OE4ycjV6LURYTi1TeVpBNnRHS0UxM2o1VW05SFNfMlE?oc=5",
+     "source": "AIMA Media",
+     "published": "2026-12-27T12:38:32+00:00",
+     "summary": "",
+     "tags": [
+      "AI",
+      "Data protection"
+     ],
+     "countries": [
+      "Singapore"
+     ],
+     "also": [
+      "OrcaRouter",
+      "CNA",
+      "The Straits Times"
+     ],
+     "closes": null
+    },
     {
      "title": "Singapore Data Protection Regulations",
      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxON2hULURnTE01b1BmMkZQbFpOLVRzdE5OVXRYS3FSRTdMRUpIbnpEcy1PWkpZYkRjbkFWYXYyckticTBhWlBqcDc0YVB6TjhPblliU1pvTWFFUlZhSXl4MlFHd0JGc1FHRmo1OGFMU01HSHlPc0k3TXFsUnRSOW1OYzBSa2lJMFV2QWZCbGYySTc5dUpkeVVSTGJjVC1NM2gwVmhfU0lfdWpxSlEweWNLblpXSFg5bVFjSWc5TV9sSk5LMHJPWmhURHNSSzZ5SldyczhsdnBjOVJCRXJz?oc=5",
@@ -479,7 +494,21 @@
   },
   {
    "name": "Vietnam",
-   "stories": []
+   "stories": [
+    {
+     "title": "Vietnam: MOET issues Circular on managing education and training data",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSWxCS1J1bWlabFBWVTNWenVfSWtfbFBVUlYwWGJvMlZGam1yLUxvSC12REhTNUFQam1icXAwUWlvRE96QzBPN2huVXBiLS1TelV0cHdIT3pBN1VtYmVhdnRnMy1UX2taZVlrcURhWWxiNnpkLUM5c0FpdVBpME53bk1HZG03OGhfbUt1N0xvT01MRzIweHpaZmdjZWNmQjVNQ1N5Wg?oc=5",
+     "source": "DataGuidance",
+     "published": "2026-12-24T13:57:38+00:00",
+     "summary": "",
+     "tags": [],
+     "countries": [
+      "Vietnam"
+     ],
+     "also": [],
+     "closes": null
+    }
+   ]
   },
   {
    "name": "Australia",
@@ -527,11 +556,7 @@
      "countries": [
       "Australia"
      ],
-     "also": [
-      "cwibc.co.id",
-      "www.suaralandak.co.id",
-      "News of Bahrain"
-     ],
+     "also": [],
      "closes": null
     }
    ]
@@ -539,6 +564,23 @@
   {
    "name": "India",
    "stories": [
+    {
+     "title": "Does India need an AI law? MeitY opens debate on safety, accountability and innovation",
+     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNczJkdXF1aVNwaE9kTGQxZjIwQjBqLWhoQ0oyanRLSGxYM0gxZDRlSVFvaHF2d2dzdVprd2xxVUhnTUlCcU9TN0VsZmR4Z1RtU0xQVXFJZ2xoQ01qUi1iOEJFdU1LN2dLTkNFbXZtY3FfSVhUNGxROGk0ZUJEOHFFOHliVWh6YS00ZGh3NWNGVjVuY0JGVlBVaGdkcXctTmZNZU5FYTN6SDB2ekZVazdZZ1doMW1DMDRrc2dBcW5mcEFPaFV4QnBJOWFtZDdDSnFuUmJTY0ExZGNtc05RYTVfSnBSVDVmVjB4cUNmVWlrN2ZFQlnSAfgBQVVfeXFMT0UxWm5Cdzd6SG4tNkZzcWhMUko2VmxRT0liUWVabURWaFNKSU80LWFtUFNhSURpWUlLY29LNENFZUh0eno5RUx4ZXVlNnBvbE1jOVJYVHRFcWt1WXhkY3FqenFDbWU5TDdTRzRhMDRjNmtxVWN6QVlSQW5DbkdaOVlFNV9XcU5iTUtjZmk3bkZrNDRRVjF3Q2lTOVBtT0xobU1DY0NSQ0l3dHBQQ2laR0N3THAtR1dIU0ZoaE8zUW55bVZiUmVBMmx6TkZSSU5nbldTaXRmY1dSQkR4SlZmQlNKOVhyVUlxSnY5bEJKY2Iyd0FlQjkxZ3M?oc=5",
+     "source": "ET Government",
+     "published": "2026-12-27T06:26:00+00:00",
+     "summary": "",
+     "tags": [
+      "AI"
+     ],
+     "countries": [
+      "India"
+     ],
+     "also": [
+      "Hindustan Times"
+     ],
+     "closes": null
+    },
     {
      "title": "MeitY AI paper silent on liability & weak on enforcement: Experts",
      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5hNzZEMkJGbFZXU0JQYmRoX2swRHlwMm1oNWFRZWhXTEJzQTRFTzc0YnFmajFrSWdEY0NYZW83VGItelpyYTRvWHoxMGptbkttSWNOZXRWY3BqaHJnSjR6NXJB?oc=5",
@@ -618,22 +660,6 @@
      "closes": null
     },
     {
-     "title": "MeitY consultative paper: Does India need an AI law? Government seeks views | India News",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYmQ5Tlc5dVFmTE41VXBLSUlxWHpzSFRrT3pJOGxsSGRXNU45Mm5HaWJ2VG5oclJleTBRelNRUlhsak11clo0UTNwY0RGbkNJSGowZHRPTEVMSDdtelI2S3d5dWxQTUJLdjd4b2lwdXU2TFVCbEdPN0JnWjZSUGZzMU1PZ2RZcmk1a2tCd2p4ZFFWNFpOYnh6QkVKZEJLUEE4Y2VwNEk3RG9ZU29TRDh4cTFMSzdSNEZvNGY0dHhNbk1ya1FNRHBGX0hnQTlZREdkbmfSAdcBQVVfeXFMT2VmVU96VHhyZnVyZDE5bmM5ckMtdEZreGFUWUtISlZPaUJaZ0lwYTROcUFBRkpuaUZwcVJqRXhvV20yZGtkVFJZRmlreWFnNnRtUUNmNG1CX01uRkpXWTNmNnRRam1XVDc5d0FwRHVJYnlMYUg0eGRDNElxVkhQeUpMZVdZY0l1a2NlQ19peGNGNlVZWmQ4Rl80cFN5MHJiTzlYTkdoTXlWSkh5cUd5THFFbDRVU3hwSmRZWlFkSWR2cDd3TlV1NUxSbzZ6cjRac1pYMWptVG8?oc=5",
-     "source": "Hindustan Times",
-     "published": "2026-12-24T18:56:17+00:00",
-     "summary": "",
-     "tags": [
-      "Consultation",
-      "AI"
-     ],
-     "countries": [
-      "India"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
      "title": "India Unveils Draft AI Rules With Harm-Prevention Focus, Plans Safety Institute",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tb0hqZ1cxQUlqQTNwQURoV0FvU0RmeWw5OEQzNFNNQlVONWU0Zjh3TDloaHE5T2pDSEJjMmdteHc0WElvNDJvUDVuTXcybWNjZ3Z2SXlRaUwtODgxUWhOZ3kzdUsxMlg3UnBWU0dnS0V3dUNHZHc?oc=5",
      "source": "BigGo Finance",
@@ -657,21 +683,6 @@
      "summary": "",
      "tags": [
       "Consultation",
-      "AI"
-     ],
-     "countries": [
-      "India"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "Govt Has No Immediate Plan To Introduce Comprehensive AI law In India: MoS Meity",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQSDJMNXNmQmItdjJJdExnbmhGdkZ4U2lTNVJRTVdmWnFXMHFCTGk2bm9NdzZ4VFpnem8wb1hUXzJrT1R3UEs2NzRTS2ZqV1JPVE9vdFJ1UzdUZnJNQUVxck9vdEhZUFdLZk5BWFdGT1BZZEpXRFJRYndTeWtQQnhSSHB0NHBZMnZIaktVUHN5TUVvcXNEM09kTjZOTHJMMEZ5TktNV1RYaU9LYVNHeHlTdXU4QW9VN1FwLTFzNzJQcmVKbVZxUVlJa0I5aHJLOHRQeXlONjlRSm11ckoyc0ZQNGhaYkE2NVJ60gHuAUFVX3lxTE5Ha1ZhY0JuZ3dvZVdkc3JFUGU4ek5yY09mV0lab2x2bUUzYS1WMlFGb0MtbWRwZGk4MlBKWWs0SXJmcF9adTNMTllQN2FtQlM2bGxKOWpzdEpTVEI3OXQ3UnhyVkN0czdHODhXN29QZElSWTNVQlR4QURncERyNDlvTmJWZDNHQV8yRFlFYVlGUE1MNkVPTDBDOWlIV0RvVVJjTExjUWl3TU9lZ0lwTFZDTEhfd1pHSjNWdWJ1eG5yRFFrRXJ5RjhURHNLM2dOX3NLU09hYW1MaXVCZTRJMW00MWFmcjYxYUFmZWZyUHc?oc=5",
-     "source": "ETV Bharat",
-     "published": "2026-12-24T06:24:35+00:00",
-     "summary": "",
-     "tags": [
       "AI"
      ],
      "countries": [
@@ -787,14 +798,26 @@
      "closes": null
     },
     {
-     "title": "Operationalizing Regional AI Cooperation in Southeast Asia",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUkdmOUE1VjZNeGJ3OVliMkgxOEFBeWl6M3lvWTNMS1pnTEY1emtVeWVzcDB4TjFSQzFiZ0ZWcjR5NGtVRVhzTEt1U3NsUUtqVjliRWNyVjQ0NTl4X2lkSnh1bTJ1UDRNSUpPVnVobmVhTmFiU1B4Q0hmak5HM1dmUWQyOXU4TTh2OHVZaUg4MVphUzQ2eURfYndWZ1J4ZFRaNldEMEtsZXJiQQ?oc=5",
-     "source": "Georgetown Journal of International Affairs",
-     "published": "2026-12-22T20:35:31+00:00",
+     "title": "ITU sees potential for expanded AI cooperation with Azerbaijan",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUmFDeVBLbUR4UVFPdGdsQXBaV2NiMi1pRko2NmJpWUFTNkQ2Nk15TnNlVXVJZ0J5OG91RVFXU19GUXlSM01SVkgwV3RiSWJmZlRhU1Z3NGYyWEh4bXRfWm41Rld4dzJha2J1ZXJmWlYyZENjTGxWLW1lVElvRS1DMGpURGE3MzQ5bDM5TG5ERW8?oc=5",
+     "source": "Report.az",
+     "published": "2026-12-21T09:25:58+00:00",
      "summary": "",
      "tags": [
+      "Telecom",
       "AI"
      ],
+     "countries": [],
+     "also": [],
+     "closes": null
+    },
+    {
+     "title": "Former Senator Calls For Two-pillar National Cyber Strategy",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWHlFWVFONXNwZGU0NDJvRnI5R2J6elZoMnhaRUZ2ampVSUN0MFBBOHA2TG5fbjVnRURNMV8wRzRYNU43VGwzVjlGV0Robm5Idk5IQUxSaGc0d0JnTV9NWDQwYXN6ZUptRkZBeGpOcUFHM0hndTI4SnR0N21mRWs4T2ZDOXpnSUFaY0ZxbWRLaFQta1dDTFVqUDl3?oc=5",
+     "source": "PenangToday",
+     "published": "2026-12-21T00:58:21+00:00",
+     "summary": "",
+     "tags": [],
      "countries": [],
      "also": [],
      "closes": null
@@ -823,32 +846,6 @@
      ],
      "countries": [
       "Indonesia"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "Malaysia needs a national strategy to counter cyber threats",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaFJMXzF3OWhYZDItazVVSHdfRzBuR1NDZGRDMjAtQzNocXRLWjJURmhLT21QRFRzRkZvRnlqcGdWYmZhS0ZRQS1iWjlUVVRRbENLVEM3cGxSZ2NUdlFSNTNvbEtmbXp3eXBBNlFyUldpdW4yUTExa19RdGJONjFtQVA0RzYwYWNOZHpUc2pFUmdqMUMxUURMSkZnX2FWVVhjVUFGSmdJNmlJRzJQVklHRkExalFjMmw3VnVEb0p3?oc=5",
-     "source": "Free Malaysia Today",
-     "published": "2026-12-20T05:00:00+00:00",
-     "summary": "",
-     "tags": [],
-     "countries": [
-      "Malaysia"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "Cyber resilience and cyber diplomacy: Malaysia's national strategy in an age of cyber war",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcVZCM0dsQVJQTDc0R1ZYSFREaDl2ZFRwenYtS05yZ00xbEdPNlBxdWF4QlRtcnFQR08wUlR2OHpCdG4ybXpMbk4td2lTdjMyTFFndFlyZ0hWdWxvWl9IYkItR1ZaenNXSlRlUEhDM2NsYmUwMU1PZjkydjF4TkFPUlBnd3VCbHBQXzdNcHR6TURnQnZlY0xEQmFPcXdZVVlDY00xMzJlY0g4UHl5UUhkbVd5ZW5VSE5vMnU2QXFlZm1tak8yeWRUbWNYbFR4bGhJWFHSAcQBQVVfeXFMUFVDcHg5N3NCT0RxemVPbE1ONHBIdzkxTHE1QVZPOUduaFNaMzZvQzdEVVVpbWFONHB1QnYyTjlmbFF5Z1dNT2JmdFd2TUtteUE0aXFMNkNqZ19OQnQzSmZiYTlrMlhyM0tGTUJCcTROV2VJbXloOC0wZE9LSzY0N3RITmprcEhBZEx5bnVWSHBHcDdHVmJLQldMcHRreVJlX2dqWWh0RWl0YWJ0RTJYUXpDVzJUNG9OdTJVd1RFLUs4WnV6Tg?oc=5",
-     "source": "NST Online",
-     "published": "2026-12-20T02:31:23+00:00",
-     "summary": "",
-     "tags": [],
-     "countries": [
-      "Malaysia"
      ],
      "also": [],
      "closes": null
