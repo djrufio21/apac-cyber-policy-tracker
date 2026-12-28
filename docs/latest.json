@@ -1,9 +1,57 @@
 {
- "generated": "2026-12-28T05:40:14+00:00",
+ "generated": "2026-12-28T19:57:58+00:00",
  "sections": [
   {
    "name": "Financial Sector",
    "stories": [
+    {
+     "title": "RBI using AI tools for compliance, data tracking; new use cases being explored",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVmF0Q0RHMjc3UDBFTTdlY1hlVjdONHRWaGdoZUtxM3RGWk9nOGM4NzN5c1VOYllEODRtRjc5cndQaU1GREZCblJlZVZxMFJhR2xsX3NLeWF6LVRRdS1fLWNac1FRcGU5TFRSZkhheGtTWVhZRXJqY2RabzQtaDdvT1ZTY3BMbnpKanBQdkhxd1YwNW9DcTVmRGNFTFR6NTNlZWxaMTBPQ3diclR5WldmN2JGS2FYYTZmdEpEVndyblRKZm1vY2Joc2FldUZyS245ZzlqN9IB2gFBVV95cUxPaXVxS0lmVnhlaF9fdG90NGwxR3l6MDJDU21vb1hFbHFKb2tMVmQtQl81R2h2UGxZa2ZkRGZhaWQ3VFJiRFBBSTNTOG1sMnlSTU5WNnZ6ajB2bUZaSlpxcnpic2JGQXJqdm1jMHNKTVZISzBQMkNObFE1MnV0UG5WNGIzbklDeXBPU25lSEhTcExESXFNN1NSZVF6cWFQLVotNzY4ZkRrUWhScVRtTFJ0bjh2OVkyMFY2SUR5MEplaUdNNy1SYUJnRVlVT0UzbVdYSDZIcjVNbGpTdw?oc=5",
+     "source": "Livemint",
+     "published": "2026-12-28T14:59:26+00:00",
+     "summary": "",
+     "tags": [
+      "Finance",
+      "AI"
+     ],
+     "countries": [
+      "India"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
+     "title": "Loan app fraud surges; RBI cancels licences of eight NBFCs: FM informs Parliament",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOa0I0RTRJRmlmR3VJSS03T0JKMVhVU1RxbXlxU29ZSjg2RVZBTktHMXpIWmtub0ZEd1pPX2pPbVphSXlxcFNNRDVDSFhHN0xjcjhlV1djMGU5UTdoMGl5dU5tcGJDWk9pUjFBem9HYnpod2FZdEZuUk9sSHFXcFI5dktid2NsbVNnZG8xQjBxY2xIX0ZMNk4wSFVEdGtBOTBJNVc5T2FJUTZvcFppXzhVcXEtU1JHd3pNR3FUSXVybHBHYmRidUt4QW5BODRqUdIB1AFBVV95cUxOaVJiT1NGQXN0Qjkzd2ItTTlkbTVQVWtUakp4R0pUQXB3Umo0R0ZiN0l4THl3MlhhNXh3YUdQQ2xGSlJSMVFHUHl3d1pOVnZmOTlpN0lYWXBkaU85Z1ZUcjZaRkFsbFg1LThvR2YzM3RNYzlOMFhlMFdCMlcycF9qblBvYXdUUGZxeXQ3QzFXYW5IN0pMTzh3NkFfc0l0aE0ydnFoYjU2VTZjX0p0TnBZTHdXU0tmTkZaVEdNTUhaZTlnOEpQZkpXdWotbks3b1VNQlBjRg?oc=5",
+     "source": "The Hindu",
+     "published": "2026-12-28T13:46:54+00:00",
+     "summary": "",
+     "tags": [
+      "Finance",
+      "Scams & fraud"
+     ],
+     "countries": [
+      "India"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
+     "title": "Amid Rising Digital Lending Fraud, RBI Revokes Eight NBFC Licences: FM Sitharaman",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONFF3eFBDQkdYMjRyYlBmUk9MaFVKQldhaDE4aUZDNEZheEpWN3RVdHU0dnlKVHFodmtnWk5vMmh5TTAtR1V1Z0pBcWV6RW01YU41TVFXUkpwRm9CTXFyV2VKdmxvaktvTDZBbmhvNDU1VFFTVXBYOHdfTEQ2TzVVLTV0d2Qybmh6RjdQbVJFb0xtNGZhVWxyRUxqd2VGOTNy?oc=5",
+     "source": "Inc42",
+     "published": "2026-12-28T09:13:59+00:00",
+     "summary": "",
+     "tags": [
+      "Finance",
+      "Scams & fraud"
+     ],
+     "countries": [
+      "India"
+     ],
+     "also": [],
+     "closes": null
+    },
     {
      "title": "Financial changes from January 2027: New banking rules, SMS alerts, compensation for digital fraud, credi",
      "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNVFpnaTJLVkdtUHB0aTcyTllRcmdXeFRKdnlTOS1nRTBWZjdldzFLZ0dFR1NBcjZULTJrTC1WNWdoMTJ2ZVNqUWhXZTAwbExpc09RU3JXc0pNRUJTZGRaUWVjbEJqbmlRU0pjUldPR2VFTnJnVmRxLVhxYnE4NEtOTkphei1BLWdHVEFzRDJ0cjFxZG5YSFl6NjVhS3VSZGQ4bWlVWkVMNnBUdW9Nd0tyQmw2LTdmOHdxNXpQaFZQZ190bW4zTFBpSTI1Mzl6Z0xEa3BPT3d5Q3Vyb21RZVFUMk9aSVFZcS1TaEowaWdrdVh4d05jVnJhNlZnb09YZy1tdnJEaU96ZlpwM00xaXdxaGMzQm9WYWtMc0tHUm50TVRLbF92el9fZEdBeTbSAbICQVVfeXFMUGJ3akhHUmFrTDNSQVUwOTFaQXZJWGltVndGMGk0MllYbUxJS3pVQ0dIcERocnVLOXRHc0VzYW1QWE95Q2U1VUxPREc0eXdjckNDbENQaUhmNEx3QVFPNTItb1A0VzdQcVdaVkJnamQ5elEzRTdJSktBZFg2Rm5oQ1UzUDY4Mk1obUduaDVTUHZHdVVsdFNwTFhMMkg5aEdvWURhMFdIT2dsOW5EUzZBRDQ5X2FERkZMTTd2Wk12Rm1qWjdXVWU0TmxmMTZtZ0lSRDNxM2RRU2JkeUk0X3NsMGlreV9MbzJJS1FfaUg0Y1FSOTJkT0tIdXJNRG9za0dvTmNrVzEwSWUwb2dhSkcyWEJYdDNGTy1QalQtMmU0Y1ZnZGZiMmFRQllqbnhFMlQyRkdn?oc=5",
@@ -17,7 +65,6 @@
      "countries": [],
      "also": [
       "The Financial Express",
-      "Business Today",
       "SoyaCincau"
      ],
      "closes": null
@@ -31,21 +78,6 @@
      "tags": [
       "Finance",
       "Scams & fraud"
-     ],
-     "countries": [
-      "India"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "Government, RBI strengthen fintech regulatory framework to boost consumer protection and cybersecurity",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPb0wxcFJxak9vOHNNTzYyc3BnU010OEEyeFFESG1VOG1fOEFDNTdxTm5pcWJzcWNWcWRZOUt5QzFHWVlPcnZEQ3hFdGlkNWhHd1NyNHd2RmEwaXc5WWw0Q3diTG90MTZqTTlCdm5IUkxYNjcxVmk3Z1pvZTEweEw0dUcxcWZaXzFpb1RNR184cHFOVVdJV0xSVTY2eEN1djVYRDlSRk1FRFMzZWZWakRWZVVzYThPTTdjWXN2SEZuczdfT0pUa0E?oc=5",
-     "source": "DD News",
-     "published": "2026-12-26T03:54:16+00:00",
-     "summary": "",
-     "tags": [
-      "Finance"
      ],
      "countries": [
       "India"
@@ -207,39 +239,6 @@
      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNcllGVmtLdGsxNTdUc1lGdXZwZ3Q4YkFBN0xlV0RYdFcxc0NqaDB1T21sTnpoaE1zak5TUFNMeGktN0s3VU5IZ1ZYeVFwNDdRNHk4LUZUUEV6RUpXMFZLMUFNYWhtYldOc3ItcDBrRGpzLWZQaXRJRldWSC10Mld0TjVuVG9adWFMVHU2UVZPdUZHT0FiVGhkS0VhekFkNWx2eXR2QUwzdlQyc2dJVFZSUDM2Tmp2Zl9ic1JYZ2VrSEhQZVlsUl9RV3JiOVJtM1ZVSUxWa1RGdnJfR0RiUHNkMlFBZEVzTEV3NmExTEFNTll3OXc3VFZ2ZmxIMFd6UDU0dW9JRWdpM3TSAY4CQVVfeXFMUFpzeFZMNkU0NjI0OFV5akFUMjRUSE9qSTVjMXllYnE4aC1kR0FBa3dsb3lQRmMwbl91cTk2M3NlaV8xNzNxMDZlZHREVTA3dUpldFB3emx1T2lKTjFqMERzOGNnaWZuaUhsa0dqZmF5a080eWpQSG9SaUxZZU9SenJTTEtyRkR2YklKVnhtYU81X1BkQ2ltWTJOSjhwMjE4SjlidE44LTFUZElVSjNPdGRER3JsTWlZZzl6UTFmMHlYRXBZaFE0aDFaNExzUnFFVGpmOXZodHNhX2ZRcE5UN0xwV211VzQwREljcWU5bVhBU21OUUplZHpnQ2ozVy0xR3ppZnFnajRDU0NYdV9n?oc=5",
      "source": "The Economic Times",
      "published": "2026-12-24T08:50:17+00:00",
-     "summary": "",
-     "tags": [
-      "Finance",
-      "Scams & fraud"
-     ],
-     "countries": [
-      "India"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "Australia's corporate regulator and Treasury are shutting online services amid cyberattacks",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE15NnBHR2c5ZE1Ta05ZLWZXSThtVUc5azB5RGtYN3g1bjJjQjBIWmw0cExUZ241OHF5VldlWVBWVE00Uk01bzI4dDhVUlVjLU40RkRtd19FckZ5U1l4UjVrbi1TTGZvYU9yV2RhdnBXczBLVjQzcTVDX29QNmYtcGM?oc=5",
-     "source": "Quartz",
-     "published": "2026-12-23T14:06:25+00:00",
-     "summary": "",
-     "tags": [
-      "Finance"
-     ],
-     "countries": [
-      "Australia"
-     ],
-     "also": [
-      "Anadolu Ajansı"
-     ],
-     "closes": null
-    },
-    {
-     "title": "Bank cyber fraud: Who bears the loss after an unauthorised transaction? Know RBI rules",
-     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZ2RpODFWYjFCeEJjUWFtOGNEOE1wS2FqRmNTVmFUdGswQ1dnYkhSSFJoU0ZsRTFaSjNadDRVQnllczVJWHliek1KMlNRQVFaSVRPZFRkQTlqUVczUVVyejFsall3NEtQaGR1SjV6RkFubkZURFZDRkVvVU4zRGdzVm55QlVTR0xKX0FCVkJuTFR3Sks1MWJvVGFxUXNYZDVIMFFTVlhIdjJuNVhmdWNJelEwY003SDJOSm5sMExkR21TZWNsTkxURUZYZGxTemlDaVZKaFNvd1MwVjZUZW56aXVlaEhBZWk2cFREeno2TdIB9AFBVV95cUxPUHg0aEtzMEMtUWFKS2EtRE85Nkg5WHNyOUJaYXpMZUhBV0F0dHMzVHpTUUdfVHVWbk1IQXFNLTNvM0hxaFBfMk5Vc2xhYUtyTTFjeEtVaVU1OFJoSnE1RDZpMTViMjBPdFlzdzhIRGpEU2dHU1hpVllORFRLa0pnQUFITXJWYjNXV0QtUnhyVnZ6M2Y2bDRMZ1hSUG5LeElUS1dYNnFRRTJiVzBRd3l2d1laUXdCakxINVhqVy1KQl9XUGZXbXQtTDlkVENHcGs1Y0ItNnQ4UEFZSVUyNkluWGNMQl9lWWgyMnlOc0JPdXFSdVZv?oc=5",
-     "source": "Moneycontrol.com",
-     "published": "2026-12-23T09:57:01+00:00",
      "summary": "",
      "tags": [
       "Finance",
@@ -414,21 +413,6 @@
      "closes": null
     },
     {
-     "title": "Singapore Data Protection Regulations",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxON2hULURnTE01b1BmMkZQbFpOLVRzdE5OVXRYS3FSRTdMRUpIbnpEcy1PWkpZYkRjbkFWYXYyckticTBhWlBqcDc0YVB6TjhPblliU1pvTWFFUlZhSXl4MlFHd0JGc1FHRmo1OGFMU01HSHlPc0k3TXFsUnRSOW1OYzBSa2lJMFV2QWZCbGYySTc5dUpkeVVSTGJjVC1NM2gwVmhfU0lfdWpxSlEweWNLblpXSFg5bVFjSWc5TV9sSk5LMHJPWmhURHNSSzZ5SldyczhsdnBjOVJCRXJz?oc=5",
-     "source": "Business News This Week",
-     "published": "2026-12-24T07:31:44+00:00",
-     "summary": "",
-     "tags": [
-      "Data protection"
-     ],
-     "countries": [
-      "Singapore"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
      "title": "Singapore raises cyber threat alert level, PDPC steps up enforcement after attacks on over 30 firms and organisations in two months",
      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPT0gxaG81cHB6bTh6em0xemtlUWlTbFRVeWZqZTNFVVZqMzJvU0ZCejNJYXl2bFVXb2wxZ0JFTXVQbnEtX29XWTY0aEdkTkZkbFVaN29wUm9PZzZfWUJXSXVnalFwd3hZU0szN0FKdUVPMzNUd2NFeFhEYzM0UFpiNXM1OUJZaV85ZXg0SWg5Mk5sMXEwZ28ydjVLVjFyR3B2U3RadmdxZFZOWHQtZ3BzY29FdUhETlJDeUx3RGdwcnNWT0hSWEhNbUJHVUxPczB3d04zM0ttOA?oc=5",
      "source": "联合早报",
@@ -440,7 +424,9 @@
      "countries": [
       "Singapore"
      ],
-     "also": [],
+     "also": [
+      "The Online Citizen"
+     ],
      "closes": null
     },
     {
@@ -484,7 +470,23 @@
   },
   {
    "name": "Thailand",
-   "stories": []
+   "stories": [
+    {
+     "title": "Thailand proposes stricter compliance rules for social media platforms",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcUduVmdKa2w2b2owem1zeGZZRXJicUo3a2lLSmpZRUROcEtVSzNFanFSZ0hpYkJTMzhwWVpGcWd3T1VtSHNFUEVKbDRTbFFvQWZrOC1hR0szRmtXdE5zOVJHN0Fybm5SODlWcGllbFFRbG83NXl5LWtFaDkzT01DR0pvU3Y3czlGOFppMGw5bVo2amt1a1dvWXcxd2ZCRjF1MjU3VGQtZmtPNXZma0hURUppTkdaaEpvQnYxMDlCa2htUdIBWkFVX3lxTE5TdWNsMmRtVVFXakw0WnZ0STl4dzBjcVluTGs2OHR1MjI4NzFjT1F1U3dReFhoNmRVQkhyN3dlYTl0aHNiN2ZITk8zQkw0NDk0UVZCcTd4bUl1dw?oc=5",
+     "source": "MLex",
+     "published": "2026-12-28T07:27:37+00:00",
+     "summary": "",
+     "tags": [],
+     "countries": [
+      "Thailand"
+     ],
+     "also": [
+      "Forbes India"
+     ],
+     "closes": null
+    }
+   ]
   },
   {
    "name": "Philippines",
@@ -508,10 +510,10 @@
    "name": "Vietnam",
    "stories": [
     {
-     "title": "Vietnam: MOET issues Circular on managing education and training data",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSWxCS1J1bWlabFBWVTNWenVfSWtfbFBVUlYwWGJvMlZGam1yLUxvSC12REhTNUFQam1icXAwUWlvRE96QzBPN2huVXBiLS1TelV0cHdIT3pBN1VtYmVhdnRnMy1UX2taZVlrcURhWWxiNnpkLUM5c0FpdVBpME53bk1HZG03OGhfbUt1N0xvT01MRzIweHpaZmdjZWNmQjVNQ1N5Wg?oc=5",
-     "source": "DataGuidance",
-     "published": "2026-12-24T13:57:38+00:00",
+     "title": "ASEAN Digital Cooperation: Opportunities for Human Resource and Infrastructure Development in Vietnam",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTldYR2JSaGxMODFITm5GNE1NS2loWFA5VXFlLXZGQVlLbFRkcnRtcGlBUXJxWVNJZmU1b21qa3R2RzZJQjZxSHZTN1BBckR5WnBrVVo3b1hMQk0wX3NlQmw2XzVFcG53ZC1fSVFtS1dTamZFR2s0bV9TbkdMamdVQUdUSzl5eGk0ZzVBTzBHYUZXNi1iSGtXaA?oc=5",
+     "source": "Vietnam.vn",
+     "published": "2026-12-28T06:02:07+00:00",
      "summary": "",
      "tags": [],
      "countries": [
@@ -540,6 +542,19 @@
      ],
      "also": [],
      "closes": null
+    },
+    {
+     "title": "Australia's Social Media Ban for Kids Backfires After One Year",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORUdsRWhHVjhLVTZ5MXprRGZzZEtiSkJIV1ZyU2VVU2hNTkRMbmtCTkhxX0pxNHVQeVVFc1FRZEo1bllaeHZMem9LR1ZFVHNUNFdubnFjY1cyZDRVd0hBNFIzMTlaRm9zd0NvWUhETVJyVUNlbFVKNHl6TTI1MEFtVUpCelNaMUhZWmc5WWV6S2Rya1VHSFJneldn?oc=5",
+     "source": "TechJuice",
+     "published": "2026-12-22T08:00:00+00:00",
+     "summary": "",
+     "tags": [],
+     "countries": [
+      "Australia"
+     ],
+     "also": [],
+     "closes": null
     }
    ]
   },
@@ -547,10 +562,27 @@
    "name": "India",
    "stories": [
     {
-     "title": "Centre weighs mandatory safety checks before advanced AI models can launch in India",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb1dwenZrR2NETDJoWkhmbHllT1lRNllERXI2WVJRWE52UTRrMW9GSXozalRiQmxsNnZuMEhSVENZb3NqNEhVeEN3OW5kR19JaVd1TWs3UDhyNHdmZzJaRWFQQzZCZFB0VlpSMHlKSE4yd0hER2lPN3dZU0dpZVJaalhUUm8xZ3RCdG8wYlA2NGNGY0Y3VWRyRkpMVVdvaERuMDA4cXJCM2RYLWFHV1M3a2xLUWJ1UdIBuwFBVV95cUxQRk44Z2JMZDhwRGdUZ2Z4UDljMElZRzBiTGFXd0JfUzVxUFFnTzBPSWgtTUZfSklkODFBUU55TGUwZUVjT3ZQanhITWoxcGNqN0JmcUMxekhuYTNmZ3VsSVZwS2owTHVKTE1vZ0VrRlA2d2dTMEVhMEJKRVhMODlsU0t6dHRQejNQS3hTYWlKbGdIRDZxRnR1cHMybnhmcjNSSVpQZENad0lIYk1wbUhHQ3dfTTR1akh0Y1E4?oc=5",
-     "source": "Storyboard18",
-     "published": "2026-12-28T02:31:02+00:00",
+     "title": "MeitY seeks views on regulating AI training data, user privacy and copyright",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaXlvX0VnODBaUTFZZi1mYzdZcklDMUJ4SGxZWGl3QlgyRWNqRGRLelZPUF9jVC1TeWhJQnZzc192STVLeFlmQzF6dm1IVUtWQ2I1aFpKWHdZQVRabUFWamlBYVhqdl9YV3hwNzBCNkhRLTlNbEZVMGVYSmUxbzdCdE14QnZwNkkzVDltX3VqSE5EMEQ4TzVR?oc=5",
+     "source": "MediaNama",
+     "published": "2026-12-28T08:19:40+00:00",
+     "summary": "",
+     "tags": [
+      "Consultation",
+      "AI",
+      "Data protection"
+     ],
+     "countries": [
+      "India"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
+     "title": "MeitY Seeks Public Comments on AI Regulation and Need for AI-Specific Law in India",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE81cVFlWHZJeTBlUVM1U0lZbFJkbTZnSXdwSFg5Z2t6UjVuSWl3VTJ6bVFRNXBncmFmaGFsM2dpSHZOdVVvN3ptYU0xUXBKb05yYkN3OXNXdmtVcXNjaWR0NGp2OXpUaEhYbjlHZjZqeU55RHBKM0RSdWoxT00?oc=5",
+     "source": "The Bar Bulletin",
+     "published": "2026-12-28T07:48:31+00:00",
      "summary": "",
      "tags": [
       "AI"
@@ -562,14 +594,60 @@
      "closes": null
     },
     {
-     "title": "AI Cyberattacks Surge in India; Govt Tightens Rules & Data Protection",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNV3BkZzViR2xfNFlZZ3NSc2ZCNWRaQWdMMnNTeHNQNUdEWExIZHFpRGxsdmgwb1liTWFuR1RGX0tlS2FSbnZEZWszckhhaWJ4dkwzQW1uNkwyekRkb19HaXdtWVNraE15VlJNN0taSVFxZDBFNUdpNHdTblJUZV9qeThTZVhTNkoxNjZaekxYWEdQYm5IR180NUZwNnh4cVdrTFZUcnZjWVBGUjhWc1VJRlNGb0RXTktDTFHSAb8BQVVfeXFMTS1BSFFieDVnZGw2ZkwwcE5iMlZtMktFTkxHNEdFSW9qV0RPUHVOQ09tWUNldF9GeGNEQWhmb3JwY3d4SnBXRkF1QTU3NkFuOHFaSVVMM19lM3Ntakt0SXRRWlEzaTcyNUVReVNSd3ZuT0FiaWN5MzBFX19ZMHkwWS1rcFN4NF80bjJDNklzY3UwTHNDRUxWQzMwVDNoWVdrbm43UjZoUUh1RmRUQ0J4Y0xEMWoxYXYyeWt6QnljM1U?oc=5",
-     "source": "Rediff MoneyWiz",
-     "published": "2026-12-27T07:50:04+00:00",
+     "title": "MeitY seeks views on dedicated AI law, mandatory safety tests for frontier models",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZjRBM3FzVHJuc2tHcmhIc3F1MFlqRnhkMG9vSVlya3FUYl9fSEIySjZwVzQxN2E1cW1GR3dKLWJUMWFnODZwbi1vcW11bkR4LWc1NXRQUWx5R0htZEtraGxDQlJiRmJGSkwwRWFuTUdUVWE4cTI5NGllVTJlUDhjbjF4S0dXVDNMbm9DM0NmM3RNQk0?oc=5",
+     "source": "Tech Observer Magazine",
+     "published": "2026-12-28T07:18:51+00:00",
      "summary": "",
      "tags": [
-      "AI",
+      "Consultation",
+      "AI"
+     ],
+     "countries": [
+      "India"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
+     "title": "India's 2027 digital trust push: DPDP Act, consent governance and stronger identity checks",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNVkZnS21sbWRpSGRsTlMzbkhmNURCQnRsRVgzOGNTZWRNdi0taXBCV3EwRm9vcTdHMjhPWWVjaGxsMmh4MWJCbUcwU1F0ZTd2MnhYUTlibHVEWHRxeXJhT3lFYUwxVzdNbVZ1NFF4Vk1QeUtXQXlXTHdkaVpiQ3BKN2RqTGo3Xy1NbDVxdzhIWEJsUHo1ZzBJUFp2OWJoQkRWVjBhaTlONzBNQUFHZjlhYjhIU1lnZ2s0d3FCS0toZkpVVzY4Z19pb205bWFqelFNb2FXODV3M2xOZENLaGdrd0NnU24tVTF3ZkHSAe8BQVVfeXFMT1dMN2htM3hLTURtMW1IM2ZYZUZlWDgzb1RUNnlMS0pxcjZmczNhWnJHOFVkZXNOeVpVdmpRb29PM1VrcmRpOGxUUEdVWDk4Ymt6OFFoeWRPVERrZXU2WEJncVhsUE42ZFVLS25ZZHNabTZCaW1VTDNyQ2ZVeWhrTVdINm5JWGFyd25YT3lJcEh0cDFUNW9JcGZkLVpRTVB3S2FTa3JvdFlBcHBRNVhvWVpVYkdvSHJVenVDVEVzQWpMV1pDSVFacWt5REJWTUoyYXdIY1FrT1BVWUU2V3hPb3I1bFpJLURDbTdIUnlhY1E?oc=5",
+     "source": "ET CISO",
+     "published": "2026-12-28T07:15:49+00:00",
+     "summary": "",
+     "tags": [
       "Data protection"
+     ],
+     "countries": [
+      "India"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
+     "title": "Who is liable for harms caused by AI agents? Here’s what India’s AI consultation paper says",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbnQydmlqMlZPbjBXY1RLbWxyNHBxOV9BRlVZclJhZFdXdUFQUFZOX1N5T2dLU09GbXViLWFRX2VSYmtfQWVWUHZtWW5RMUtEWUwyRWVHam1qdHByNnl5eUZvMXUwMDdfcVowM2Q4Ml8xT09QcnNrMHJWOTRaN29JZVZVWnJUZVduaDBrMXJFUEI3dzQ?oc=5",
+     "source": "MediaNama",
+     "published": "2026-12-28T07:06:40+00:00",
+     "summary": "",
+     "tags": [
+      "Consultation",
+      "AI"
+     ],
+     "countries": [
+      "India"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
+     "title": "MeitY Advances India’s AI Roadmap with Trillion-Parameter Models, CERT-In Expansion and Proposed AI Agent Regulations.",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObkxtbDc0QlRKXzhya09VSzNKQkNFUW9TenhWQ1R2cmd2eHN1SjNnUXZWcnlCaTZYSHNhVVVjUFZSZFVQeU16ejNkOVQ2SUNZSmo0ZFFNLVdYNHdMeUhoSlFPN2QxWE05eVZhd0h0S2JkTS1ieWktd0FnbUFJalg0TlRGS3p1OWZvN3RlaGl0Z3h1RzZZSUx3SDZtSGNGM1ZDYXNFWnNtREtKVW1yaXF6ZTVUVHdDWFRBdWVoLWJQVFoxeUllU1RxSTJxZk94NDFhYTJCcWdETE00NDZIQkhjbVp3?oc=5",
+     "source": "CXO Digitalpulse",
+     "published": "2026-12-28T06:06:42+00:00",
+     "summary": "",
+     "tags": [
+      "AI"
      ],
      "countries": [
       "India"
@@ -589,52 +667,18 @@
      "countries": [
       "India"
      ],
-     "also": [
-      "Hindustan Times"
-     ],
+     "also": [],
      "closes": null
     },
     {
      "title": "MeitY AI paper silent on liability & weak on enforcement: Experts",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5hNzZEMkJGbFZXU0JQYmRoX2swRHlwMm1oNWFRZWhXTEJzQTRFTzc0YnFmajFrSWdEY0NYZW83VGItelpyYTRvWHoxMGptbkttSWNOZXRWY3BqaHJnSjR6NXJB?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORlNBRTd4UGtPUmwzb0tvbzhkYWNhRndLYXdkeXo3N05BRVpGMXlrdzJkcUpWN3BfMGRoc01rLWVWM3M2cFVuOENWaGU4V0ZzSlpFbnlsazh5UjJZQ0Y3WlpwRmdzeUdPSUNhdEZOYk1NTUVhcXd2cFczX2plLXlSWVIzdUdXN0F0M0hKU0x2Vl9ieTBCaEtwVTlhT1dnOUhzYlBaMUsyYVFjMjJTSENIQzdLUWsydktlMXZ3eEYwLVFEbUstVUlpNy1ZbGhpSjB0YlHSAdcBQVVfeXFMTkgtNDJpU3c0NHkxT1NjQkc1cnhDSm5RSjVIcGdsdFdPUFZhSnZCbTdWQi1jdkxrNVhmLV80eUVGVHBoWmdkajRFcUd5V2tyUDRqSHlkcmJMYUZ2NENZZjF3cTEyTkhSeUpmejN1eWpTTWx5dUhrcllZSk90R0p5bHc3YkhfOG94bllyQ2JsTi1mRGJtNEgzZnNhcHJGNWszbXZUTURGb1pzM2hDRVdja0lzRElFRDA4U3pQNVRZRUdSd2w5b2JmeVNhbXZQbkozNTUzbnJBbEk?oc=5",
      "source": "The Economic Times",
-     "published": "2026-12-26T05:45:39+00:00",
+     "published": "2026-12-26T03:36:09+00:00",
      "summary": "",
      "tags": [
       "AI",
       "Enforcement"
-     ],
-     "countries": [
-      "India"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "MeitY releases consultation paper on regulating artificial intelligence in India",
-     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOX25oTTJJeTZsNS1MTUh1bndtMGxCQTAwMzktUnJiMjdSN3VPeEExQ3FMaVJSOXFMaDRZWVFuMVdYcnNKZmpnNWdmTkV0ekpQbW5vem1Bd0NwS21vVWZuUXhndzlBX1h5X1Y2bnAtQ3lMaHJxNXRVaDVqV3dYMmhvZ2ZzQjZ0SE53cEh4RkdBLTFrcXBCTWp2Vi1TajQ1dWlPbnN0MVR3WEZFSi1QLXdzbnAwWldZMkg4ajZZamdtb20yTzMwS2F3cUpORTFyRWlSeGRtLUhPemxKczJHUnpGYUF4RXlmeUhZczNUZUc5MlBzc3lUbU1HZDVuZE1uT1FQa2RF?oc=5",
-     "source": "Decode Civils",
-     "published": "2026-12-26T01:30:00+00:00",
-     "summary": "",
-     "tags": [
-      "Consultation",
-      "AI"
-     ],
-     "countries": [
-      "India"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "MeitY proposes AI safety institute, seeks feedback on regulation",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWnZBSVJVYlZweTRBbGl0OWZlbE1GSXp2QkZkVmphSmswd2FRSmdiN0xYN09JNXl1WDRneURyVkdMa2NyaEtsMzh2aGNraENub3FQTFg0Z0FaR2luZE1xVGliWDJ4ZFhGa3RfYzQyTThaUldwY3RHWEtwdDRrcjFGbVFjc1gydjdQclZ5S3FtSXNNdmltdWg4UWF6aVBUdTVkNUZOc2pyQWzSAa4BQVVfeXFMTkc2ajM3TFI4OElkR3FsbHk4X2t3WTlIaWI4RElON1doaldIbi1zdkhZSHBHa21WUnd0NmJCaTJ3ay1Pc19TVXRMTTdyOFdiR0Q2aERRWE9EdVdrdVNZakc2Y3VkR0N4WENGcHZPaXdsTU1WelJZV0VhNUJwTkFoMzVfaTRyN1lfTy1uSGtialFtSTdDUWVWS3Nwb2Y4TVdVcjBZbml6cVZPaTRmd05B?oc=5",
-     "source": "Free Press Kashmir",
-     "published": "2026-12-25T10:54:49+00:00",
-     "summary": "",
-     "tags": [
-      "Consultation",
-      "AI"
      ],
      "countries": [
       "India"
@@ -673,53 +717,6 @@
      "closes": null
     },
     {
-     "title": "India Unveils Draft AI Rules With Harm-Prevention Focus, Plans Safety Institute",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tb0hqZ1cxQUlqQTNwQURoV0FvU0RmeWw5OEQzNFNNQlVONWU0Zjh3TDloaHE5T2pDSEJjMmdteHc0WElvNDJvUDVuTXcybWNjZ3Z2SXlRaUwtODgxUWhOZ3kzdUsxMlg3UnBWU0dnS0V3dUNHZHc?oc=5",
-     "source": "BigGo Finance",
-     "published": "2026-12-24T17:55:00+00:00",
-     "summary": "",
-     "tags": [
-      "Consultation",
-      "AI"
-     ],
-     "countries": [
-      "India"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "No AI Law Yet, But Rules For AI Agents On Cards: 7 Key Ideas In MeitY's Consultation Paper",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT3BCaW5mak5XZFN5WVpDWnByTFhJdVF0N2VuRG1kZ3VIZzJWQlBYOUlacHdPV1pQcHRoaVloODBWaFRteTRkMk5vYzdpdzF5WHBNOWRWLUF4X1paWHNZSm4wYWxDS3NyT3ZKLUtsc2QwMktkTTJsMndGVjJ2MjFNLXA2bEMxSHVMdVR6TXZWMmlveDY2ZTlYMXNMN2dqTFNpN04zZFVPNmlvWjAxUHNWRlA1S0g0dkNJMldJcVJGZnFWZw?oc=5",
-     "source": "NDTV Profit",
-     "published": "2026-12-24T13:43:20+00:00",
-     "summary": "",
-     "tags": [
-      "Consultation",
-      "AI"
-     ],
-     "countries": [
-      "India"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "DPDP Act bars tracking and targeted ads aimed at children, mandates verifiable parental consent: MeitY",
-     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOTHg1OEpMVkphQzltSzRZU0ZyaEQ4YkVmUkNPU2xQUGk1OHFJUTJpOVN2VkJ4bElQU25uOHJnc1BseV9pVXN4c3ktR2ZRMG9DQ2hPTEQtMktIYlFfUjFxYUZ1UTc0cFVfeUVEYVI1RkVabEV0R1VVR1VudFhWUWFvNV9BbkQ3YS11UDNiSTRSYzU5bDdPYW1rMmctdTJqVmk1QlM2TmxrV19QYWRmYk4zcG9MNExGZmJ6WmNGUXVXUkJTLTJBRWF0YmpWNjUxUHhtMzd4cHVCN1pzNUZsVmFWUjhDeDVndzNJeWFaS9IB8gFBVV95cUxPRkM2TmRFcnBFb2x4T2dXSnVNNnlzenE1TXBGZmd0VHdINE5qMVIzallMMmlqT0Q1aEdhVjBGTEdOUnB0ZnRLQ3A0anRJVEF4Q2JJbVlreU5VTkhjTFdEMUdRZXRZWUdqQ2Z6TXJSbmZVLUNlTEVnOE9aZ1B1alpQMjJPanJxZWRodXBXZmdOOFBRSjNNQ0FqbkowYjQ5c1E2R19ReTNERzZwUl9kc1diVFFQTW9NMXdBTWd6M3BJS0N3RHV4RzFMeFZLYk9yd0Fkc0dscG9QX1AzRm5uaFhlaDU5cnl6ajNLV0lrVm9RRFFXUQ?oc=5",
-     "source": "Livemint",
-     "published": "2026-12-24T05:27:16+00:00",
-     "summary": "",
-     "tags": [
-      "Data protection"
-     ],
-     "countries": [
-      "India"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
      "title": "India needs enforceable cybersecurity law for critical infrastructure",
      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQR2ZOQkNRbEtNSm9Fa0dsOG82aXpGd3pNaGs4X1huZ0pwMnZ3ZWVDcVhnNW5lZm1nZFRRU0hQNEp2ZDhHZ0tqa29fN1I3QVFNQ1l0Rl80bEFnQ2xPYzFERWR6bTk2dVZnYnpLY1MxaHFHMktraHNyTHdQNTVhanR5Nk1CU3R1SjJKRFJ4bldLTGVNazh4ZHk2X2VHWGloSWJON2hHYXpwRHZoc2FCWjV4ZFNlMzRJelBIbEJqVE91c1lLZHVCRVJXalg1djVCN3hvZVpDS3RB0gHbAUFVX3lxTE5yTWZLSGd5blBrc0dBUHQ5Sll2NVJaYVFVUFdXZTN3cEFSWDBvWmtmNW54T0F5V3l1alBzcEd5UXhXMDJNNHBIU3EyN0E0RTdVd1YxRk94Q2sxbUQtQ2oxMFdZaEc0ZjRlLXA4RnlhS2l4YUhLZWVCa3A5c29odzJlMzFnZEZ0QjdKMkh1ekZQX0JCdnVpcnpHTFdYaXFDcjVqUEtNOVVzRUFwMWZGQzFRa09sbVA3NHUxRlRWby1Xb1JUTGpSbklkbHpIZzE3cTdJZjRFRGlFclpsdw?oc=5",
      "source": "Business Standard",
@@ -728,22 +725,6 @@
      "tags": [
       "Critical infrastructure",
       "Enforcement"
-     ],
-     "countries": [
-      "India"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "MeitY Proposes AI Agent Rules for Payments and Data Sharing",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBEamZFdjNESkZXQ2g0TE84TjZPMEN1NERkMHppWXI1Yzd2bnBIeXhleXFBNVYzdm84QlR3VldmMV8yNmhOU1VuVWlsekdweDlUX1J3ODFCZ3RsN201dExhRGdoWU9aUk9fckE?oc=5",
-     "source": "Elets BFSI",
-     "published": "2026-12-23T08:00:00+00:00",
-     "summary": "",
-     "tags": [
-      "Finance",
-      "AI"
      ],
      "countries": [
       "India"
@@ -763,28 +744,62 @@
      ],
      "also": [],
      "closes": null
-    },
-    {
-     "title": "India introduces strict law for digital data protection, violators face fines up to 4 billion",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ01FZ1p6UVV2dlNHUmRLX3B1UmN3cnFxLTRMWi16cU5RbEExY0RMdERzU1lMRHRXbHpJZk93N3lkakRhX0Z3MzV2bXZ5LXFnRnpRM3NLdFlfQWgweHVMUjlMTmJJX1puVUtOUHdlY1RSVHZWS091OVNFRDIweG45eTQzS0ZLeFZzRHpWX1h1OExmelNMczVETDhuU3U1cENzbXNXcFFZYUdPZTA3aG1XSnJFWHhLT1Ri?oc=5",
-     "source": "TechPana",
-     "published": "2026-12-22T03:40:48+00:00",
-     "summary": "",
-     "tags": [
-      "Data protection",
-      "Enforcement"
-     ],
-     "countries": [
-      "India"
-     ],
-     "also": [],
-     "closes": null
     }
    ]
   },
   {
    "name": "Regional & Global Bodies",
    "stories": [
+    {
+     "title": "Vietnam strengthens ASEAN cooperation on the application of AI in lawmaking and enforcement.",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbjljM1F2Z2gtMUphNFp0WFJrLVd1YjVWV21VUnh1bHpOd21hTm1hZGVlUW44dm9hN0RBSF9sdl83X1V2S3JINmF0UG43R0NNOTA4bzFkLWxLUWJsSVNsem5rdnFyOFBVck9jalJUMVUzRkV4SjE0dW5NcnVkcW1PUVRnMktLVUkxY2c3YTNIMTZ6SUdPQndEX3dtWEVHaEFwNUhVZnVpVXhfLWV2SEE?oc=5",
+     "source": "Vietnam.vn",
+     "published": "2026-12-28T05:42:22+00:00",
+     "summary": "",
+     "tags": [
+      "AI",
+      "Enforcement"
+     ],
+     "countries": [
+      "Vietnam",
+      "ASEAN"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
+     "title": "AI governance in ASEAN and law enforcement in Vietnam.",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNN2d3ZFluZ2VGeG5sbmdPVFV5ZzZZZ1J5YktfX0RZOEF5Z1FIVTdDU0ZicEcySE1SVjRGVHBlM2FTc1c1M1ZiajUyalFiYnZmeUxnS0d3STRkdW5wOFFhY24tZjhsZkxZb2hmbU4xRU92QUQ0eG9ya0dVdXAzUHpUU2hTa1dDdUlxU2tkMQ?oc=5",
+     "source": "Vietnam.vn",
+     "published": "2026-12-28T05:31:13+00:00",
+     "summary": "",
+     "tags": [
+      "AI",
+      "Enforcement"
+     ],
+     "countries": [
+      "Vietnam",
+      "ASEAN"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
+     "title": "ASEAN leaders adopt Declaration on AI-powered MSME growth, focus on affordable tools, digital skills in Manila",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZHNGQk9oZTFENGpSeWhQV3p6OTdsMFJON3h3MkE0azg0X2t3VDJVWTdlSERQSWdNdHA2eHRVbWNNVkRNWi1wQVlIOG1FeGVBNVBsSUJxNlBGSTVpOFVvZzlQX1pQVnN2QmRzTjlyUks2RGhScmlnZmt6Rmt3QzBXNkxGYWlub3V4NS1QVy15SlJucmNXRTNLUldCd1NEdmlDLWh6ODljTDc0dWZQRV9RUThockJpTnRpWVJ5akdhNm1CSVFnSldUMUlsYi1Sa3M?oc=5",
+     "source": "DD News",
+     "published": "2026-12-26T20:03:35+00:00",
+     "summary": "",
+     "tags": [
+      "AI"
+     ],
+     "countries": [
+      "Philippines",
+      "ASEAN"
+     ],
+     "also": [],
+     "closes": null
+    },
     {
      "title": "Philippines ties India for Asia-Pacific's toughest foreign investment rules affecting digital trade—UNESCAP report",
      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPLXc1T0Y3VTNDZnJjNV9NSEpOQlJ3bTJhS1FxbndTdTJZVThmY1FPWThyWGhKSGNWOV8zRVVtcFpjeGRRSi1nQmIybDBrU0FxNmY2UmlNMGN4ekt4OVpQVHV2eGNYcThPMGFjSDRLOFdGak51SjZpR1p0a1JOWXZlRHJiZTJZdGZ6V3pKZ21zWmF1dHQ1NDJRa01MSnVrUlJBMDVseGhrSFlzbVB2dXRCMUx4aUhvbFAxaW5NOW8zQjNkR0otU25hMWxheV9ya0hBMUphOUVKalc?oc=5",
@@ -806,20 +821,6 @@
      "published": "2026-12-22T21:56:13+00:00",
      "summary": "",
      "tags": [],
-     "countries": [],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "ITU sees potential for expanded AI cooperation with Azerbaijan",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUmFDeVBLbUR4UVFPdGdsQXBaV2NiMi1pRko2NmJpWUFTNkQ2Nk15TnNlVXVJZ0J5OG91RVFXU19GUXlSM01SVkgwV3RiSWJmZlRhU1Z3NGYyWEh4bXRfWm41Rld4dzJha2J1ZXJmWlYyZENjTGxWLW1lVElvRS1DMGpURGE3MzQ5bDM5TG5ERW8?oc=5",
-     "source": "Report.az",
-     "published": "2026-12-21T09:25:58+00:00",
-     "summary": "",
-     "tags": [
-      "Telecom",
-      "AI"
-     ],
      "countries": [],
      "also": [],
      "closes": null
