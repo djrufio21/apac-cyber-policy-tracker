@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T16:03:06+00:00",
+ "generated": "2026-12-28T02:47:43+00:00",
  "sections": [
   {
    "name": "Financial Sector",
@@ -137,6 +137,41 @@
      "closes": null
     },
     {
+     "title": "SEBI Finalises Two-Year Cybersecurity Roadmap for AI Risks",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1iYkhyN1VRLW9UZG1LOWFmckpMWFlBaWdRcjg3ZG9qV1FoVHBGeTYwcGZXajhoUWtMSjk1ZUhOV3Z6N0ZOOWhtR2xwckV0M3lRZjBPMzdoVnVKR0N3d0JDdUlBNmZFQmlTbDN1NGU0T3haVEE?oc=5",
+     "source": "Elets BFSI",
+     "published": "2026-12-24T20:15:41+00:00",
+     "summary": "",
+     "tags": [
+      "Finance",
+      "AI"
+     ],
+     "countries": [
+      "India"
+     ],
+     "also": [
+      "Business Today"
+     ],
+     "closes": null
+    },
+    {
+     "title": "Finance Ministry, RBI, IBA Strengthen Bank Cybersecurity",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yRTVBUHRGVGE4MWpVbEkybXdzeS1XSElYLVM3ZDhsWWJ4QnI1UWVta2J5T28xRGE3YUNQWFc0MUdQR3RjcExoRkNHekw3LUVrTmVkRHdfb0ZiVzkzX0VIdHVjX2VpX3NNcUpYNGd3My1BY1otbEE?oc=5",
+     "source": "Elets BFSI",
+     "published": "2026-12-24T19:58:52+00:00",
+     "summary": "",
+     "tags": [
+      "Finance"
+     ],
+     "countries": [
+      "India"
+     ],
+     "also": [
+      "Business Today"
+     ],
+     "closes": null
+    },
+    {
      "title": "RBI Consolidates Payment System Rules, Introduces New QR Restrictions and Strengthens Digital Payment Oversight",
      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOd1NhdEJSMmQyMkJNNGo0RkJ0SFUyTU9UZ0JQTGRndDFHSkVNYnVlVlpTeFIxUHZMdU5LY25vYTBWbk5qNHJVd1cxYkY5WU5DOWlxZ1FYaWZiZVVob1Y1OFpnYlI4dG5wOFRNc3E4endWMjhLYUdFNEhpMTNPRERVUkRDNFZ4eUtsWkhrUzBEX0trSmdGdV91X2tFNFB4Y0tleVd2RHBtLUZlcE5zWDMzWmY0UWRWOTJQYkF3UFk0dm1Rb09laHVremtRNmhnWHI0N2JmNw?oc=5",
      "source": "The Policy Edge",
@@ -184,23 +219,6 @@
      "closes": null
     },
     {
-     "title": "Finance Ministry, RBI, IBA Strengthen Bank Cybersecurity",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yRTVBUHRGVGE4MWpVbEkybXdzeS1XSElYLVM3ZDhsWWJ4QnI1UWVta2J5T28xRGE3YUNQWFc0MUdQR3RjcExoRkNHekw3LUVrTmVkRHdfb0ZiVzkzX0VIdHVjX2VpX3NNcUpYNGd3My1BY1otbEE?oc=5",
-     "source": "Elets BFSI",
-     "published": "2026-12-24T08:00:00+00:00",
-     "summary": "",
-     "tags": [
-      "Finance"
-     ],
-     "countries": [
-      "India"
-     ],
-     "also": [
-      "Business Today"
-     ],
-     "closes": null
-    },
-    {
      "title": "Australia's corporate regulator and Treasury are shutting online services amid cyberattacks",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE15NnBHR2c5ZE1Ta05ZLWZXSThtVUc5azB5RGtYN3g1bjJjQjBIWmw0cExUZ241OHF5VldlWVBWVE00Uk01bzI4dDhVUlVjLU40RkRtd19FckZ5U1l4UjVrbi1TTGZvYU9yV2RhdnBXczBLVjQzcTVDX29QNmYtcGM?oc=5",
      "source": "Quartz",
@@ -231,24 +249,6 @@
       "India"
      ],
      "also": [],
-     "closes": null
-    },
-    {
-     "title": "SEBI Finalises Two-Year Cybersecurity Roadmap for AI Risks",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1iYkhyN1VRLW9UZG1LOWFmckpMWFlBaWdRcjg3ZG9qV1FoVHBGeTYwcGZXajhoUWtMSjk1ZUhOV3Z6N0ZOOWhtR2xwckV0M3lRZjBPMzdoVnVKR0N3d0JDdUlBNmZFQmlTbDN1NGU0T3haVEE?oc=5",
-     "source": "Elets BFSI",
-     "published": "2026-12-23T09:08:53+00:00",
-     "summary": "",
-     "tags": [
-      "Finance",
-      "AI"
-     ],
-     "countries": [
-      "India"
-     ],
-     "also": [
-      "Business Today"
-     ],
      "closes": null
     }
    ]
@@ -285,23 +285,24 @@
      "closes": null
     },
     {
-     "title": "Malaysia mandates 12 cybersecurity measures as national threat level rises",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNb0Z3dTIzNTg3dHAyRXQwc0I0aEQ4ZjhoUjRIdkZYMVBiOEJLRFZ3SGhHT0hiRzdtbmhtWTJ6MHhOaHhEbS1XR2U1Z2xPcG9LMGl0Q1dsNHVCTlFrdk45UURCa2JOY1dUT1BScVZyQVFKdGNJOWJxOUNfYXlnNEVxampiNTNTWUc3bTdzRUZXcFdRZ0pkdy10eFhlYm5FdHJqRGtuc3lsMGdhQ0lIa19zbGJCRk1lNWRaT18wRTdhZ0hqMDhzRHluYl9FallUeU5pVWEzT3NWcmNrQQ?oc=5",
-     "source": "ET CIO SEA",
-     "published": "2026-12-24T10:15:44+00:00",
+     "title": "Malaysia bans people under 16 from creating social media accounts.",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTHFHeDJMY0Z2czVBaEN2dUN6TkJkWHhXdWZCbnFaakFibHVHc3AtV3Y5U2FiUmdwQWhqZi1qTVRvWDJiQ21RWkdtOW5NWWdwcXFaSU9oM1VxRjQtWFJYZjNFZGpmanI0eHB6ZUNMdU9TOGNKQUxkbjZVTmEwdGVwbTkxS3ZBeXB5T0Zn?oc=5",
+     "source": "Vietnam.vn",
+     "published": "2026-12-25T09:11:27+00:00",
      "summary": "",
      "tags": [],
      "countries": [
       "Malaysia"
      ],
      "also": [
-      "Malay Mail"
+      "BusinessToday Malaysia",
+      "Newswav"
      ],
      "closes": null
     },
     {
      "title": "Malaysia raises cyber threat level, puts businesses on notice over data protection",
-     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQXVOeXRpdFV4ZE9iNm9KWlhrQWtqZEdmeDNodGFyM09fRHF4aGZ1eHYxMEYwbTdiVlRadjNjRUJlMWtqMGFmNnBhMFBOSVp0VVNYRTJCRzRvY01GakZTS01kX09ZVmVlcDBhTms5R2Q2cFFFNDBPc3pfblR6UlZoaHprMVZhN3RxYk5TV21NcTI4M3pqdDVMdVZUS3JSYmtTR0c2cW1mZVprTUpHVVBNZl9MOVZ0MmpiRU9GN3Y0YTFDaTZrNGdMcmloU0pndDJYdG9OUHZDRlY3S2IwOHlR0gFaQVVfeXFMUGdBMV80V19NbDNPVnotZzFJOGY5M25oMDRLSTJRYV9UcC12TXExajRDbVNLOURGMUlCMnhfc2Z0MVZyR2FtWDRrOU81OE82OGhoSEh2TGM5RTR3?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUHBkSGlqbXY1UVR4bGcycXJCeW1mRG1ZYUhsYmt6cUFwV3BVSHFhZEJUNmxLYnRjeUJrX1FybGF5WWtvMkxjSnc0c1FKQU9wSDB0UTZqZS1OTTNVSTZaTi1abGROMlpfWVF1a1huU1RaQ0w0WDcxbFMwc0Z4blBDVzBvd0pYMWtVLXowZ0xxUTNLZ2xGZndnZnBmV3Q2QXcxTWNOOU5SWTh0Qk00OUk5ekxjUTNIQ05UY3ZvZHJuczhZUdIBWkFVX3lxTFBnQTFfNFdfTWwzT1Z6LWcxSThmOTNuaDA0S0kyUWFfVHAtdk1xMWo0Q21TSzlERjFJQjJ4X3NmdDFWckdhbVg0azlPNThPNjhoaEhIdkxjOUU0dw?oc=5",
      "source": "MLex",
      "published": "2026-12-24T06:10:26+00:00",
      "summary": "",
@@ -312,30 +313,17 @@
       "Malaysia"
      ],
      "also": [
+      "Malay Mail",
+      "联合早报",
       "The Edge Singapore"
      ],
      "closes": null
     },
     {
-     "title": "Malaysia To Enforce Minimum Age Of 16 For Social Media Accounts From Jan 1, 2027",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOXhYZUlnQ1k0SFg5Y3VuUzF2cEs4UjdWLVVJcVVFQ0FrV3puSHNzcHFPY19IZWJiUUQwaGd3aUtBUWVkRWJtMnRTdVFWUmd3dWNOQXBXdDJ4cTkwNlVzTUlHYWVPNnRMbWFmckFIYnNQTGlFZ2hyV1pQb2JCWnZjajZMd0xuM0NRajdXRFRxNWl5ZU5WVUFjWkJxWEZLMmFiVmQ1Uk1wWnlvTmpDNjIyeWtZYWw0d1NHVmNJQmF1TVBEUQ?oc=5",
-     "source": "BusinessToday Malaysia",
-     "published": "2026-12-24T04:01:03+00:00",
-     "summary": "",
-     "tags": [
-      "Enforcement"
-     ],
-     "countries": [
-      "Malaysia"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "Under 16 Social Media Ban Malaysia: What Starts 1 January 2027",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTG5XTlprYk9Ld254T0lCMXZhM3JNdGFkY2prcFhsVjdLbDFONVdpb25Gc19Mam5YbFlFMHZ4RDNmdllITWQ2NkFsQWVjaWRPQ3N4SlZac2I5M0NkZ2o2X0RwTzFNdWU2UDg2SzNrOEQ2UUEwX1NNeDR0T19GcGdudGw5cHRpRHhOZmpFdGJ4c1c4V3M0MmJ0UFNWLUFNN0xueTNlTQ?oc=5",
-     "source": "Newswav",
-     "published": "2026-12-23T03:30:00+00:00",
+     "title": "Malaysia mandates 12 cybersecurity measures as national threat level rises",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNb0Z3dTIzNTg3dHAyRXQwc0I0aEQ4ZjhoUjRIdkZYMVBiOEJLRFZ3SGhHT0hiRzdtbmhtWTJ6MHhOaHhEbS1XR2U1Z2xPcG9LMGl0Q1dsNHVCTlFrdk45UURCa2JOY1dUT1BScVZyQVFKdGNJOWJxOUNfYXlnNEVxampiNTNTWUc3bTdzRUZXcFdRZ0pkdy10eFhlYm5FdHJqRGtuc3lsMGdhQ0lIa19zbGJCRk1lNWRaT18wRTdhZ0hqMDhzRHluYl9FallUeU5pVWEzT3NWcmNrQQ?oc=5",
+     "source": "ET CIO SEA",
+     "published": "2026-12-22T17:11:13+00:00",
      "summary": "",
      "tags": [],
      "countries": [
@@ -490,7 +478,21 @@
   },
   {
    "name": "Philippines",
-   "stories": []
+   "stories": [
+    {
+     "title": "Philippines Urged to Address Regulatory Gaps to Harness ASEAN Digital Economy Benefits",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd2ktTUwzM1VaMlBsMi1BT0NvMkU4VjIydHM0cWJqR1gtczZ3U2p0eFdsM0thTkZNM2pXQURSYjNBdEotNzdFQmFOYklhN01lZkxNU2pYdkt5dXNRZlJIR1F3dTNOWVEyQ2I2b2hqX1RnNHlYQ0pyQlhhUzItaGJZSmRwa1lqU1RO?oc=5",
+     "source": "Daily Tribune",
+     "published": "2026-12-25T04:36:05+00:00",
+     "summary": "",
+     "tags": [],
+     "countries": [
+      "Philippines"
+     ],
+     "also": [],
+     "closes": null
+    }
+   ]
   },
   {
    "name": "Vietnam",
@@ -543,27 +545,28 @@
      ],
      "also": [],
      "closes": null
-    },
-    {
-     "title": "Australia Investigates Cyberattack on Home Affairs Department, Shuts Down Online Services",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVm1XeGdnTDhWOEVoYTJBZnJhNm95OUxtZHU4MlBEaEN1RlhpMGRnZFNwa0ZwMUxZY0lRU3BLRjVUaU1vbjMwd0l2Q1JMZ2lfclI5YnZSYVB0Rm1qMGRqNXl5NkpoeDNCem1LRWRZV3JPR1ZJaUIycW5yb3ozN3BCRTJEUDA1LUdRaGRFRWFtaUx3YlMwdXBQQi1McE9fYnVHSFEyNjVQYWFkWUxRYXhIeTBldFFPcFk0bnJtR013WDMtN2g5ejBtZWZIQzNFRlV5ZVVr?oc=5",
-     "source": "Morocco World News",
-     "published": "2026-12-20T18:05:47+00:00",
-     "summary": "",
-     "tags": [
-      "Enforcement"
-     ],
-     "countries": [
-      "Australia"
-     ],
-     "also": [],
-     "closes": null
     }
    ]
   },
   {
    "name": "India",
    "stories": [
+    {
+     "title": "AI Cyberattacks Surge in India; Govt Tightens Rules & Data Protection",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNV3BkZzViR2xfNFlZZ3NSc2ZCNWRaQWdMMnNTeHNQNUdEWExIZHFpRGxsdmgwb1liTWFuR1RGX0tlS2FSbnZEZWszckhhaWJ4dkwzQW1uNkwyekRkb19HaXdtWVNraE15VlJNN0taSVFxZDBFNUdpNHdTblJUZV9qeThTZVhTNkoxNjZaekxYWEdQYm5IR180NUZwNnh4cVdrTFZUcnZjWVBGUjhWc1VJRlNGb0RXTktDTFHSAb8BQVVfeXFMTS1BSFFieDVnZGw2ZkwwcE5iMlZtMktFTkxHNEdFSW9qV0RPUHVOQ09tWUNldF9GeGNEQWhmb3JwY3d4SnBXRkF1QTU3NkFuOHFaSVVMM19lM3Ntakt0SXRRWlEzaTcyNUVReVNSd3ZuT0FiaWN5MzBFX19ZMHkwWS1rcFN4NF80bjJDNklzY3UwTHNDRUxWQzMwVDNoWVdrbm43UjZoUUh1RmRUQ0J4Y0xEMWoxYXYyeWt6QnljM1U?oc=5",
+     "source": "Rediff MoneyWiz",
+     "published": "2026-12-27T07:50:04+00:00",
+     "summary": "",
+     "tags": [
+      "AI",
+      "Data protection"
+     ],
+     "countries": [
+      "India"
+     ],
+     "also": [],
+     "closes": null
+    },
     {
      "title": "Does India need an AI law? MeitY opens debate on safety, accountability and innovation",
      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNczJkdXF1aVNwaE9kTGQxZjIwQjBqLWhoQ0oyanRLSGxYM0gxZDRlSVFvaHF2d2dzdVprd2xxVUhnTUlCcU9TN0VsZmR4Z1RtU0xQVXFJZ2xoQ01qUi1iOEJFdU1LN2dLTkNFbXZtY3FfSVhUNGxROGk0ZUJEOHFFOHliVWh6YS00ZGh3NWNGVjVuY0JGVlBVaGdkcXctTmZNZU5FYTN6SDB2ekZVazdZZ1doMW1DMDRrc2dBcW5mcEFPaFV4QnBJOWFtZDdDSnFuUmJTY0ExZGNtc05RYTVfSnBSVDVmVjB4cUNmVWlrN2ZFQlnSAfgBQVVfeXFMT0UxWm5Cdzd6SG4tNkZzcWhMUko2VmxRT0liUWVabURWaFNKSU80LWFtUFNhSURpWUlLY29LNENFZUh0eno5RUx4ZXVlNnBvbE1jOVJYVHRFcWt1WXhkY3FqenFDbWU5TDdTRzRhMDRjNmtxVWN6QVlSQW5DbkdaOVlFNV9XcU5iTUtjZmk3bkZrNDRRVjF3Q2lTOVBtT0xobU1DY0NSQ0l3dHBQQ2laR0N3THAtR1dIU0ZoaE8zUW55bVZiUmVBMmx6TkZSSU5nbldTaXRmY1dSQkR4SlZmQlNKOVhyVUlxSnY5bEJKY2Iyd0FlQjkxZ3M?oc=5",
@@ -605,6 +608,21 @@
      "summary": "",
      "tags": [
       "Consultation",
+      "AI"
+     ],
+     "countries": [
+      "India"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
+     "title": "India Proposes Comprehensive AI Regulatory Framework",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNU2Z1c2cyNkRJbkdCS0tCM2dRX1EwdHo4X1ZLV0FQWXJ3bHpHSWJSS1ZCX0Vxemw0aTRPTkhKVzNCY3FraVE4TjJSR0tHdVM2MHVYbTZtRFEtLTdtbEQ1SEVrQkNDeWJsdTlEWFZSM0FXSmJSNm5QbzVYVTVIZW9QUDRWVWY3YnZ6eGdPUXhiQ3ZFRkZyTVdWQ1FmRkE5U25xX2JXQUZ4UEVhSklOTklqZm53Vld2dUw3SFNIcdIBvwFBVV95cUxNQ1VyYlR6eXRMNW8yX1FlaXdSUEx4SDBTbm5sVk1qR2s4Vmhkem1GLWtUVDhyYXhWdmtwLXY3bml3Zi1xb0VFOFlWUnQwWHFDcW5xMnY5LS1EZ01WeHNGNjRiaTY1bFY4MUR6UnV0a0w1NC1aQUJTRnQyZ25jYlBUalNqRVdRQk51UDVkenpjb09fd0dRbjBDMnh3RXZlT05SOS1PYWxFT3ZVZmppZGlGeElHMXFCZ0VPWnhuWW9Kaw?oc=5",
+     "source": "Rediff.com",
+     "published": "2026-12-25T14:54:25+00:00",
+     "summary": "",
+     "tags": [
       "AI"
      ],
      "countries": [
@@ -663,7 +681,7 @@
      "title": "India Unveils Draft AI Rules With Harm-Prevention Focus, Plans Safety Institute",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tb0hqZ1cxQUlqQTNwQURoV0FvU0RmeWw5OEQzNFNNQlVONWU0Zjh3TDloaHE5T2pDSEJjMmdteHc0WElvNDJvUDVuTXcybWNjZ3Z2SXlRaUwtODgxUWhOZ3kzdUsxMlg3UnBWU0dnS0V3dUNHZHc?oc=5",
      "source": "BigGo Finance",
-     "published": "2026-12-24T17:55:00+00:00",
+     "published": "2026-12-24T17:58:27+00:00",
      "summary": "",
      "tags": [
       "Consultation",
@@ -773,6 +791,38 @@
    "name": "Regional & Global Bodies",
    "stories": [
     {
+     "title": "Indonesian police probe K-pop supergroup BTS ticket scams involving 118 victims",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMTZTR1MwM0ZsMDR3andwRURDN2VkSW42Zm1FaFRsLVJab1lBc0staGhzY1lkVkZnbE1fNmhJN29kYzFpNDdER3FxbXBjODNZcEFNY0djR1YwbkE1UEZQd0ZaejNKTm4tUjJrVjRtUWwxZnVrcjBHNGg5TGJidDdBLW4xeDRBUkRMTlNwT0U0RFYxMG1YNnlSMXVGN0psYWE3THRucHBPbEY2TzhUSVRsVHY2M3JPejFpYUgzQ1dmRDJBQUhGNU50Z3RFYmRsSnZtdTBrUW9Mbzg1dw?oc=5",
+     "source": "The Star",
+     "published": "2026-12-27T10:50:00+00:00",
+     "summary": "",
+     "tags": [
+      "Scams & fraud",
+      "Enforcement"
+     ],
+     "countries": [
+      "Indonesia"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
+     "title": "ASEAN leaders adopt Declaration on AI-powered MSME growth, focus on affordable tools, digital skills in Manila",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZHNGQk9oZTFENGpSeWhQV3p6OTdsMFJON3h3MkE0azg0X2t3VDJVWTdlSERQSWdNdHA2eHRVbWNNVkRNWi1wQVlIOG1FeGVBNVBsSUJxNlBGSTVpOFVvZzlQX1pQVnN2QmRzTjlyUks2RGhScmlnZmt6Rmt3QzBXNkxGYWlub3V4NS1QVy15SlJucmNXRTNLUldCd1NEdmlDLWh6ODljTDc0dWZQRV9RUThockJpTnRpWVJ5akdhNm1CSVFnSldUMUlsYi1Sa3M?oc=5",
+     "source": "DD News",
+     "published": "2026-12-26T20:03:35+00:00",
+     "summary": "",
+     "tags": [
+      "AI"
+     ],
+     "countries": [
+      "Philippines",
+      "ASEAN"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
      "title": "Philippines ties India for Asia-Pacific's toughest foreign investment rules affecting digital trade—UNESCAP report",
      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPLXc1T0Y3VTNDZnJjNV9NSEpOQlJ3bTJhS1FxbndTdTJZVThmY1FPWThyWGhKSGNWOV8zRVVtcFpjeGRRSi1nQmIybDBrU0FxNmY2UmlNMGN4ekt4OVpQVHV2eGNYcThPMGFjSDRLOFdGak51SjZpR1p0a1JOWXZlRHJiZTJZdGZ6V3pKZ21zWmF1dHQ1NDJRa01MSnVrUlJBMDVseGhrSFlzbVB2dXRCMUx4aUhvbFAxaW5NOW8zQjNkR0otU25hMWxheV9ya0hBMUphOUVKalc?oc=5",
      "source": "Manila Bulletin",
@@ -808,45 +858,6 @@
       "AI"
      ],
      "countries": [],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "Former Senator Calls For Two-pillar National Cyber Strategy",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWHlFWVFONXNwZGU0NDJvRnI5R2J6elZoMnhaRUZ2ampVSUN0MFBBOHA2TG5fbjVnRURNMV8wRzRYNU43VGwzVjlGV0Robm5Idk5IQUxSaGc0d0JnTV9NWDQwYXN6ZUptRkZBeGpOcUFHM0hndTI4SnR0N21mRWs4T2ZDOXpnSUFaY0ZxbWRLaFQta1dDTFVqUDl3?oc=5",
-     "source": "PenangToday",
-     "published": "2026-12-21T00:58:21+00:00",
-     "summary": "",
-     "tags": [],
-     "countries": [],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "Defa has been signed. Now Asean must make its digital rules work together",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOS2ZIVzRnZHVJUkYzMHB4UnpzTHNpb3lTN0xyeExLRG9rQ1d3Mzl2eWR4d1NCR09xakhTOXZyY2x4TXYxMGp5bndCTW9lSFVZeTIxVXF5UlhUbV96N3NPNUM1Z2ZFeGw3a0pUbFF0bFRoVVRjbnBtUXdIaDFMemFza0N1cDdhUk13aEtOWkxFaVhIeWNCM0pYOEhLU0p6Mk9yY0ZtZjVoR1dtcHFvYTF3Tm9OcTF6dkdXbjRjUDd3QQ?oc=5",
-     "source": "The Business Times",
-     "published": "2026-12-20T23:00:00+00:00",
-     "summary": "",
-     "tags": [],
-     "countries": [
-      "ASEAN"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "Indonesia urges inclusive AI cooperation among WAICO members",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUmRidThONm1WZlpDeVJKTHlqUGZKWEZrZG1WTVdmZkZCTlNlX3I3WEwydGRhYnkwZ0t1T3ZPOXQyT00teWVTcHdmRlMwSzhCa1FpS19rMnRreTRSbUFTal9palVHenU1TEV3VGYxTTVhZ2c4RkxUenpIYlVndGtONlJxaFQtX2lQV0lsZmltNGM0MVU0NWNVdW8tSnNKdVnSAaQBQVVfeXFMTlhOVHRSTm14WjlEWVBnZmVKYlBwSWZzWWFackdLYXRyS2d1R3FQYWJNZWNJbXRuLUdLeW9wLXNpczZqU1pMd2xQUVRWVWc5dWc5MlJfQXY3RGxWNWVlTV9OcFJyR2dZaE5aSGR4bllidk1ucFV0dDA0b3dvbEU4N3htN0lUT3V3TFhKYTFmNTUzdGxTZ3JTQTZ1MjBXOFdCS0F3U3I?oc=5",
-     "source": "ANTARA News",
-     "published": "2026-12-20T16:08:11+00:00",
-     "summary": "",
-     "tags": [
-      "AI"
-     ],
-     "countries": [
-      "Indonesia"
-     ],
      "also": [],
      "closes": null
     }
