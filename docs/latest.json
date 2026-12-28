@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T02:47:43+00:00",
+ "generated": "2026-12-28T05:40:14+00:00",
  "sections": [
   {
    "name": "Financial Sector",
@@ -370,9 +370,7 @@
      "countries": [
       "Malaysia"
      ],
-     "also": [
-      "Newswav"
-     ],
+     "also": [],
      "closes": null
     }
    ]
@@ -380,6 +378,21 @@
   {
    "name": "Singapore",
    "stories": [
+    {
+     "title": "MAS Probes Maybank Singapore Cyberattack Affecting 1,160 Customers",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVTcxM1Voc2lrVnBfMUNfaHdhbldzN1pqb0lwdmg4MzBibl9WbmV3V2lMbVE0dzBXdDNPbGdFbXRQc2EtWTBvM2VBeF85TG5wSThaem9OZHgyb3NsZ3MzXzNvQUVWS1NJelliNzlsZzFfcUE4Z0JkMnhHU0JvOUhuVWhyWEpLeENOSm9USkQ1Qkt2eU1pSkVVN1FoY3BfQWM?oc=5",
+     "source": "Tempo.co English",
+     "published": "2026-12-28T02:53:36+00:00",
+     "summary": "",
+     "tags": [
+      "Enforcement"
+     ],
+     "countries": [
+      "Singapore"
+     ],
+     "also": [],
+     "closes": null
+    },
     {
      "title": "Recent data breaches in Singapore involved use of AI-enabled tools including agentic offensive frameworks: SPF, CSA",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1hbHFFZ2k5aVd2Q3pDcjhMaUF1Rm5JZ21RWmVGVHlNc0xHWFRtZ1N6Slh3THNNeGpJNG5ybVh2OE4ycjV6LURYTi1TeVpBNnRHS0UxM2o1VW05SFNfMlE?oc=5",
@@ -427,9 +440,7 @@
      "countries": [
       "Singapore"
      ],
-     "also": [
-      "The Online Citizen"
-     ],
+     "also": [],
      "closes": null
     },
     {
@@ -445,7 +456,6 @@
       "Singapore"
      ],
      "also": [
-      "Latest news from Azerbaijan",
       "CNA"
      ],
      "closes": null
@@ -530,27 +540,27 @@
      ],
      "also": [],
      "closes": null
-    },
-    {
-     "title": "Australia's cyber policy agency pulls online services offline after cyberattack as officials investigate what happened",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYkx4d2RGcXZtT0t3dWVreWEzVlVFTnM4UjdPTURDaklRMGFCbnhMZ2c4R0xlenRZSEMzQVBISFluazk2MFV2THFJNF9QVUJEMVBVQUpnMHhTQ2ZMSXduelE3cEtDeFB6VmJ1aVd3SERkWXAxcG56SG82QThNQkFuS1lIdHY5cERTY0F6MQ?oc=5",
-     "source": "Latin Times",
-     "published": "2026-12-21T03:31:28+00:00",
-     "summary": "",
-     "tags": [
-      "Enforcement"
-     ],
-     "countries": [
-      "Australia"
-     ],
-     "also": [],
-     "closes": null
     }
    ]
   },
   {
    "name": "India",
    "stories": [
+    {
+     "title": "Centre weighs mandatory safety checks before advanced AI models can launch in India",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb1dwenZrR2NETDJoWkhmbHllT1lRNllERXI2WVJRWE52UTRrMW9GSXozalRiQmxsNnZuMEhSVENZb3NqNEhVeEN3OW5kR19JaVd1TWs3UDhyNHdmZzJaRWFQQzZCZFB0VlpSMHlKSE4yd0hER2lPN3dZU0dpZVJaalhUUm8xZ3RCdG8wYlA2NGNGY0Y3VWRyRkpMVVdvaERuMDA4cXJCM2RYLWFHV1M3a2xLUWJ1UdIBuwFBVV95cUxQRk44Z2JMZDhwRGdUZ2Z4UDljMElZRzBiTGFXd0JfUzVxUFFnTzBPSWgtTUZfSklkODFBUU55TGUwZUVjT3ZQanhITWoxcGNqN0JmcUMxekhuYTNmZ3VsSVZwS2owTHVKTE1vZ0VrRlA2d2dTMEVhMEJKRVhMODlsU0t6dHRQejNQS3hTYWlKbGdIRDZxRnR1cHMybnhmcjNSSVpQZENad0lIYk1wbUhHQ3dfTTR1akh0Y1E4?oc=5",
+     "source": "Storyboard18",
+     "published": "2026-12-28T02:31:02+00:00",
+     "summary": "",
+     "tags": [
+      "AI"
+     ],
+     "countries": [
+      "India"
+     ],
+     "also": [],
+     "closes": null
+    },
     {
      "title": "AI Cyberattacks Surge in India; Govt Tightens Rules & Data Protection",
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNV3BkZzViR2xfNFlZZ3NSc2ZCNWRaQWdMMnNTeHNQNUdEWExIZHFpRGxsdmgwb1liTWFuR1RGX0tlS2FSbnZEZWszckhhaWJ4dkwzQW1uNkwyekRkb19HaXdtWVNraE15VlJNN0taSVFxZDBFNUdpNHdTblJUZV9qeThTZVhTNkoxNjZaekxYWEdQYm5IR180NUZwNnh4cVdrTFZUcnZjWVBGUjhWc1VJRlNGb0RXTktDTFHSAb8BQVVfeXFMTS1BSFFieDVnZGw2ZkwwcE5iMlZtMktFTkxHNEdFSW9qV0RPUHVOQ09tWUNldF9GeGNEQWhmb3JwY3d4SnBXRkF1QTU3NkFuOHFaSVVMM19lM3Ntakt0SXRRWlEzaTcyNUVReVNSd3ZuT0FiaWN5MzBFX19ZMHkwWS1rcFN4NF80bjJDNklzY3UwTHNDRUxWQzMwVDNoWVdrbm43UjZoUUh1RmRUQ0J4Y0xEMWoxYXYyeWt6QnljM1U?oc=5",
@@ -617,21 +627,6 @@
      "closes": null
     },
     {
-     "title": "India Proposes Comprehensive AI Regulatory Framework",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNU2Z1c2cyNkRJbkdCS0tCM2dRX1EwdHo4X1ZLV0FQWXJ3bHpHSWJSS1ZCX0Vxemw0aTRPTkhKVzNCY3FraVE4TjJSR0tHdVM2MHVYbTZtRFEtLTdtbEQ1SEVrQkNDeWJsdTlEWFZSM0FXSmJSNm5QbzVYVTVIZW9QUDRWVWY3YnZ6eGdPUXhiQ3ZFRkZyTVdWQ1FmRkE5U25xX2JXQUZ4UEVhSklOTklqZm53Vld2dUw3SFNIcdIBvwFBVV95cUxNQ1VyYlR6eXRMNW8yX1FlaXdSUEx4SDBTbm5sVk1qR2s4Vmhkem1GLWtUVDhyYXhWdmtwLXY3bml3Zi1xb0VFOFlWUnQwWHFDcW5xMnY5LS1EZ01WeHNGNjRiaTY1bFY4MUR6UnV0a0w1NC1aQUJTRnQyZ25jYlBUalNqRVdRQk51UDVkenpjb09fd0dRbjBDMnh3RXZlT05SOS1PYWxFT3ZVZmppZGlGeElHMXFCZ0VPWnhuWW9Kaw?oc=5",
-     "source": "Rediff.com",
-     "published": "2026-12-25T14:54:25+00:00",
-     "summary": "",
-     "tags": [
-      "AI"
-     ],
-     "countries": [
-      "India"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
      "title": "MeitY proposes AI safety institute, seeks feedback on regulation",
      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWnZBSVJVYlZweTRBbGl0OWZlbE1GSXp2QkZkVmphSmswd2FRSmdiN0xYN09JNXl1WDRneURyVkdMa2NyaEtsMzh2aGNraENub3FQTFg0Z0FaR2luZE1xVGliWDJ4ZFhGa3RfYzQyTThaUldwY3RHWEtwdDRrcjFGbVFjc1gydjdQclZ5S3FtSXNNdmltdWg4UWF6aVBUdTVkNUZOc2pyQWzSAa4BQVVfeXFMTkc2ajM3TFI4OElkR3FsbHk4X2t3WTlIaWI4RElON1doaldIbi1zdkhZSHBHa21WUnd0NmJCaTJ3ay1Pc19TVXRMTTdyOFdiR0Q2aERRWE9EdVdrdVNZakc2Y3VkR0N4WENGcHZPaXdsTU1WelJZV0VhNUJwTkFoMzVfaTRyN1lfTy1uSGtialFtSTdDUWVWS3Nwb2Y4TVdVcjBZbml6cVZPaTRmd05B?oc=5",
      "source": "Free Press Kashmir",
@@ -681,7 +676,7 @@
      "title": "India Unveils Draft AI Rules With Harm-Prevention Focus, Plans Safety Institute",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tb0hqZ1cxQUlqQTNwQURoV0FvU0RmeWw5OEQzNFNNQlVONWU0Zjh3TDloaHE5T2pDSEJjMmdteHc0WElvNDJvUDVuTXcybWNjZ3Z2SXlRaUwtODgxUWhOZ3kzdUsxMlg3UnBWU0dnS0V3dUNHZHc?oc=5",
      "source": "BigGo Finance",
-     "published": "2026-12-24T17:58:27+00:00",
+     "published": "2026-12-24T17:55:00+00:00",
      "summary": "",
      "tags": [
       "Consultation",
@@ -790,38 +785,6 @@
   {
    "name": "Regional & Global Bodies",
    "stories": [
-    {
-     "title": "Indonesian police probe K-pop supergroup BTS ticket scams involving 118 victims",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMTZTR1MwM0ZsMDR3andwRURDN2VkSW42Zm1FaFRsLVJab1lBc0staGhzY1lkVkZnbE1fNmhJN29kYzFpNDdER3FxbXBjODNZcEFNY0djR1YwbkE1UEZQd0ZaejNKTm4tUjJrVjRtUWwxZnVrcjBHNGg5TGJidDdBLW4xeDRBUkRMTlNwT0U0RFYxMG1YNnlSMXVGN0psYWE3THRucHBPbEY2TzhUSVRsVHY2M3JPejFpYUgzQ1dmRDJBQUhGNU50Z3RFYmRsSnZtdTBrUW9Mbzg1dw?oc=5",
-     "source": "The Star",
-     "published": "2026-12-27T10:50:00+00:00",
-     "summary": "",
-     "tags": [
-      "Scams & fraud",
-      "Enforcement"
-     ],
-     "countries": [
-      "Indonesia"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "ASEAN leaders adopt Declaration on AI-powered MSME growth, focus on affordable tools, digital skills in Manila",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZHNGQk9oZTFENGpSeWhQV3p6OTdsMFJON3h3MkE0azg0X2t3VDJVWTdlSERQSWdNdHA2eHRVbWNNVkRNWi1wQVlIOG1FeGVBNVBsSUJxNlBGSTVpOFVvZzlQX1pQVnN2QmRzTjlyUks2RGhScmlnZmt6Rmt3QzBXNkxGYWlub3V4NS1QVy15SlJucmNXRTNLUldCd1NEdmlDLWh6ODljTDc0dWZQRV9RUThockJpTnRpWVJ5akdhNm1CSVFnSldUMUlsYi1Sa3M?oc=5",
-     "source": "DD News",
-     "published": "2026-12-26T20:03:35+00:00",
-     "summary": "",
-     "tags": [
-      "AI"
-     ],
-     "countries": [
-      "Philippines",
-      "ASEAN"
-     ],
-     "also": [],
-     "closes": null
-    },
     {
      "title": "Philippines ties India for Asia-Pacific's toughest foreign investment rules affecting digital trade—UNESCAP report",
      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPLXc1T0Y3VTNDZnJjNV9NSEpOQlJ3bTJhS1FxbndTdTJZVThmY1FPWThyWGhKSGNWOV8zRVVtcFpjeGRRSi1nQmIybDBrU0FxNmY2UmlNMGN4ekt4OVpQVHV2eGNYcThPMGFjSDRLOFdGak51SjZpR1p0a1JOWXZlRHJiZTJZdGZ6V3pKZ21zWmF1dHQ1NDJRa01MSnVrUlJBMDVseGhrSFlzbVB2dXRCMUx4aUhvbFAxaW5NOW8zQjNkR0otU25hMWxheV9ya0hBMUphOUVKalc?oc=5",
