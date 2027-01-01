@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T17:07:08+00:00",
+ "generated": "2027-01-01T03:44:49+00:00",
  "sections": [
   {
    "name": "Financial Sector",
@@ -8,7 +8,7 @@
      "title": "Cyber fraud refund guide: Who qualifies under RBI's 2027 banking rules",
      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZWJ1S3NEM09OU1duUnJOcHlnSEw5T0wwS3ZFSVZZNUFxWlJQZjVLb3hhaG12bTVucGJ0SzFBd1J0S0lWTlc5dDBvak9QVU92dGxlc2FiQXd1aGRXTW1jakl6d1NmaS1FUW5xQXU0cVlfMEJZSmtOeDRsRHl5Q2N0QzdWOFdYay1sT0hieXdzYndYU2h3LTQ2VnhpQzBSR2xMNHhzTnFNaXZqRDlfaFFDY09WMWdrZlRrLTJZMEJPeGRCdUNHSzgtR01VUHBOUlZiMWs1WVRyN1hQLXRiXzdISGhR0gHnAUFVX3lxTE9NbUhkcjU2MmVFV2lpbDhGRFBFV05ra0Q4amplRHRPWG5XSmVOVzJFQUtGS0tySGpqdjZ6N1hWMm9jbE9oUTRJUEZWN1FOTVVhTjFfSDJjRU51bl91N0VVYkZld1Y1WkUtSGNGM0lkdzdObTc0akNSZHpOVktrcmNESVNfb1VldFhaUEtER25neVh1TFVCUVUzZkc3YkpWOG00c3hkeU9KbTBfanc4ZUJoWTYtWk5xQTJ2UHAzVnRxWG5QVEpwS1FpWU8wTkx3NVBwNFpUU3ZHMHZ2Z2RXQWwtVS1mLWs1WQ?oc=5",
      "source": "Business Standard",
-     "published": "2026-12-31T15:11:50+00:00",
+     "published": "2026-12-31T21:29:10+00:00",
      "summary": "",
      "tags": [
       "Finance",
@@ -71,6 +71,24 @@
      "closes": null
     },
     {
+     "title": "RBI Orders Indian Banks to Conduct AI-Powered Cyberattack Simulations Amid Rising Security Threats",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5kMWxfakdvVjZTUWotbUluYVExcFNrNzVRc2NFZjZVSWVUNnJLQ05NbVlFREV6MnNxR2ZUaTRGOXM3bVA2U0NUa3EwZWdsMG5aZEdnLXpITWpBM2dyUGdQNllPQzhpeElIbmRJSEYwUENteGxFdUNCSdIBeEFVX3lxTE5kMWxfakdvVjZTUWotbUluYVExcFNrNzVRc2NFZjZVSWVUNnJLQ05NbVlFREV6MnNxR2ZUaTRGOXM3bVA2U0NUa3EwZWdsMG5aZEdnLXpITWpBM2dyUGdQNllPQzhpeElIbmRJSEYwUENteGxFdUNCSQ?oc=5",
+     "source": "Cyber Press",
+     "published": "2026-12-30T12:10:55+00:00",
+     "summary": "",
+     "tags": [
+      "Finance",
+      "AI"
+     ],
+     "countries": [
+      "India"
+     ],
+     "also": [
+      "Exchange4Media"
+     ],
+     "closes": null
+    },
+    {
      "title": "Has your bank faced a cyberattack? Government reveals RBI rules on customer protection rights",
      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNRWtLMXJyVHBHck53c2o5YzZMVEhEc09jaFhDTEhJU3NObWhpOFdyaXBtLVIwOVJBUWhxR2ZJRGhvbU5Kc1htcUdZQkFsX2s3UG9OdWpqemN2R09lb3RadklwS01TX05iRWhRbVN3Z1RMT3g2NXFWTnc4SVV6UGtvN1ZEbGZMczZxRGRsR0JjeDRqZnV6cmpWc1cybEdwaG1KZGZvd1VueXd2RHJTR2lvMWdDNGpveWxBRkpQZUY1VEV2ZWd4ZjI1TTEzSE02TE1xdHVCMXNVQkM1WkFNV2VoMDFJc2liNEdscnloaEdTRdIB9AFBVV95cUxNNk4yaWlvMFc5R1dSWXZjVEhwb3hkOWxyRzhxZEZYWExtMm1LOExIVUpuaXo4b0xzTC1adFg5WTRRTHA5NVoyZ0tYdlB4N3VIa182ZmhJU2lHUVVTN1pYZllnODhmcFJWZVJreS1LR0NMZ09IckpMV29NU1JncWxwRHo1Z3RNQTFaVXF5dHkxU2hqeWN3Mmdla2RxWS1zZ2pXZXNkdVpqNkhjVzN3YklnTGFfNU5xbU80dHFvZnNWcXdoLXRERS1TWXRPWW5mTG94SlVlOWlQRXpOZDY1VWtkZ19HMkNaa2xQVGFPZXB1bWt5TElC?oc=5",
      "source": "The Economic Times",
@@ -104,22 +122,6 @@
      "closes": null
     },
     {
-     "title": "RBI mandates cyberattack simulations for banks as AI threats grow",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRmk0U0dBQlJ2QnRBU05fRVN5cnBZelQwZDRQZ2QwZC1hdHl6VUpCWTRSZTJYUnFDeTNsbEhaUUU1d2g1NWVxMHVXSzAwaWhpdk5JTkNMOVdHUHBNMm9uc1JLZFdxNm5yX3RGcUFIWXYxMWJfU3JMY3FOVGFaOHgxQTJjbnB6TEt4RW1rWmtWNGN6ODBYWWNnRFlKODZwb2ExMllQWlZXTl9sSTItV0V5RkNIVk5sX1Aya0ZhZzJhZ3BnX05w?oc=5",
-     "source": "Exchange4Media",
-     "published": "2026-12-30T07:35:36+00:00",
-     "summary": "",
-     "tags": [
-      "Finance",
-      "AI"
-     ],
-     "countries": [
-      "India"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
      "title": "Cyber fraud losses at RBI-regulated entities jump fivefold to Rs 419 crore in 2026",
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdjV0NFpTWDdaV1lxOE5SQ1pwSkZpdmExMWl1OHpWbEltOEZvWmdYR253MkhJRjFlU2FWODl1YXpfVV9kbHkzb0xxLTFTTENuQXlNRkdPY3NOek9WVnRIM0dGNTB0YVJYS1p5OTlKc01IQkduMmV4TFNuX0U0Tlo1ZTlLTHlWYkJxU2NGMmpKRTMtell0QTZIb1Q5N3hXemhldFNFWDdwb1IzMmdKaFJjM19jdVljMWlqSWfSAccBQVVfeXFMUDdhMnNiTUxvYnFJN3dxcDNFUTRHVm9wRjVScnFCRHRDRnNuVmJFS1VrSXRyWnFCY2V0Z1JrYnhUbW5PTllEcDNUMWp5Z1lsWEltMnJ2amhpY1VvTEE2N3EtUzRzRkRleVJoUzR1THpaZ0NLYmFjQXd4aWdUTFdQcGRBeWtHMkhRMUdnQ2E0V051eS1mRElrQXpaRVY4Q3RCVXRQZVZhVkY2ZWp2OHkxVkwxWFpwdmIyWXFuTkc3UXk0T0xodEdZOA?oc=5",
      "source": "The Pioneer",
@@ -133,8 +135,7 @@
       "India"
      ],
      "also": [
-      "bfsi.economictimes.indiatimes.com",
-      "CNBC TV18"
+      "bfsi.economictimes.indiatimes.com"
      ],
      "closes": null
     },
@@ -321,6 +322,21 @@
    "name": "Singapore",
    "stories": [
     {
+     "title": "Authentication Flaws and 2FA Bypass Hit Maybank Singapore: Inside the MAS & CSA Investigation + Video",
+     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9KTGZKWHNuZTdFdDNoeW5qRkRkN2F5ZUJ4X1EwSGdPRDJlZGFtMng0d1Rta0Q2WnR0Z1JZ?oc=5",
+     "source": "Howl.Link",
+     "published": "2026-12-31T17:43:22+00:00",
+     "summary": "",
+     "tags": [
+      "Enforcement"
+     ],
+     "countries": [
+      "Singapore"
+     ],
+     "also": [],
+     "closes": null
+    },
+    {
      "title": "Action for AIDS Singapore probes alleged data breach after ransom email claims HIV test records were stolen",
      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQYXRyWmc3VjRCUnp5WnB0LXNfOEt2d3pDZHJSWWFtLVUyQW1MRjc4NEIzU1g0bUl6dTgxc0xMYnhyTDRqYS1ZZ05QZ2hnRTd5c0FpZ3V6ckRvNXRITkdWQlZhUl83SW9IOEM1SW1BMzVZbE1DU3pGR0E2NDJaRHBaWUYyZldJbFR3YjNmTGtEREw3UmJCMHdhTklhYXlCZE9YRVgwREV6dlV3OXMyRmYxN0Z2OVlPNFZ2ZUtidHJfTlFLWVNfWC1vR1FNUEtma21zM0M1c1JidEtuZ01BMjZ0NldyeVJrVzA?oc=5",
      "source": "The Online Citizen",
@@ -373,34 +389,6 @@
   {
    "name": "Indonesia",
    "stories": [
-    {
-     "title": "Best Online Casinos in Indonesia 2026 – Rated for Payments, Licensing and Games",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBDUTkwYVdPcmlEczRtekZPV2ZXWldHYjdVSWE0dzZ0TWlhZUUxRk1tcndVZHM4T0RqRFVsUWcweldROHF4ZWdvSE9WREc4X2w4Vnh4QmZaQm5FOTdmY01ndnFFbw?oc=5",
-     "source": "Esports.net",
-     "published": "2026-12-31T07:58:05+00:00",
-     "summary": "",
-     "tags": [
-      "Finance"
-     ],
-     "countries": [
-      "Indonesia"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "Komdigi and the Ministry of Home Affairs Expand the Implementation of PP TUNAS to the Region",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5rLUwwdG5SLU11Z084VEtTaGVKakZYS1NGd3ZYSjdQa0JTWUozT2ZFdXZORXM0QXpIRVdhYWlUZzRVXzlzc3p1YTBLSQ?oc=5",
-     "source": "VOI.ID",
-     "published": "2026-12-30T07:12:19+00:00",
-     "summary": "",
-     "tags": [],
-     "countries": [
-      "Indonesia"
-     ],
-     "also": [],
-     "closes": null
-    },
     {
      "title": "Indonesia proposes platform self-preferencing ban, algorithm transparency rules",
      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUDhDTTgyQzd6Rmp6SDVDNDViUUJwNlJPckhaa2JnLWxKUXhwdW96b2dSbEJtQ3Y2YnpELWZiNENuU1JjWDFxLTdDSEFyT3lzS3lYdFhrX04tSzNMUXE5MXl2SXFzTlZfY2VtdEZMMFd5MGlwMWdzSEFxa1lWRUdVVE1mckI3TjJ0c3ZvR1NtdWNaSGpKRVpjMzFyUlBhdEkxS0lVdjdwZ0NTVUpTaHNrYWFWSEpMNm84bGxoS09zNmRHUURJTHJlM001NNIBWkFVX3lxTFAydWJGMTdwUnFjOHRlZjR6Yk05enJfclJEU1M3R0xRRFdMaDZERW90YlFqYW8tMzV5ZUsxR2NpS2pKeVhEek5LM0Frb1NXT0NfNmo5S0hDWGR5UQ?oc=5",
@@ -525,7 +513,7 @@
     {
      "title": "Vietnam's Data Rules Now Run On Three Clocks",
      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CcEJNRVJwYVktTW8wVENLdzFjTXdIS3ZFeGM1MXEteUllY0QydUltZEs4MzUySjY3aHk2SXpCZDJEbXJuZjJFeHRQNklkYS14NWFpQTk1T3ByMXJyOWNaUkZ3UFlrZVBIdUIxT0pHTVVRUEFLNkN0VTFGX3VzQQ?oc=5",
-     "source": "Mena FN",
+     "source": "MenaFN",
      "published": "2026-12-29T17:57:44+00:00",
      "summary": "",
      "tags": [],
@@ -635,21 +623,6 @@
      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObkxtbDc0QlRKXzhya09VSzNKQkNFUW9TenhWQ1R2cmd2eHN1SjNnUXZWcnlCaTZYSHNhVVVjUFZSZFVQeU16ejNkOVQ2SUNZSmo0ZFFNLVdYNHdMeUhoSlFPN2QxWE05eVZhd0h0S2JkTS1ieWktd0FnbUFJalg0TlRGS3p1OWZvN3RlaGl0Z3h1RzZZSUx3SDZtSGNGM1ZDYXNFWnNtREtKVW1yaXF6ZTVUVHdDWFRBdWVoLWJQVFoxeUllU1RxSTJxZk94NDFhYTJCcWdETE00NDZIQkhjbVp3?oc=5",
      "source": "CXO Digitalpulse",
      "published": "2026-12-28T06:06:42+00:00",
-     "summary": "",
-     "tags": [
-      "AI"
-     ],
-     "countries": [
-      "India"
-     ],
-     "also": [],
-     "closes": null
-    },
-    {
-     "title": "Does India need an AI law? MeitY opens debate on safety, accountability and innovation",
-     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNczJkdXF1aVNwaE9kTGQxZjIwQjBqLWhoQ0oyanRLSGxYM0gxZDRlSVFvaHF2d2dzdVprd2xxVUhnTUlCcU9TN0VsZmR4Z1RtU0xQVXFJZ2xoQ01qUi1iOEJFdU1LN2dLTkNFbXZtY3FfSVhUNGxROGk0ZUJEOHFFOHliVWh6YS00ZGh3NWNGVjVuY0JGVlBVaGdkcXctTmZNZU5FYTN6SDB2ekZVazdZZ1doMW1DMDRrc2dBcW5mcEFPaFV4QnBJOWFtZDdDSnFuUmJTY0ExZGNtc05RYTVfSnBSVDVmVjB4cUNmVWlrN2ZFQlnSAfgBQVVfeXFMT0UxWm5Cdzd6SG4tNkZzcWhMUko2VmxRT0liUWVabURWaFNKSU80LWFtUFNhSURpWUlLY29LNENFZUh0eno5RUx4ZXVlNnBvbE1jOVJYVHRFcWt1WXhkY3FqenFDbWU5TDdTRzRhMDRjNmtxVWN6QVlSQW5DbkdaOVlFNV9XcU5iTUtjZmk3bkZrNDRRVjF3Q2lTOVBtT0xobU1DY0NSQ0l3dHBQQ2laR0N3THAtR1dIU0ZoaE8zUW55bVZiUmVBMmx6TkZSSU5nbldTaXRmY1dSQkR4SlZmQlNKOVhyVUlxSnY5bEJKY2Iyd0FlQjkxZ3M?oc=5",
-     "source": "ET Government",
-     "published": "2026-12-27T05:46:07+00:00",
      "summary": "",
      "tags": [
       "AI"
